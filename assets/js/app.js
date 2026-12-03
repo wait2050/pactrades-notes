@@ -211,12 +211,13 @@
      ------------------------------------------------------------------------ */
   function initSearch() {
     var input = document.getElementById("lesson-search");
-    var list = document.getElementById("lesson-list");
+    var container = document.getElementById("lesson-groups") || document.getElementById("lesson-list");
     var status = document.getElementById("search-status");
     var emptyMsg = document.getElementById("empty-search");
-    if (!input || !list) return;
+    if (!input || !container) return;
 
-    var items = Array.prototype.slice.call(list.querySelectorAll(".lesson-item"));
+    var groups = Array.prototype.slice.call(container.querySelectorAll(".lesson-group"));
+    var items = Array.prototype.slice.call(container.querySelectorAll(".lesson-item"));
     var total = items.length;
 
     function filter() {
@@ -228,6 +229,18 @@
         var match = !q || hay.indexOf(q) !== -1;
         item.hidden = !match;
         if (match) visible++;
+      });
+
+      groups.forEach(function (group) {
+        var groupItems = group.querySelectorAll(".lesson-item");
+        var hasVisible = false;
+        for (var i = 0; i < groupItems.length; i++) {
+          if (!groupItems[i].hidden) {
+            hasVisible = true;
+            break;
+          }
+        }
+        group.hidden = !hasVisible;
       });
 
       if (status) {

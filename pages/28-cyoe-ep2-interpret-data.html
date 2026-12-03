@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 28 讲 · CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限 — PacTRADES 交易笔记</title>
+  <meta name="description" content="承接 CYOE 第 1 集，展示极简四列 Excel 采集表与 IFVG 百分比实测范例，详解如何通过“数据桶（Buckets）”与正态分布曲线确定 0.25% 止盈与 0.35% 止损初测基准，并演示从单日最大亏损（800 美元）与历史最大 3 连亏倒推安全合约手数的完整风控公式。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="28-cyoe-ep2-interpret-data">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 28 讲</p>
+        <h1 class="article-title">CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限</h1>
+        <p class="article-meta">原片：How to Interpret Your Data | CYOE Ep.2 | Day Trading · PacTRADES · 时长 23:07 · <a href="https://www.youtube.com/watch?v=4LZR9sQrOG0" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>在完成上一集的数据采集框架后，本课深入回答“拿到表格里的几百上千个数字之后到底怎么用”。课程首先用极简四列 Excel 表头与逆转公允价值缺口（IFVG）实战示范了具体的图表百分比测算方法，接着核心拆解如何利用<strong>频率分布数据桶（Buckets）</strong>与标准差分布曲线，在不盲目追求夸张盈亏比的前提下找出最符合行情统计规律的止盈和止损初测值。最后通过实盘级别的美元与点数换算，完整演示如何根据<strong>破产风险</strong>科学核定每日最大可交易合约手数。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 极简四列 Excel 采集表与图表百分比实测示范</h3>
+<p>为了避免新手在表格设计上过度复杂化，PacTRADES 公开了自己实际使用的 Excel 模板——<strong>全表只有 4 列</strong>（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=110s" target="_blank" rel="noopener noreferrer">01:50</a>）：</p>
+<ol>
+<li><strong>Date（日期）</strong>：记录该笔信号出现的交易日。</li>
+<li><strong>FE（有利偏移 %）</strong>：入场后至交易时段结束，价格朝有利方向跑出的最大百分比。</li>
+<li><strong>AE（不利偏移 %）</strong>：入场后至交易时段结束，价格朝逆向走出的最大百分比。</li>
+<li><strong>Which Occurred First（先触达项）</strong>：在当次交易窗口内，是 FE 还是 AE 率先出现极值（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=129s" target="_blank" rel="noopener noreferrer">02:09</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/4LZR9sQrOG0/f1.jpg" alt="图 1：Excel极简四列表头：日期、有利偏移FE、不利偏移AE及先触达项" loading="lazy" data-caption="图 1：Excel极简四列表头：日期、有利偏移FE、不利偏移AE及先触达项" data-video-url="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=129s" data-mmss="02:09">
+  <figcaption>图 1：Excel极简四列表头：日期、有利偏移FE、不利偏移AE及先触达项 · <a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=129s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 02:09</a></figcaption>
+</figure>
+<p>在随后的图表实测演示中（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=162s" target="_blank" rel="noopener noreferrer">02:42</a>），美东 <strong>08:00</strong> 开盘时价格位于<strong>午夜开盘价（Midnight Open）</strong>下方，因此数据锚点决定当日只寻找做多信号。他以大众常用的 <strong>IFVG（逆转公允价值缺口）</strong> 实体向上突破收盘入场为例，<strong>完全不设置任何止损或止盈</strong>，纯粹测量从入场价到美东 <strong>16:00</strong> 收盘前的运行极限：第一笔入场测得 <strong>0.15% 不利偏移（AE）</strong> 与 <strong>1.02% 有利偏移（FE）</strong>，且 AE 先于 FE 出现；若同日出现第二笔符合模型的入场机会，同样独立记录（如该案例测得 <strong>0.3% AE</strong> 与 <strong>0.88% FE</strong>）（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=257s" target="_blank" rel="noopener noreferrer">04:17</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=315s" target="_blank" rel="noopener noreferrer">05:15</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/4LZR9sQrOG0/f2.jpg" alt="图 2：实战百分比测算案例：IFVG做多至收盘前测得0.15% AE与1.02% FE" loading="lazy" data-caption="图 2：实战百分比测算案例：IFVG做多至收盘前测得0.15% AE与1.02% FE" data-video-url="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=266s" data-mmss="04:26">
+  <figcaption>图 2：实战百分比测算案例：IFVG做多至收盘前测得0.15% AE与1.02% FE · <a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=266s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:26</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 三大统计维度：最大值（Max）、平均值（Average）与数据桶（Buckets）</h3>
+<p>当集齐 <strong>500 至 1000 笔</strong> 样本后，需要从三个不同维度解读数据，每个维度分别掌管交易系统的一项核心职能（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=339s" target="_blank" rel="noopener noreferrer">05:39</a>）：</p>
+<ul>
+<li><strong>最大值 × 出现频率 ＝ 破产风险与手数上限（Risk of Ruin）</strong>：例如样本中 <strong>1.25% 至 1.5%</strong> 的极端不利偏移桶共出现 <strong>20 次</strong>，说明你的账户风控结构必须能够承受这 <strong>20 次</strong> 约 <strong>1.5%</strong> 的逆向波动而不出局，否则即属于过度杠杆（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=511s" target="_blank" rel="noopener noreferrer">08:31</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=544s" target="_blank" rel="noopener noreferrer">09:04</a>）。相反，<strong>最大 FE 不应作为常规止盈目标</strong>，因为绝大多数交易根本走不到那个极端位置，最多只适合留极小尾仓（Runner）博取（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=602s" target="_blank" rel="noopener noreferrer">10:02</a>）。</li>
+<li><strong>平均值 ＝ 止盈止损回测起点（Baseline）</strong>：PacTRADES 透露他自己个人策略统计出的真实均值——入场后<strong>平均 AE 约为 0.52%</strong>，<strong>平均 FE 约为 0.51%</strong>（接近 <strong>1 比 1</strong> 盈亏比，只要胜率大于 <strong>50%</strong> 即可实现长期盈利）（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=649s" target="_blank" rel="noopener noreferrer">10:49</a>）。平均值并不是最终定死的参数，而是第一轮测试的起跑线。</li>
+<li><strong>频率分布“数据桶（Buckets）”＝ 锁定最高频核心区间</strong>：这是最关键的一步（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=709s" target="_blank" rel="noopener noreferrer">11:49</a>）。将所有百分比按小区间归类统计频次，大多数数据会落在一个标准差之内的正态分布鼓包区（例如 FE 主要集中在 <strong>0.1% 至 0.5%</strong>），进一步按 <strong>0.1%</strong> 精细切分（如 0.1–0.2%、0.2–0.3%……）后，取出现频次最高的前两个子区间取中值作为测试参数（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=743s" target="_blank" rel="noopener noreferrer">12:23</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=827s" target="_blank" rel="noopener noreferrer">13:47</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/4LZR9sQrOG0/f3.jpg" alt="图 3：频率分布数据桶与分布曲线：通过最常见百分比区间锁定止盈与止损初测值" loading="lazy" data-caption="图 3：频率分布数据桶与分布曲线：通过最常见百分比区间锁定止盈与止损初测值" data-video-url="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=770s" data-mmss="12:50">
+  <figcaption>图 3：频率分布数据桶与分布曲线：通过最常见百分比区间锁定止盈与止损初测值 · <a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=770s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 12:50</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 反推测试参数与回测验证：放下对“高盈亏比”的执念</h3>
+<p>假设从数据桶分布中发现，最常见的顺向空间落在 <strong>0.2% 至 0.3%</strong>，而最常见的逆向回撤落在 <strong>0.3% 至 0.4%</strong>，那么第一轮测试参数就可以直接设定为（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=858s" target="_blank" rel="noopener noreferrer">14:18</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=927s" target="_blank" rel="noopener noreferrer">15:27</a>）：</p>
+<ul>
+<li><strong>止盈测试基准（TP Test 1）</strong>：<strong>0.25%</strong></li>
+<li><strong>止损测试基准（SL Test 1）</strong>：<strong>0.35%</strong></li>
+</ul>
+<p>尽管表面上看这是一套<strong>负盈亏比（0.25% 对 0.35%）</strong>的设置，但 PacTRADES 强调<strong>绝不要被表象盈亏比吓退</strong>（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=912s" target="_blank" rel="noopener noreferrer">15:12</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=977s" target="_blank" rel="noopener noreferrer">16:17</a>）。只要将这组固定百分比带回到刚才那 <strong>500 至 1000 笔</strong> 历史交易里逐一判定“先打到 0.25% 止盈还是先打到 0.35% 止损”，如果较宽的止损给了行情足够的呼吸空间、使胜率高到足以覆盖负盈亏比并跑出稳定正期望，你就有了一个经受住大样本考验的坚实基准，后续再逐步做概率叠加微调（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=993s" target="_blank" rel="noopener noreferrer">16:33</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/4LZR9sQrOG0/f4.jpg" alt="图 4：将0.25%止盈与0.35%止损参数代入历史图表回测检验系统正期望" loading="lazy" data-caption="图 4：将0.25%止盈与0.35%止损参数代入历史图表回测检验系统正期望" data-video-url="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1033s" data-mmss="17:13">
+  <figcaption>图 4：将0.25%止盈与0.35%止损参数代入历史图表回测检验系统正期望 · <a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1033s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 17:13</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 用“最坏连续连亏”倒推合约手数的完整算式</h3>
+<p>一旦将 <strong>0.25% 止盈 / 0.35% 止损</strong> 跑完第二遍历史回测，就能立刻统计出最关键的风险数字——<strong>最坏交易日里的最大连续止损次数（Max Consecutive Losses）</strong>，并用小学数学算出绝对安全的手数上限（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1074s" target="_blank" rel="noopener noreferrer">17:54</a>）：</p>
+<ol>
+<li><strong>设定主观资金上限</strong>：假设你每天最多只愿意承担 <strong>800 美元</strong> 的单日最大亏损。</li>
+<li><strong>提取历史最差连亏与单笔风险</strong>：从回测表里查出历史上最多连续止损 <strong>3 笔</strong>，且单笔固定止损为 <strong>0.35%</strong>（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1123s" target="_blank" rel="noopener noreferrer">18:43</a>）。</li>
+<li><strong>折算标的点位与合约乘数</strong>：在当前 NQ 点位下，<strong>0.35%</strong> 约等于 <strong>74 点</strong>风险；以 <strong>1 手微型纳指期货（MNQ）每点 2 美元</strong> 计算，<strong>1 手微型合约单笔止损为 148 美元</strong>（74 乘以 2）（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1224s" target="_blank" rel="noopener noreferrer">20:24</a>）。</li>
+<li><strong>连亏乘积校验单日上限</strong>：连续出现最坏 <strong>3 笔</strong> 止损总计亏损 <strong>444 美元</strong>（148 乘以 3），安全落于 <strong>800 美元</strong> 日内止损线之内，因此当前账户可以稳定交易 <strong>1 手微型合约</strong>（若想加到 <strong>2 手微型</strong>，单日最坏连亏会达到近 <strong>888 美元</strong>，则需把日风险额度调高到约 <strong>900 美元</strong>）（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1269s" target="_blank" rel="noopener noreferrer">21:09</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1301s" target="_blank" rel="noopener noreferrer">21:41</a>）。</li>
+</ol>
+<p>总结全篇，PacTRADES 提醒所有学习者：<strong>数字本身不会直接送给你利润，数字给你的是一致执行的信心</strong>——当你彻底看清最坏的连亏长什么样、且账户承受得住时，情绪失控自然会消失，长期盈利只是水到渠成的结果（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1336s" target="_blank" rel="noopener noreferrer">22:16</a>）。</p>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">数据维度 / 计算环节</th><th style="text-align:left">统计方法或核心参数</th><th style="text-align:left">对应的实战决策</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">Excel 采集表结构</td><td style="text-align:left">仅保留 <strong>Date / FE% / AE% / First</strong> 四列</td><td style="text-align:left">去除干扰字段，快速累计 <strong>500–1000 笔</strong> 客观样本</td></tr><tr><td style="text-align:left">分布桶（Buckets）切分</td><td style="text-align:left">将核心分布带按 <strong>0.1%</strong> 细分，取最高频前两档均值</td><td style="text-align:left">确定第一轮测试用的 <strong>TP（如 0.25%）</strong> 与 <strong>SL（如 0.35%）</strong></td></tr><tr><td style="text-align:left">均值参考（PacTRADES 实测）</td><td style="text-align:left">个人模型实测均值 <strong>AE 0.52%</strong> 对 <strong>FE 0.51%</strong></td><td style="text-align:left">证明 <strong>1 比 1</strong> 甚至小负盈亏比只要配合高胜率同样强力盈利</td></tr><tr><td style="text-align:left">极端值与破产风险</td><td style="text-align:left">统计最大 <strong>AE%</strong> 桶（如 <strong>1.25%–1.5%</strong>）及其历史频次</td><td style="text-align:left">划定不可逾越的最大杠杆红线；最大 FE 不作常规止盈目标</td></tr><tr><td style="text-align:left">合约手数计算公式</td><td style="text-align:left">单笔点数 × 每点美元 × 历史最大连亏次数 ≤ 单日最大风险额度</td><td style="text-align:left">例如 <strong>74 点 × 2 美元 × 3 连亏 ＝ 444 美元 ≤ 800 美元</strong>，对应 <strong>1 手微型</strong></td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>一开始就为了追求“100% 胜率或超高盈亏比”过度拟合数据</strong>：拿着几百条样本反复微调参数只为了凑出从不亏损的完美曲线，结果在实盘一碰就碎；统计的目标是找到可重复执行的稳定分布，而非制造完美幻觉（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=55s" target="_blank" rel="noopener noreferrer">00:55</a>）。</li>
+<li><strong>把最大有利偏移（Max FE）当成日常止盈位置</strong>：看到历史最大曾经涨出 <strong>1.5%</strong> 就每单死拿到 <strong>1.5%</strong>，却忽视了 90% 的行情在半路就会回头，白白把本该落袋的高频利润拖成止损（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=602s" target="_blank" rel="noopener noreferrer">10:02</a>）。</li>
+<li><strong>听到“负盈亏比”就本能拒绝测试</strong>：因为主观偏见排斥 <strong>0.25% 止盈配 0.35% 止损</strong> 之类的测试组合，错失了用宽容止损换取高胜率与稳健心态的可能性（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=912s" target="_blank" rel="noopener noreferrer">15:12</a>、<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=977s" target="_blank" rel="noopener noreferrer">16:17</a>）。</li>
+<li><strong>不统计历史最大连亏就凭感觉定仓位</strong>：不知道自己策略最坏能连亏几次、一次多少点数，一旦碰上正常范围内的 3 连亏就会心态崩溃或直接触发日内强平（<a href="https://www.youtube.com/watch?v=4LZR9sQrOG0&amp;t=1123s" target="_blank" rel="noopener noreferrer">18:43</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>新建一张仅含 <strong>Date、FE、AE、先触达项</strong> 四列的电子表格，在图表回放中完成第一批至少 <strong>500 笔</strong> 样本采集。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>对采集完的 FE 与 AE 百分比做柱状区间分布（按 <strong>0.1%</strong> 切分数据桶），找出落入次数最多的前两个区间并取中值作为初测 TP 与 SL。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>将初测 TP% 与 SL% 重新代入历史 <strong>500 笔</strong> 样本跑出第二轮实战回测，统计实际胜率、净期望以及<strong>最长连续止损次数</strong>。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>设定自己的<strong>单日最大允许亏损金额</strong>，结合历史最长连亏次数与当前标的每点价值，套用算式核定当前最安全的期货合约手数。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在满足稳定正期望且完全不改变核心止损安全线的前提下，再逐步尝试叠加大周期结构或时段过滤（进入后续进阶优化）。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="27-cyoe-ep1-creating-baseline.html">
+          <span class="page-nav-label">← 上一篇 · 第 27 讲</span>
+          <span class="page-nav-title">CYOE 第 1 集：用有利/不利偏移（FE/AE）构建你的统计交易基准</span>
+        </a>
+      </div>
+
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

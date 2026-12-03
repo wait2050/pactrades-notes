@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 11 讲 · 唯一需要的交易模型：摆动突破序列（SBS）全解析 — PacTRADES 交易笔记</title>
+  <meta name="description" content="Stoic Trader 56 分钟系统揭秘摆动突破序列（SBS）六步模型：以“突破—首停—诱多新高—清算二号位—反转确认—目标兑现”串联跨周期分形入场，配合每日三单固定风控计划摆脱导师依赖与认知失调。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="11-stoic-sbs-model">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 11 讲</p>
+        <h1 class="article-title">唯一需要的交易模型：摆动突破序列（SBS）全解析</h1>
+        <p class="article-meta">原片：The Only Trading Model You Will Ever Need - Swing Breakout Sequence | SBS · Stoic Trader · 时长 56:26 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集由 Stoic Trader 主讲，旨在帮助交易者跳出不断追逐高价课程与复杂指标的“导师旋转木马”，回归以市场结构为核心的独立交易能力。全片在确立“每日仅做三笔、只交易单一模型、固定止损止盈”的交易计划之上，完整拆解了 <strong>摆动突破序列（Swing Breakout Sequence，简称 SBS）</strong> 的六步运行逻辑与挂单执行细节。通过 15 秒实盘图表及六位社区交易员在加密、原油等跨市场中的分形案例验证，本课将教你用同一套“清算后反转”序列取代主观预测，实现可复制的机械化执行。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 破除“导师旋转木马”陷阱与交易目标重塑</h3>
+<p>Stoic Trader 开篇直指散户长期亏损的心理症结——<strong>交易导师旋转木马（Trading Guru Carousel）</strong>：交易者不断从一个“圣杯策略”跳到另一个新噱头（从传统零售指标到包装繁琐的高价课程，再到事后挑选的 MT4 盈利截图），结果越学越迷茫，彻底丧失独立读图能力（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=224s" target="_blank" rel="noopener noreferrer">03:44</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=558s" target="_blank" rel="noopener noreferrer">09:18</a>）。作者坦承自己 2020 年入市、2023 年初接触过极度复杂的概念，最终在 2023 年 8 月砍掉一切冗余术语，只保留最底层的<strong>市场结构（Market Structure）</strong>与价格行为（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=347s" target="_blank" rel="noopener noreferrer">05:47</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=581s" target="_blank" rel="noopener noreferrer">09:41</a>）。</p>
+<p>理解本模型前必须先校准核心认知：交易的目标是<strong>赚钱（Make Money）</strong>，而不是扮演预测未来五天或整月走势的“神谕分析师（Oracle Analyst）”（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=767s" target="_blank" rel="noopener noreferrer">12:47</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=815s" target="_blank" rel="noopener noreferrer">13:35</a>）。你不需要解释市场每一根 K 线背后的宏观关联，只需要识别一个<strong>在任意时间周期都能反复重演的单一形态</strong>，通过回测与实盘验证建立自己的执行信心——<strong>不要轻信，去验证（Don't Trust, Verify）</strong>（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=631s" target="_blank" rel="noopener noreferrer">10:31</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=705s" target="_blank" rel="noopener noreferrer">11:45</a>）。</p>
+<h3 id="sub-2">2. 每日交易计划、认知失调与极简短线节奏</h3>
+<p>作者将“能否稳定盈利”归结为对<strong>个人每日交易计划（Daily Trading Plan）</strong>的绝对服从，而非寻找更玄妙的入场指标（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=681s" target="_blank" rel="noopener noreferrer">11:21</a>）：</p>
+<ul>
+<li><strong>每日三单硬性上限</strong>：无论你设定的日内盈利目标是 1000 美元、100 美元还是 10 美元，计划的核心都是<strong>每天只执行 3 笔交易（3 Trades Per Day）</strong>、只做<strong>唯一一种形态（One Setup）</strong>、采用固定风险与固定盈亏目标（例如每单固定风险 100 美元、止盈目标 333 美元，实现约 <strong>1 比 2 至 1 比 3</strong> 盈亏比），一旦做满 3 单无论盈亏立刻收工（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=729s" target="_blank" rel="noopener noreferrer">12:09</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=919s" target="_blank" rel="noopener noreferrer">15:19</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1671s" target="_blank" rel="noopener noreferrer">27:51</a>）。</li>
+<li><strong>警惕认知失调（Cognitive Dissonance）</strong>：如果你口头定下了“每天只做三单、只做单一模型”的规则却频频违背、随意加仓或换策略，大脑就会逐渐不再信任你自己，最终引发情绪失控并重新陷入盲目寻找新“圣杯”的恶性循环（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=911s" target="_blank" rel="noopener noreferrer">15:11</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=949s" target="_blank" rel="noopener noreferrer">15:49</a>）。</li>
+<li><strong>打破“剥头皮无用论”</strong>：主流观点常宣称低周期全是噪音，但作者指出，既然日内计划只需要 3 笔交易，切入 <strong>15 秒图（15-Second Chart）</strong> 往往只需 <strong>30 至 60 分钟</strong>就能抓到完整序列并完成全天任务，大幅减少盯盘煎熬（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1098s" target="_blank" rel="noopener noreferrer">18:18</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1122s" target="_blank" rel="noopener noreferrer">18:42</a>）。</li>
+</ul>
+<h3 id="sub-3">3. SBS 核心逻辑：摆动突破序列（1–6 步）拆解</h3>
+<p><strong>摆动突破序列（Swing Breakout Sequence，SBS）</strong> 建立在一个由<strong>摆动高点（Swing High）</strong>与<strong>摆动低点（Swing Low）</strong>构成的基准结构之上。大多数交易者把全部注意力放在旧方框内寻找买点并把止损紧贴方框下沿，却在假跌破后被扫损并被诱空（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1281s" target="_blank" rel="noopener noreferrer">21:21</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1315s" target="_blank" rel="noopener noreferrer">21:55</a>）。SBS 不依赖猜测方框何时反弹，而是按时间顺序跟踪一套完整的六步流动性清算逻辑（以看涨序列为例，看跌则完全镜像，<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1339s" target="_blank" rel="noopener noreferrer">22:19</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1662s" target="_blank" rel="noopener noreferrer">27:42</a>）：</p>
+<ol>
+<li><strong>步骤 1 — 突破触发（Breakout）</strong>：价格向上突破前摆动高点，<strong>影线刺破即可，无需等待实体收盘</strong>（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1348s" target="_blank" rel="noopener noreferrer">22:28</a>）。此处不直接追涨，因为它只充当序列启动信号。</li>
+<li><strong>步骤 2 — 首次止步回踩（First Stop）</strong>：突破后价格首次回落至原摆动区间附近止跌。这是序列里的第一次激进脉冲机会，但更关键的作用是吸引早盘幸运做多的买方在此上车并产生贪念、不愿及时平仓（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1364s" target="_blank" rel="noopener noreferrer">22:44</a>）。</li>
+<li><strong>步骤 3 — 创新高诱多（New High）</strong>：价格从 2 点弹起创出高于 1 点的新高（偶见等高点，但创出新高最佳），彻底把突破派买家锁在高位；随后自 3 点开启的大幅下跌本身也可作为一笔独立空单（3 到 4，<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1386s" target="_blank" rel="noopener noreferrer">23:06</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1506s" target="_blank" rel="noopener noreferrer">25:06</a>）。</li>
+<li><strong>步骤 4 — 清算二号位（Liquidation of #2）</strong>：价格跌破并扫荡 2 点低点，将 2 点没平仓的贪婪多头彻底打止损，同时诱骗追空者以为空头破位成立而疯狂做空（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1418s" target="_blank" rel="noopener noreferrer">23:38</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1442s" target="_blank" rel="noopener noreferrer">24:02</a>）。</li>
+<li><strong>步骤 5 — 反转确认与最佳入场点（Flip / Reversal）</strong>：<strong>不在 4 点刚刺破时盲目抄底</strong>，而是耐心等待出现清晰的反转形态——通常表现为<strong>双底（Double Bottom）</strong>或<strong>双顶（Double Top）</strong>结构转变（若需更稳妥确认，可切入更低周期观察在 4 点内部走出的小级别 SBS，<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1471s" target="_blank" rel="noopener noreferrer">24:31</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1754s" target="_blank" rel="noopener noreferrer">29:14</a>）。Stoic Trader 习惯在双底突破反转位提前挂<strong>买入止损单（Buy Stop Order）</strong>防止踏空直拉行情，并将止损固定置于 4 点极值外侧，<strong>绝不中途移动止损至保本（Break Even）</strong>（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1489s" target="_blank" rel="noopener noreferrer">24:49</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1606s" target="_blank" rel="noopener noreferrer">26:46</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1646s" target="_blank" rel="noopener noreferrer">27:26</a>）。</li>
+<li><strong>步骤 6 — 目标兑现（Target）</strong>：最终目标指向 3 点新高，但实战中<strong>建议把止盈挂在 3 点高点正下方</strong>，避开高点供给区触发的深度回调折磨（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1623s" target="_blank" rel="noopener noreferrer">27:03</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1907s" target="_blank" rel="noopener noreferrer">31:47</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/aN33qDbqa9s/f1.jpg" alt="图 1：SBS 摆动突破序列六步模型与第 5 步买入止损挂单位置示意" loading="lazy" data-caption="图 1：SBS 摆动突破序列六步模型与第 5 步买入止损挂单位置示意" data-video-url="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1598s" data-mmss="26:38">
+  <figcaption>图 1：SBS 摆动突破序列六步模型与第 5 步买入止损挂单位置示意 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1598s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 26:38</a></figcaption>
+</figure>
+<p>整个流程的核心心法只有一句话：<strong>跟随序列，不要强迫序列（Follow the sequence, don't force it）</strong>——等待 1-2-3-4 自然走完，只在第 5 步概率最高的节点扣动扳机（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1541s" target="_blank" rel="noopener noreferrer">25:41</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1839s" target="_blank" rel="noopener noreferrer">30:39</a>）。</p>
+<h3 id="sub-4">4. 15 秒实盘演示：分形嵌套与高周期摆动过滤</h3>
+<p>在 10:48 至 11:30 不到一小时的 <strong>15 秒图</strong> 实盘复盘中，Stoic Trader 演示了空头主导环境下序列如何层层嵌套展开（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1943s" target="_blank" rel="noopener noreferrer">32:23</a>）：</p>
+<ul>
+<li><strong>空头序列与 1 秒周期微缩确认</strong>：当价格跌破左侧摆动结构开启下跌后，反弹回到前摆动区形成空头 2 点（首停），继续下破形成 3 点新低诱空，随后急拉反抽扫掉 2 点早盘空头止损（4 点），并打印出清晰的看跌反转翻转位（5 点）。切入 <strong>1 秒图</strong> 甚至能看到 4 点内部的微缩翻转，挂出<strong>卖出止损单（Sell Stop Order）</strong>即可顺势拿下目标；更妙的是，在从 5 点跌向 6 点目标的途中，价格自身又再次走出一套全新的分形 SBS（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2141s" target="_blank" rel="noopener noreferrer">35:41</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2213s" target="_blank" rel="noopener noreferrer">36:53</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2297s" target="_blank" rel="noopener noreferrer">38:17</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/aN33qDbqa9s/f2.jpg" alt="图 2：15 秒实盘图表中的空头 SBS 序列、首停清算与反转做空切入" loading="lazy" data-caption="图 2：15 秒实盘图表中的空头 SBS 序列、首停清算与反转做空切入" data-video-url="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2141s" data-mmss="35:41">
+  <figcaption>图 2：15 秒实盘图表中的空头 SBS 序列、首停清算与反转做空切入 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2141s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 35:41</a></figcaption>
+</figure>
+<ul>
+<li><strong>先前有效双底被清算的延续信号</strong>：如果前面某处依托双底走出的反弹曾成功触发一轮上涨，当价格随后再次回落并彻底清算该双底时，往往意味着空头仍在继续向下推进（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2244s" target="_blank" rel="noopener noreferrer">37:24</a>）。</li>
+<li><strong>高周期摆动低点破位后的方向切换规则</strong>：当价格刚刚跌破一个<strong>高周期摆动低点（Higher Timeframe Swing Low）</strong>时，必须停止机械追空，因为此时大概率要迎来向高周期区间内部反弹的反转序列；随后 15 秒图果然紧接着走出“突破 1 — 首停 2 — 新高 3 — 浅扫清算 4 — 双底 5”的看涨 SBS，4 点哪怕仅仅微弱刺破 2 点顶部便已足够触发高胜率多单（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2359s" target="_blank" rel="noopener noreferrer">39:19</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2438s" target="_blank" rel="noopener noreferrer">40:38</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/aN33qDbqa9s/f3.jpg" alt="图 3：跌破高周期摆动低点后的多头 SBS 反转与连续分形推进" loading="lazy" data-caption="图 3：跌破高周期摆动低点后的多头 SBS 反转与连续分形推进" data-video-url="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2438s" data-mmss="40:38">
+  <figcaption>图 3：跌破高周期摆动低点后的多头 SBS 反转与连续分形推进 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2438s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 40:38</a></figcaption>
+</figure>
+<h3 id="sub-5">5. 市场博弈本质：流动性清算而非“神秘算法”</h3>
+<p>视频后段从交易哲学角度拆解了 SBS 屡试不爽的底层原因（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2508s" target="_blank" rel="noopener noreferrer">41:48</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2763s" target="_blank" rel="noopener noreferrer">46:03</a>）：</p>
+<ul>
+<li><strong>真正的订单流就在 K 线上</strong>：你不需要看盘口深度（DOM）里的虚假挂单或幽灵指令，价格从一个摆动点移动到另一个摆动点、不断诱多诱空并清算双方止损的过程，本身就是最真实的订单流（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2508s" target="_blank" rel="noopener noreferrer">41:48</a>）。</li>
+<li><strong>拒绝过度叠加多余条件</strong>：不需要 SMT 背离、不需要行星周期、也不需要死盯特定时间段——唯一值得关注的时间点只有<strong>重大新闻发布时间（News Releases）</strong>，以便主动避开剧烈无序插针（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2547s" target="_blank" rel="noopener noreferrer">42:27</a>）。</li>
+<li><strong>没有 100% 确定的“编码算法”</strong>：市场由买卖压力、恐惧与贪婪驱动；大型机构与央行拉高或砸盘制造假突破，是因为体量庞大必须借助对手方止损单来匹配大额成交（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2601s" target="_blank" rel="noopener noreferrer">43:21</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2738s" target="_blank" rel="noopener noreferrer">45:38</a>）。同时世界上随时可能有大资金突然抛售让任何完美形态失效，因此永远不存在 100% 确定性，唯一解法就是固定风控、机械执行序列（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2697s" target="_blank" rel="noopener noreferrer">44:57</a>）。</li>
+</ul>
+<h3 id="sub-6">6. 六位交易员跨品种与跨周期实战印证</h3>
+<p>Stoic Trader 公布该模型仅一天后，便收到了大量交易员在完全不同市场与时间周期上的复现反馈（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2771s" target="_blank" rel="noopener noreferrer">46:11</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3267s" target="_blank" rel="noopener noreferrer">54:27</a>）：</p>
+<ul>
+<li><strong>Risky Trader 与 Rome 的空头案例</strong>：在看似极其“震荡混乱（Choppy）”的走势中，只要按 1-2-3-4-5-6 标出结构就清澈如水（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2834s" target="_blank" rel="noopener noreferrer">47:14</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2883s" target="_blank" rel="noopener noreferrer">48:03</a>）。Rome 的图表特别印证了一点：<strong>务必在到达最终高/低点前提前止盈离场</strong>，否则价格回踩测试入场位或扫保本后再破位，会白白浪费一笔好单（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2912s" target="_blank" rel="noopener noreferrer">48:32</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/aN33qDbqa9s/f4.jpg" alt="图 4：Rome 的震荡区空头 SBS 标注与目标前提前离场时机示意" loading="lazy" data-caption="图 4：Rome 的震荡区空头 SBS 标注与目标前提前离场时机示意" data-video-url="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2905s" data-mmss="48:25">
+  <figcaption>图 4：Rome 的震荡区空头 SBS 标注与目标前提前离场时机示意 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2905s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 48:25</a></figcaption>
+</figure>
+<ul>
+<li><strong>Eid 与 Muhammad 的多摆动串联</strong>：Eid 完全抛开下方旧方框只聚焦序列，顺利抓到第 5 步并在二次回踩翻转时再补一单（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2959s" target="_blank" rel="noopener noreferrer">49:19</a>）；Muhammad 的图表则展现了嵌套序列的威力——一次 4 点深扫同时清算了前一大摆动与小摆动的两个 2 号位，“一石二鸟（Killing two rabbits with one shot）”后爆发强力拉升（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3055s" target="_blank" rel="noopener noreferrer">50:55</a>–<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3103s" target="_blank" rel="noopener noreferrer">51:43</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/aN33qDbqa9s/f5.jpg" alt="图 5：嵌套 SBS 清算大小双级别 2 号位（一石二鸟）的多周期共振案例" loading="lazy" data-caption="图 5：嵌套 SBS 清算大小双级别 2 号位（一石二鸟）的多周期共振案例" data-video-url="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3096s" data-mmss="51:36">
+  <figcaption>图 5：嵌套 SBS 清算大小双级别 2 号位（一石二鸟）的多周期共振案例 · <a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3096s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 51:36</a></figcaption>
+</figure>
+<ul>
+<li><strong>加密货币（K Trader）与原油（Skyhigh Trading）验证</strong>：即便遮去时间周期和 K 线细节（如同折线图），加密市场与原油期货依然精准重演 1-2-3-4-5-6 序列，证明分形结构跨品种、跨周期普适有效（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3117s" target="_blank" rel="noopener noreferrer">51:57</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=3245s" target="_blank" rel="noopener noreferrer">54:05</a>）。</li>
+</ul>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">每日交易纪律</td><td style="text-align:left">每天最多 <strong>3 笔</strong>交易，只做单一 SBS 模型</td><td style="text-align:left">每单固定风险与目标（如 1 比 2 至 1 比 3），做满 3 单即停手，杜绝认知失调</td></tr><tr><td style="text-align:left">序列启动（1–2–3）</td><td style="text-align:left">1 破摆动高低点（影线即可）-&gt; 2 首停回踩 -&gt; 3 创出新极值</td><td style="text-align:left">1 和 2 仅作观察与定位，绝不盲目追突破；3 负责诱多/诱空锁住对手盘</td></tr><tr><td style="text-align:left">清算与入场（4–5）</td><td style="text-align:left">4 刺破清算 2 号位 -&gt; 5 走出双底/双顶或微缩结构翻转</td><td style="text-align:left">不在 4 点盲目接飞刀；待 5 点确认后挂买入/卖出止损单（或限价/市价），止损放 4 点外侧</td></tr><tr><td style="text-align:left">止损与止盈管理</td><td style="text-align:left">固定止损<strong>绝不移至保本</strong>；止盈设在 3 点极值<strong>正内侧</strong></td><td style="text-align:left">规避接近 3 点高/低点时的供给区深度回撤，稳定锁定核心利润段</td></tr><tr><td style="text-align:left">高周期结构过滤</td><td style="text-align:left">当价格刚刚跌破高周期摆动低点（或涨破高周期高点）</td><td style="text-align:left">警惕顺势方向延续陷阱，预期并等待反方向回到高周期区间内部的 SBS 反转</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>死盯旧方框盲目挂单并把止损紧贴方框</strong>：只看回踩区不看清算序列，止损放得太窄极易在 4 号位扫流动性时被洗出，随后又在恐慌中追反方向（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1281s" target="_blank" rel="noopener noreferrer">21:21</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1323s" target="_blank" rel="noopener noreferrer">22:03</a>）。</li>
+<li><strong>试图在 1 号突破点追单或在 4 号清算点徒手接飞刀</strong>：未等 1-2-3-4 完整成型就强迫交易，或者不等第 5 步双底/双顶翻转确认便提前抄底摸顶（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1471s" target="_blank" rel="noopener noreferrer">24:31</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1525s" target="_blank" rel="noopener noreferrer">25:25</a>）。</li>
+<li><strong>中途把止损移到保本位并死扛到极值最高/最低点</strong>：第 3 步极值外侧常触发剧烈二次回踩，移动保本或贪心等完全打穿极值往往导致原本盈利的单子被打保本出局（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1623s" target="_blank" rel="noopener noreferrer">27:03</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=1646s" target="_blank" rel="noopener noreferrer">27:26</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2912s" target="_blank" rel="noopener noreferrer">48:32</a>）。</li>
+<li><strong>叠加过多冗余过滤条件与频繁违背日计划</strong>：强行捆绑 SMT、时间玄学或各类指标，或者超额开单破坏“每日三单”规则，导致自我怀疑并再次陷入花钱买课的死循环（<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=911s" target="_blank" rel="noopener noreferrer">15:11</a>、<a href="https://www.youtube.com/watch?v=aN33qDbqa9s&amp;t=2793s" target="_blank" rel="noopener noreferrer">46:33</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>写下一份明确且可量化的每日交易计划（每日目标、单笔固定风险、固定 <strong>3 笔</strong>交易上限），承诺连续 30 天不违背。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在自己常用的品种（股指期货、加密或原油）历史图表上，从 1 分钟或 15 秒周期入手，手动标出至少 30 组完整的 1-2-3-4-5-6 摆动突破序列。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>统计若只在第 5 步翻转确认位用止损挂单（Stop Order）入场、止损放 4 点外侧且不移保本、止盈放 3 点极值前方的胜率与盈亏比。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>检查所有失败的 SBS 案例，核对当时是否正巧撞上高周期摆动高低点被突破后的反向回归，或重大财经新闻发布时段的无序剧烈波动。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在模拟盘进行前瞻测试（Forward Test），严格做到“每日只抓 3 笔最清晰的序列、做完即关软件”，逐步建立对单一模型的肌肉记忆。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="10-full-strategy-tutorial.html">
+          <span class="page-nav-label">← 上一篇 · 第 10 讲</span>
+          <span class="page-nav-title">你唯一需要掌握的交易策略：从市场本质到分形执行全教程</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="12-nq-review-2024-03-05.html">
+          <span class="page-nav-label">下一篇 · 第 12 讲 →</span>
+          <span class="page-nav-title">NQ 实战复盘 2024-03-05：高周期未缓解区、真假翻转与价格预期</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 27 讲 · CYOE 第 1 集：用有利/不利偏移（FE/AE）构建你的统计交易基准 — PacTRADES 交易笔记</title>
+  <meta name="description" content="开启《打造自己的优势（CYOE）》系列第 1 集：摆脱“Trust me bro”式盲从，解释为何“仓位定位比精确入场更重要”，并系统教学如何围绕单一常数数据点（午夜开盘价/Globex开盘价/结算价）与固定时间锚点，收集 500 至 1000 笔交易的最大有利偏移（FE）与最大不利偏移（AE）百分比基准。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="27-cyoe-ep1-creating-baseline">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 27 讲</p>
+        <h1 class="article-title">CYOE 第 1 集：用有利/不利偏移（FE/AE）构建你的统计交易基准</h1>
+        <p class="article-meta">原片：Step 1. Creating a baseline | CYOE Ep.1 · PacTRADES · 时长 23:08 · <a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本课正式开启 PacTRADES 从纯价格行为迈向<strong>数据驱动与统计学交易（Statistical Trading）</strong>的全新系列《Create Your Own Edge（打造属于你自己的优势）》。核心思想在于摆脱“感觉要涨了”的主观臆断和网上充斥的口头经验，通过记录海量历史数据把交易变成一套可验证、有明确胜算的机械系统。作为整套数据工程的第一步，本课手把手教你剥离复杂的多变量干扰，围绕<strong>一个固定数据点</strong>与<strong>两个固定时间锚点</strong>，采集 <strong>500 至 1000 笔</strong> 样本的<strong>有利偏移（FE）</strong>与<strong>不利偏移（AE）</strong>百分比，建立起属于你自己的统计基准（Baseline）。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 为什么要亲手用数据建立自己的交易优势</h3>
+<p>互联网上充斥着各种看似神乎其神的交易概念——供需区、公允价值缺口（FVG）、逆转 FVG（IFVG）乃至统计模型，但本质上都只是“相信我哥们（Trust me bro）”的口头保证，包括 PacTRADES 自己讲的内容也不该盲信（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=104s" target="_blank" rel="noopener noreferrer">01:44</a>）。亲手采集数据并构建优势带来两大无可替代的价值：</p>
+<ul>
+<li><strong>验证真伪与掌控责任</strong>：拥有第一手大样本数据后，你可以客观验证或证伪任何人的策略说法；更重要的是，当系统是你自己用几百上千组数据验证出来的，盈亏责任完全归于自己，执行时不再怀疑或甩锅给别人（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=136s" target="_blank" rel="noopener noreferrer">02:16</a>）。</li>
+<li><strong>剥离情绪与建立机械纪律</strong>：参考统计学交易员 Austin Clark 的理念，交易中要彻底消灭“我感觉它会这么走”，代之以“数据表明会发生什么”（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=189s" target="_blank" rel="noopener noreferrer">03:09</a>）。虽然交易情绪永远不会彻底消失，但当你熟知自己系统的平均盈利、平均亏损、破产风险和入场胜率后，就不会再靠祈祷持仓，而是能够机械重复执行（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=221s" target="_blank" rel="noopener noreferrer">03:41</a>）。</li>
+</ul>
+<h3 id="sub-2">2. 颠覆认知的核心观点：定位大于精确（Positioning &gt; Precision）</h3>
+<p>在正式采集数据前，PacTRADES 给出了一条与传统短线教学截然不同的关键原则：<strong>你具体使用哪一种入场模型其实根本不重要</strong>（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=319s" target="_blank" rel="noopener noreferrer">05:19</a>）。无论你习惯用 FVG、IFVG、区域 50%、走势起点（Origin）、SNDR，甚至均线交叉、布林带或 VWAP 拒绝，这些都只是你观察市场的“滤镜”，数据统计的作用是为你的滤镜加上客观尺度（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=335s" target="_blank" rel="noopener noreferrer">05:35</a>）。</p>
+<p>更进一步，他提出<strong>交易更讲究定位（Positioning），而非追求极致的精确度（Precision）</strong>（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=353s" target="_blank" rel="noopener noreferrer">05:53</a>）。很多交易者沉迷于寻找卡在极值尖端的“完美入场”，幻想着只要止损极窄就能拿到 <strong>1 比 5、1 比 10 甚至 700 比 1</strong> 的梦幻盈亏比，结果却充满焦虑与踏空。如果换成“定位思维”——只要数据证明在某个区域站队做多具备正期望，且上方存在高概率被价格回访的数据锚点，你在更宽容的区域安稳入场反而能获得更高的长期收益与心理平静（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=384s" target="_blank" rel="noopener noreferrer">06:24</a>）。</p>
+<h3 id="sub-3">3. 第一步实操：测量有利偏移（FE）与不利偏移（AE）</h3>
+<p>建立基准并不需要一上来就设定止损、止盈或计算胜率，第一步唯一要测量的是两个客观距离指标（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=487s" target="_blank" rel="noopener noreferrer">08:07</a>）：</p>
+<ul>
+<li><strong>有利偏移（Favorable Excursion，FE）</strong>：在规定时间窗口内，入场之后价格顺着你的方向<strong>最多走出去多远</strong>。</li>
+<li><strong>不利偏移（Adverse Excursion，AE）</strong>：在同一时间窗口内，入场之后价格逆着你的方向<strong>最多回调或亏损多远</strong>。</li>
+</ul>
+<p>测量时必须严守<strong>两项铁律</strong>：第一，<strong>不考虑是否平仓或被打止损</strong>，只记录整个时间段内触及过的最远极值；第二，<strong>所有距离必须统一用百分比（%）而非点数记录</strong>——因为今天 NQ 的 <strong>0.5%</strong> 可能是 100 点，十年后指数翻倍 <strong>0.5%</strong> 可能对应 200 点，只有百分比才是跨周期恒定不变的标尺（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=511s" target="_blank" rel="noopener noreferrer">08:31</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=534s" target="_blank" rel="noopener noreferrer">08:54</a>）。</p>
+<p>具体操作采用“<strong>双时间锚点 + 单一常数数据点</strong>”框架（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=579s" target="_blank" rel="noopener noreferrer">09:39</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=629s" target="_blank" rel="noopener noreferrer">10:29</a>）：</p>
+<ol>
+<li><strong>划定固定时间锚点</strong>：例如采用与 Austin Clark 类似的<strong>美东时间 08:00（纽约盘初）至 16:00（纽约收盘）</strong>作为唯一观测时段，确保样本口径完全一致。</li>
+<li><strong>选定一个每日恒定出现的数据点</strong>：推荐从<strong>午夜开盘价（Midnight Open，美东 00:00）</strong>、<strong>Globex 开盘价（18:00 K 线）</strong>或 <strong>期货结算价（Settlement，可在 CME 官网查 NQ Settlement）</strong> 中任选其一，因为它们每天必然在图表上出现（也可使用 Austin Clark 发布的 Midnight Snap 指标辅助统计触达率）（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=638s" target="_blank" rel="noopener noreferrer">10:38</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=698s" target="_blank" rel="noopener noreferrer">11:38</a>）。</li>
+<li><strong>只做单变量定向测试</strong>：如果当日价格低于你的锚定数据点且你的入场模型触发，则以该数据点为方向目标做多，记录到收盘前最远的 FE% 和 AE%，坚持用单个变量跑通 <strong>500 至 1000 笔</strong> 历史图表复盘（严禁直接用真钱或自营考核账户试错）（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=731s" target="_blank" rel="noopener noreferrer">12:11</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=898s" target="_blank" rel="noopener noreferrer">14:58</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/8VvcGtVJ5pw/f1.jpg" alt="图 1：固定时间锚点（美东08:00至收盘）内测量最大有利偏移FE与不利偏移AE" loading="lazy" data-caption="图 1：固定时间锚点（美东08:00至收盘）内测量最大有利偏移FE与不利偏移AE" data-video-url="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=605s" data-mmss="10:05">
+  <figcaption>图 1：固定时间锚点（美东08:00至收盘）内测量最大有利偏移FE与不利偏移AE · <a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=605s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 10:05</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 如何从基准汇总读出“破产风险”与“均值定位”</h3>
+<p>当 <strong>500 至 1000 笔</strong> 样本录入表格后，你需要从中提取 FE 与 AE 各自的三个核心数字：<strong>最大值（Max）</strong>、<strong>平均值（Average）</strong>与<strong>最常出现频率区间（Most Frequent / Buckets）</strong>（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=746s" target="_blank" rel="noopener noreferrer">12:26</a>）。哪怕表面上看起来“最大 AE 大于最大 FE”、“平均 AE（如 0.48%）大于平均 FE（如 0.25%）”，也完全不代表你的策略是亏损的——这些数字真正的作用是揭示风险底线与最佳入场区（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=780s" target="_blank" rel="noopener noreferrer">13:00</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=913s" target="_blank" rel="noopener noreferrer">15:13</a>）：</p>
+<figure class="article-figure">
+  <img src="../assets/frames/8VvcGtVJ5pw/f2.jpg" alt="图 2：500至1000笔大样本统计模板：有利偏移与不利偏移的最大值、均值与高频分布" loading="lazy" data-caption="图 2：500至1000笔大样本统计模板：有利偏移与不利偏移的最大值、均值与高频分布" data-video-url="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=771s" data-mmss="12:51">
+  <figcaption>图 2：500至1000笔大样本统计模板：有利偏移与不利偏移的最大值、均值与高频分布 · <a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=771s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 12:51</a></figcaption>
+</figure>
+<ul>
+<li><strong>最大 AE × 出现频率/连续次数 ＝ 破产风险（Risk of Ruin）</strong>：例如历史最大不利偏移区间 <strong>0.7% 至 0.75%</strong> 共出现过 <strong>10 次</strong>，且极端连续出现过 <strong>3 次</strong>（合计 <strong>2.1%</strong> 逆向波动），你就能据此倒推出账户绝对不能爆仓的最大合约手数，永远按最坏情况设计风控（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=798s" target="_blank" rel="noopener noreferrer">13:18</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=856s" target="_blank" rel="noopener noreferrer">14:16</a>）。</li>
+<li><strong>利用平均 AE 反向构建高胜率定位</strong>：假如样本显示模型每次入场平均会逆向走 <strong>0.48%</strong>，那么当价格在实盘中偏离入场区越接近、甚至超出 <strong>0.48%</strong> 时，如果再次出现第二根入场信号且目标数据点仍在上方，向目标回归的概率就会显著飙升（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=930s" target="_blank" rel="noopener noreferrer">15:30</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=978s" target="_blank" rel="noopener noreferrer">16:18</a>）。</li>
+<li><strong>过滤早产信号验证改进（A/B 测试）</strong>：如果基准统计发现“先走入回撤、往往有两次入场机会”，你可以直接剔除所有第 1 次信号、只统计第 2 次信号作为新数据集，通常就能看到 FE 均值上升而 AE 均值下降，从而脱离 K 线微观纠结、只靠统计分布找到更优的图表站队区间（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=1022s" target="_blank" rel="noopener noreferrer">17:02</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=1214s" target="_blank" rel="noopener noreferrer">20:14</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/8VvcGtVJ5pw/f3.jpg" alt="图 3：利用平均不利偏移建立定位优势：价格偏离均值越远回归锚定数据点概率越高" loading="lazy" data-caption="图 3：利用平均不利偏移建立定位优势：价格偏离均值越远回归锚定数据点概率越高" data-video-url="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=978s" data-mmss="16:18">
+  <figcaption>图 3：利用平均不利偏移建立定位优势：价格偏离均值越远回归锚定数据点概率越高 · <a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=978s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 16:18</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心概念 / 步骤</th><th style="text-align:left">设定标准与操作方式</th><th style="text-align:left">解决的关键问题</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">统计基准度量单位</td><td style="text-align:left">一律使用<strong>百分比（%）</strong>记录波动距离，不用绝对点数</td><td style="text-align:left">消除不同年份指数点位翻倍造成的历史数据失真</td></tr><tr><td style="text-align:left">固定时间与数据锚点</td><td style="text-align:left">固定每日观测时段（如美东 <strong>08:00–16:00</strong>）+ 单一数据点（午夜开盘/Globex/结算价）</td><td style="text-align:left">控制只测试<strong>单变量</strong>，确保 500–1000 笔样本口径统一</td></tr><tr><td style="text-align:left">有利/不利偏移（FE/AE）</td><td style="text-align:left">不设止损止盈，纯记录入场后至收盘前的最远顺向与逆向极值</td><td style="text-align:left">客观还原价格真实运行空间，不被主观出场干扰</td></tr><tr><td style="text-align:left">破产风险（Risk of Ruin）</td><td style="text-align:left">结合极端 AE 分布桶及其最大连续发生次数（如 <strong>0.7% × 3 = 2.1%</strong>）</td><td style="text-align:left">按历史最坏连续回撤反推安全手数，彻底避免爆仓</td></tr><tr><td style="text-align:left">定位优化与次级过滤</td><td style="text-align:left">比较“第 1 次入场”与“仅做第 2 次深度入场”或对比 AE/FE 先触达比例（如 70%/30%）</td><td style="text-align:left">不换入场模型也能大幅抬高正期望与胜率</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>一上来就想直接抄作业拿去实盘赚钱</strong>：CYOE 系列不是“明天就能照搬下单”的快餐策略，而是需要耐心回溯 <strong>500 至 1000 笔</strong> 图表、建立个人数据库的重体力基础工程（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=48s" target="_blank" rel="noopener noreferrer">00:48</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=64s" target="_blank" rel="noopener noreferrer">01:04</a>）。</li>
+<li><strong>过度迷信精准入场与超高盈亏比</strong>：执着于抓极值尖端来凑 <strong>1 比 5</strong> 或 <strong>1 比 10</strong> 盈亏比往往徒增焦虑，忽略了大概率定位区域与均值回归空间同样能创造稳定正期望（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=362s" target="_blank" rel="noopener noreferrer">06:02</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=1174s" target="_blank" rel="noopener noreferrer">19:34</a>）。</li>
+<li><strong>收集数据时一边画止损止盈一边算盈亏比</strong>：在基准测试阶段就预设固定止损或用点数统计，会提前污染原始分布样本，让你永远不知道自己平时到底有多大回撤与潜在空间（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=511s" target="_blank" rel="noopener noreferrer">08:31</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=1306s" target="_blank" rel="noopener noreferrer">21:46</a>）。</li>
+<li><strong>同时往测试里塞入过多变量</strong>：初期不选单个每天必现的恒定数据点，而是混杂多套形态、多个品种和多个时段，会导致样本失效、完全无法归因（<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=629s" target="_blank" rel="noopener noreferrer">10:29</a>、<a href="https://www.youtube.com/watch?v=8VvcGtVJ5pw&amp;t=1239s" target="_blank" rel="noopener noreferrer">20:39</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>明确自己的固定观察时段（例如美东 <strong>08:00 至 16:00</strong>）并选定<strong>唯一一个常数数据点</strong>（午夜开盘价、Globex 开盘价或 NQ 结算价）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>选定你目前最熟悉的一种<strong>唯一入场信号</strong>（如 FVG、IFVG、区域 50% 或 SNDR），承诺在测试期内不更换模型。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在历史回放图表中不设任何止损止盈，纯粹朝向该数据点方向记录入场后至收盘前的 <strong>FE%</strong>、<strong>AE%</strong> 以及两者谁先达到极值。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>坚持填满 <strong>500 笔</strong>（理想 <strong>1000 笔</strong>）独立历史样本，切勿用真实资金或考核账号来凑数据量。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>完成采集后先算出 FE 与 AE 各自的最大值、平均值与分布区间，为下一集“数据解读与止盈止损反推”做好准备。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="26-people-lie-math-does-not.html">
+          <span class="page-nav-label">← 上一篇 · 第 26 讲</span>
+          <span class="page-nav-title">人不老实，数学不会撒谎：鲍威尔讲话日的流动性扫荡与 1 比 3 概率优势</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="28-cyoe-ep2-interpret-data.html">
+          <span class="page-nav-label">下一篇 · 第 28 讲 →</span>
+          <span class="page-nav-title">CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

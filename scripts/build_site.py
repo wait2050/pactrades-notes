@@ -24,10 +24,18 @@ REPO_URL = "https://github.com/wait2050/pactrades-notes"
 SITE_TITLE = "PacTRADES 交易笔记"
 SITE_SUBTITLE = "市场结构 · 供需区域 · 叙事与执行"
 SITE_INTRO = (
-    "系统化整理 PacTRADES 核心九讲与 Stoic Trader 完整策略串联教程，"
-    "覆盖市场结构、嵌套供需区、叙事预期、区间识别、入场模型与交易管理。"
-    "每讲均按原片时间轴提炼机械规则、常见误区与实操复盘清单，并附高清图表关键帧。"
+    "系统化整理 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 模型、"
+    "15 集 NQ 盘中实战复盘（含 NFP、FOMC、Seek & Destroy 等场景）以及 2 集 CYOE 数据与系统构建教程，"
+    "共收录 28 部视频精讲与 1 篇全系列串通总览（全站 29 页）。每讲均按原片时间轴提炼机械规则、常见误区与实操复盘清单，并附高清图表关键帧。"
 )
+
+GROUP_DISPLAY_MAP: dict[str, str] = {
+    "体系总览": "体系总览",
+    "PacTRADES 核心课": "PacTRADES 核心九讲",
+    "完整策略串联": "Stoic Trader 完整策略与 SBS 模型",
+    "PacTRADES NQ 实战复盘": "PacTRADES NQ 实战复盘（15 集）",
+    "PacTRADES CYOE 数据与系统构建": "PacTRADES CYOE 数据与系统构建（2 集）",
+}
 
 THEME_INIT_SCRIPT = (
     "<script>(function(){try{var t=localStorage.getItem('pactrades-theme');"
@@ -559,38 +567,59 @@ def render_lesson_page(
 """
 
 
+def render_lesson_item(note: Note) -> str:
+    """Render a single numbered lesson list item."""
+    en_line = (
+        f'\n            <p class="lesson-en">{html.escape(note.en_title)}</p>'
+        if note.num != "00" and note.en_title
+        else ""
+    )
+    duration_span = (
+        f'<span class="lesson-duration">{html.escape(note.duration)}</span>'
+        if note.duration
+        else ""
+    )
+    summary_line = (
+        f'\n            <p class="lesson-summary">{html.escape(note.summary)}</p>'
+        if note.summary
+        else ""
+    )
+    return (
+        f'          <li class="lesson-item" data-search="{html.escape(note.search_blob, quote=True)}">\n'
+        f'            <span class="lesson-num">{html.escape(note.num)}</span>\n'
+        f'            <div class="lesson-body">\n'
+        f'              <div class="lesson-head">\n'
+        f'                <a class="lesson-link" href="pages/{html.escape(note.slug, quote=True)}.html">{html.escape(note.title)}</a>\n'
+        f"                {duration_span}\n"
+        f"              </div>{en_line}{summary_line}\n"
+        f"            </div>\n"
+        f"          </li>"
+    )
+
+
 def render_index_page(notes: list[Note]) -> str:
-    """Render the clean editorial index.html page."""
-    items_html: list[str] = []
+    """Render the clean editorial index.html page with typographic section groups."""
+    groups: list[tuple[str, list[Note]]] = []
     for note in notes:
-        en_line = (
-            f'\n        <p class="lesson-en">{html.escape(note.en_title)}</p>'
-            if note.num != "00" and note.en_title
-            else ""
-        )
-        duration_span = (
-            f'<span class="lesson-duration">{html.escape(note.duration)}</span>'
-            if note.duration
-            else ""
-        )
-        summary_line = (
-            f'\n        <p class="lesson-summary">{html.escape(note.summary)}</p>'
-            if note.summary
-            else ""
-        )
-        items_html.append(
-            f'      <li class="lesson-item" data-search="{html.escape(note.search_blob, quote=True)}">\n'
-            f'        <span class="lesson-num">{html.escape(note.num)}</span>\n'
-            f'        <div class="lesson-body">\n'
-            f'          <div class="lesson-head">\n'
-            f'            <a class="lesson-link" href="pages/{html.escape(note.slug, quote=True)}.html">{html.escape(note.title)}</a>\n'
-            f"            {duration_span}\n"
-            f"          </div>{en_line}{summary_line}\n"
-            f"        </div>\n"
-            f"      </li>"
+        label = GROUP_DISPLAY_MAP.get(note.group, note.group or "其他")
+        if not groups or groups[-1][0] != label:
+            groups.append((label, [note]))
+        else:
+            groups[-1][1].append(note)
+
+    groups_html: list[str] = []
+    for label, group_notes in groups:
+        items_str = "\n".join(render_lesson_item(n) for n in group_notes)
+        groups_html.append(
+            f'      <section class="lesson-group">\n'
+            f'        <h2 class="group-heading">{html.escape(label)}</h2>\n'
+            f'        <ol class="lesson-list">\n'
+            f"{items_str}\n"
+            f"        </ol>\n"
+            f"      </section>"
         )
 
-    list_body = "\n".join(items_html)
+    groups_body = "\n".join(groups_html)
     empty_hidden = " hidden" if notes else ""
 
     return f"""<!DOCTYPE html>
@@ -619,7 +648,7 @@ def render_index_page(notes: list[Note]) -> str:
           type="search"
           id="lesson-search"
           class="search-input"
-          placeholder="搜索课程编号、标题或关键词（例如：市场结构、供需区、叙事、入场、止损）…"
+          placeholder="搜索课程编号、标题或关键词（例如：市场结构、供需区、SBS、NFP、CYOE）…"
           aria-label="搜索课程"
           autocomplete="off"
         >
@@ -628,9 +657,9 @@ def render_index_page(notes: list[Note]) -> str:
     </header>
 
     <main>
-      <ol class="lesson-list" id="lesson-list">
-{list_body}
-      </ol>
+      <div id="lesson-groups">
+{groups_body}
+      </div>
       <p class="empty-search" id="empty-search"{empty_hidden}>未找到匹配的课程笔记。</p>
     </main>
 
@@ -647,7 +676,7 @@ def render_index_page(notes: list[Note]) -> str:
 
 
 def sort_key(note: Note) -> tuple[int, str]:
-    """Order 00-overview first, then 01..09, then 10."""
+    """Order 00-overview first, then 01..28."""
     try:
         return (int(note.num), note.slug)
     except ValueError:
@@ -665,9 +694,11 @@ def load_notes() -> list[Note]:
         meta, body = parse_frontmatter(raw, path.stem)
         plain_body = re.sub(r"[#*_`>\[\]()!|]", " ", body)
         plain_body = re.sub(r"\s+", " ", plain_body).strip()
+        group_label = GROUP_DISPLAY_MAP.get(meta["group"], meta["group"])
         search_blob = " ".join(
             [
                 meta["num"],
+                group_label,
                 meta["title"],
                 meta["en_title"],
                 meta["summary"],

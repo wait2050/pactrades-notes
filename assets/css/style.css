@@ -203,6 +203,28 @@ button {
 
 /* Numbered Reading List (No cards, no grids, no pills) */
 
+.lesson-group {
+  margin-top: 2.75rem;
+}
+
+.lesson-group:first-child {
+  margin-top: 1.75rem;
+}
+
+.lesson-group[hidden] {
+  display: none;
+}
+
+.group-heading {
+  margin: 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
 .lesson-list {
   list-style: none;
   margin: 0;

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 25 讲 · 顺势做多的标准周一：分形结构识别与预期收益差追踪 — PacTRADES 交易笔记</title>
+  <meta name="description" content="复盘 2024 年 7 月 8 日 NQ 顺势做多全过程，拆解 2 分钟分形延续 K 线的 CHoCH 假信号识别、失效需求区过滤、失败破位后的扫低多单，以及如何用周度期望收益（25R）对比实盘收益（9R）来收敛执行差距。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="25-monday-long-2024-07-08">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 25 讲</p>
+        <h1 class="article-title">顺势做多的标准周一：分形结构识别与预期收益差追踪</h1>
+        <p class="article-meta">原片：Please tell me that you longed today... | NQ DayTrading Review Monday July 8th, 2024 · PacTRADES · 时长 21:31 · <a href="https://www.youtube.com/watch?v=QgqFXsQF0PE" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本课以 2024 年 7 月 8 日（周一）纳指期货（NQ）的典型顺势多头日为例，示范如何在高周期多头结构下保持耐心，等到价格真正回到<strong>未缓解需求区（Unmitigated Demand Zone）</strong>后再介入做多。除了拆解开盘前后的两笔 <strong>1 比 3</strong> 多单，课程还重点澄清了低周期分形中极易看错的假结构转换，并首次完整提出“理论回测期望收益 vs 实盘实际收益”的周度绩效差距概念。掌握这套分析与复盘框架，能帮助交易者把注意力从“强行抓每一根 K 线”转向“用数据缩小执行误差”。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 盘前高周期定位：4 小时与 15 分钟双多头共振</h3>
+<p>美股开盘前，高周期背景已经非常明确：价格在 <strong>15 分钟</strong> 周期走出<strong>内部结构突破（Internal Break of Structure，IBOS）</strong>后，紧接着在 <strong>4 小时</strong> 周期也出现了看涨<strong>结构特征转换（Change of Character，CHoCH）</strong>，且市场此前几乎每天都在刷新历史新高（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=17s" target="_blank" rel="noopener noreferrer">00:17</a>）。当价格向上刺破前高时，<strong>15 分钟</strong> 下方的低点便正式成为<strong>受保护低点（Protected Low）</strong>，盘前核心预期就是等待价格回踩后继续顺势做多（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=53s" target="_blank" rel="noopener noreferrer">00:53</a>）。</p>
+<p>在筛选 <strong>15 分钟</strong> 回调目标时，图上绝大多数需求区都已经被彻底回补失效，只有两个位置虽然上沿被轻触过，但回补深度仍在 <strong>25% 至 30%（不超过 50%）</strong>以内，因此被列为开盘后的两大重点观察区（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=70s" target="_blank" rel="noopener noreferrer">01:10</a>）。策略非常纯粹：切换至 <strong>2 分钟</strong> 周期，耐心等待价格踩入这两处区域并出现看涨 CHoCH 后再做多（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=108s" target="_blank" rel="noopener noreferrer">01:48</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/QgqFXsQF0PE/f1.jpg" alt="图 1：开盘前15分钟看涨结构下仅保留的两个未完全缓解需求区" loading="lazy" data-caption="图 1：开盘前15分钟看涨结构下仅保留的两个未完全缓解需求区" data-video-url="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=101s" data-mmss="01:41">
+  <figcaption>图 1：开盘前15分钟看涨结构下仅保留的两个未完全缓解需求区 · <a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=101s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 01:41</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 分形铁律与失效过滤：连续创低 K 线不能构成 CHoCH</h3>
+<p>开盘后价格触及第一处上方需求区并向上留出影线，很多交易者会误以为这里在 <strong>2 分钟</strong> 已经出现了看涨 CHoCH 并急于进场，但 PacTRADES 指出这正是致命陷阱（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=132s" target="_blank" rel="noopener noreferrer">02:12</a>）。根据<strong>分形结构（Fractal Structure）</strong>规则，当下一根 K 线跌破前一根 K 线低点时，微观下跌趋势正在延续；<strong>任何仍在延续当前趋势的 K 线高点，都不能用来作为反向 CHoCH 的触发点</strong>，真正有效的 CHoCH 必须等待价格重新突破前上方那根虚线对应的高点（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=157s" target="_blank" rel="noopener noreferrer">02:37</a>）。</p>
+<p>随后的走势印证了这一规则：价格既没有突破真正有效的 CHoCH 虚线，又直接向下击穿了第一处需求区的底部（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=188s" target="_blank" rel="noopener noreferrer">03:08</a>）。<strong>一旦需求区被彻底击穿，就说明短期供给占优，该区域与衍生出的后续反弹信号全部作废</strong>（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=238s" target="_blank" rel="noopener noreferrer">03:58</a>）。尽管市场随后出现一次向上扫高的波动，但因为原本支撑它的需求区已经失效，任何在其上建立的看涨 CHoCH 都属于无效交易想法（Null and Void），唯一正确的做法是管住手，等待价格进一步跌入最深处的<strong>起源区（Origin）</strong>（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=271s" target="_blank" rel="noopener noreferrer">04:31</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/QgqFXsQF0PE/f2.jpg" alt="图 2：2分钟分形延续K线并非有效CHoCH，必须等待突破前高虚线确认" loading="lazy" data-caption="图 2：2分钟分形延续K线并非有效CHoCH，必须等待突破前高虚线确认" data-video-url="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=188s" data-mmss="03:08">
+  <figcaption>图 2：2分钟分形延续K线并非有效CHoCH，必须等待突破前高虚线确认 · <a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=188s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 03:08</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 第一笔 1 比 3 多单：起源需求区确认与止损安置逻辑</h3>
+<p>耐心等到美东早盘继续推进后，价格踩入 <strong>15 分钟受保护低点</strong> 上方的最后一处核心起源需求区（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=311s" target="_blank" rel="noopener noreferrer">05:11</a>）。此时 <strong>15 分钟</strong> 先走出新的内部结构突破，刷新了需求区边界（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=415s" target="_blank" rel="noopener noreferrer">06:55</a>），随后价格彻底打入最底部的未缓解区域并触发 <strong>2 分钟</strong> 看涨 CHoCH（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=446s" target="_blank" rel="noopener noreferrer">07:26</a>）。</p>
+<p>在确定具体进场位时，PacTRADES 观察整个上涨推动段内的所有小分形：前两处分形已被顺手回补，<strong>仅剩最下方那处贴近折价区（Equilibrium 下方）的未缓解分形区</strong>（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=477s" target="_blank" rel="noopener noreferrer">07:57</a>）。他在该区域挂单做多，<strong>将止损放在最近一根收跌阴线（Down-close Candle）下方</strong>（类似智能资金概念中的订单块），以 <strong>1 比 3 盈亏比（3R）</strong> 为目标；价格精准回踩接单后一路拉升止盈（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=530s" target="_blank" rel="noopener noreferrer">08:50</a>、<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=563s" target="_blank" rel="noopener noreferrer">09:23</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/QgqFXsQF0PE/f3.jpg" alt="图 3：价格回踩15分钟起源需求区并触发2分钟CHoCH后的第一笔1比3多单止盈" loading="lazy" data-caption="图 3：价格回踩15分钟起源需求区并触发2分钟CHoCH后的第一笔1比3多单止盈" data-video-url="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=563s" data-mmss="09:23">
+  <figcaption>图 3：价格回踩15分钟起源需求区并触发2分钟CHoCH后的第一笔1比3多单止盈 · <a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=563s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:23</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 第二笔 1 比 3 多单：突破失败转震荡与多周期入场自由度</h3>
+<p>第一单落袋后切回 <strong>15 分钟</strong> 观察，价格尝试冲击前高却未能由下一根 K 线继续创出新高，形成<strong>突破失败（Failure）</strong>并准备收出有效高点（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=584s" target="_blank" rel="noopener noreferrer">09:44</a>）。这意味着下方那个未能带出新高的低点沦为<strong>弱低点（Weak Low）</strong>，市场大概率进入短期震荡并先向下扫掉该弱低点或其等高/等低流动性，再回到原需求区拉起（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=604s" target="_blank" rel="noopener noreferrer">10:04</a>）。</p>
+<p>果然价格向下跌破弱低点后迅速在 <strong>2 分钟</strong> 给出看涨 CHoCH（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=643s" target="_blank" rel="noopener noreferrer">10:43</a>）。由于 PacTRADES 习惯避开直接引发 CHoCH 的那几根 K 线，他选择在下方另一处<strong>未缓解分形区</strong>介入第二笔多单；虽然身处震荡结构内冲击 <strong>3R</strong> 需要略微越过前高，但结合高周期大牛市背景仍然具备合理性，最终收盘前再度顺利命中 <strong>1 比 3</strong>（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=666s" target="_blank" rel="noopener noreferrer">11:06</a>、<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=738s" target="_blank" rel="noopener noreferrer">12:18</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/QgqFXsQF0PE/f4.jpg" alt="图 4：15分钟突破失败形成弱低点后扫低入场的第二笔1比3多单落地" loading="lazy" data-caption="图 4：15分钟突破失败形成弱低点后扫低入场的第二笔1比3多单落地" data-video-url="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=738s" data-mmss="12:18">
+  <figcaption>图 4：15分钟突破失败形成弱低点后扫低入场的第二笔1比3多单落地 · <a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=738s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 12:18</a></figcaption>
+</figure>
+<p>复盘结尾他还对比了同区域的多周期入场方式：如果纯按 <strong>15 分钟</strong> 区域边缘挂单直接打 <strong>3 比 1</strong> 也能精准成交止盈，而下切 <strong>1 分钟</strong> 或 <strong>2 分钟</strong> 同样会出现多次精细加仓或切入点（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=755s" target="_blank" rel="noopener noreferrer">12:35</a>）。关键不在于模仿别人的止损宽度，而在于先确定自己最适应的止损舒适区与时间周期，并且只等待符合事前计划的交易自动走到自己面前（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=821s" target="_blank" rel="noopener noreferrer">13:41</a>）。</p>
+<h3 id="sub-5">5. 商业思维复盘：理论回测收益（25R）与实盘收益（9R）的差距</h3>
+<p>视频最后 <strong>6 分钟</strong>，PacTRADES 抛出了一个从实盘迈向职业化的数据核心：<strong>理论预期收益（Expected / Theoretical Return）与实际收益（Actual Return）的差值</strong>（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=909s" target="_blank" rel="noopener noreferrer">15:09</a>）。他举了一个典型周度案例：</p>
+<ul>
+<li><strong>周末回测理论值</strong>：按自身规则事后回测上一周，一共出现 <strong>15 笔</strong> 标准机会，<strong>10 胜 5 负</strong>（每笔固定 <strong>1 比 3 盈亏比</strong>），理论净收益应为 <strong>+25R</strong>（+30R 减去 5R）（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=949s" target="_blank" rel="noopener noreferrer">15:49</a>）。</li>
+<li><strong>实盘真实结果</strong>：但在真实盯盘的一周里同样下了 <strong>15 单</strong>，只赢了 <strong>6 笔</strong>、输了 <strong>9 笔</strong>，最终净收益只有 <strong>+9R</strong>（+18R 减去 9R）（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=991s" target="_blank" rel="noopener noreferrer">16:31</a>）。</li>
+</ul>
+<p>虽然 <strong>+9R</strong> 在绝对收益上已经相当出色，但与系统本来能产出的 <strong>25R</strong> 之间存在高达 <strong>16R</strong> 的鸿沟（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1031s" target="_blank" rel="noopener noreferrer">17:11</a>）。若以他惯常的日均 <strong>3 笔</strong> 交易、<strong>65% 至 70%</strong>（约 <strong>67%</strong>，即 <strong>2 胜 1 负</strong> 净赚 <strong>+5R</strong>）的标准差容错率来看，健康的实盘应该落在 <strong>20R 至 25R</strong> 区间内，而掉到 <strong>9R</strong> 直接暴露了三个执行漏洞：要么接了太多 <strong>B 级和 C 级</strong> 杂牌单、要么因紧张提前平仓、要么因为害怕踏空（FOMO）而买在劣势位置（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1062s" target="_blank" rel="noopener noreferrer">17:42</a>、<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1115s" target="_blank" rel="noopener noreferrer">18:35</a>）。</p>
+<p>交易就和经营公司一样，必须追踪<strong>关键绩效指标（KPI）</strong>：胜率、理论与实际收益比（亏损就是交易的运营成本），而固定盈亏比因为是常数所以不算 KPI（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1148s" target="_blank" rel="noopener noreferrer">19:08</a>）。真正让交易员脱胎换骨的，不是赚了多少钱或某一周的胜率数字，而是每周复盘时<strong>不断缩小实盘与回测理论值的差距</strong>——当实际收益稳定贴近理论值时，利润与心理平静都会水到渠成（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1245s" target="_blank" rel="noopener noreferrer">20:45</a>）。</p>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">判定标准 / 机械条件</th><th style="text-align:left">实盘执行动作</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">盘前需求区筛选</td><td style="text-align:left">前期上沿轻触、回补深度不超过 <strong>25% 至 50%</strong></td><td style="text-align:left">剔除已完全回补区域，只锁定 <strong>15 分钟</strong> 受保护低点上方核心起源区</td></tr><tr><td style="text-align:left">分形 CHoCH 真伪校验</td><td style="text-align:left">触发反转的基准点<strong>不能</strong>是仍在创出新低的延续趋势 K 线</td><td style="text-align:left">必须等待价格突破前高虚线确认；若下方需求区先被击穿，该思路即刻作废</td></tr><tr><td style="text-align:left">止损与分形入场选区</td><td style="text-align:left">避开直接产生 CHoCH 的 K 线，选择推动段内最后未缓解分形</td><td style="text-align:left">将止损置于最近收跌阴线（订单块）下方，统一目标 <strong>1 比 3</strong></td></tr><tr><td style="text-align:left">突破失败与弱低点识别</td><td style="text-align:left">冲击前高后下一根 K 线未能创高并形成有效高点</td><td style="text-align:left">判定进入震荡，等待价格向下扫掉弱低点并重回需求区后做多</td></tr><tr><td style="text-align:left">周度绩效差距评估（KPI）</td><td style="text-align:left">周末按机械规则回测理论 R 值（如 <strong>25R</strong>）对比实盘 R 值（如 <strong>9R</strong>）</td><td style="text-align:left">允许 <strong>±5R</strong> 容错波动；若差距过大，排查 B/C 级交易、过早止盈或 FOMO 问题</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>把延续下跌的 K 线回抽误判为看涨 CHoCH</strong>：在微观下跌浪中，只要价格还在不断跌破前低，顺势创低 K 线留下的小高点不能算作反转基准，盲目提前做多会直接被砸穿止损（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=157s" target="_blank" rel="noopener noreferrer">02:37</a>）。</li>
+<li><strong>死守已经失效需求区上的后续信号</strong>：只要某处需求区已被跌破，其后即使出现反弹或看似 CHoCH 的波动也是无效信号（Null and Void），绝不能在失效区基础上继续强行开多（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=271s" target="_blank" rel="noopener noreferrer">04:31</a>）。</li>
+<li><strong>因为害怕踏空而在半山腰强行下单</strong>：在价格尚未抵达未缓解需求区时强行上车，是导致实盘成绩大幅落后于回测理论收益的主要元凶，好交易会自动回到计划区（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=867s" target="_blank" rel="noopener noreferrer">14:27</a>、<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1123s" target="_blank" rel="noopener noreferrer">18:43</a>）。</li>
+<li><strong>只看盈利不看理论差距而自我满足</strong>：即使一周实盘赚了 <strong>+9R</strong>，如果策略按规则原本该赚 <strong>25R</strong>，说明执行质量仍然不合格，必须把周度周末回测对比当成长期必修课（<a href="https://www.youtube.com/watch?v=QgqFXsQF0PE&amp;t=1206s" target="_blank" rel="noopener noreferrer">20:06</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在盘前打开 <strong>4 小时</strong> 与 <strong>15 分钟</strong> 图表，核对看涨/看跌结构方向，标出唯一尚未回补或回补未超 <strong>50%</strong> 的需求/供给区。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在低周期（如 <strong>2 分钟</strong>）等待 CHoCH 时，逐根检查该低点/高点是否属于“仍在延续趋势的 K 线”，严格排除假 CHoCH 信号。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>当目标需求区被完整实体击穿后，立即删除该区域的衍生入场计划，重新把焦点移向更深层的起源区或对侧结构。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>检查自己在 <strong>15 分钟</strong> 出现“冲击前高失败”时，是否能第一时间标出弱低点，耐心等到扫低流动性后再顺大势接入。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>本周末统计过去一周所有交易的<strong>实盘净 R 值</strong>，并重新按机械规则回测一遍上周图表算出<strong>理论期望 R 值</strong>，写出导致两者差值的核心原因（B/C 级单、FOMO 或提前平仓）。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="24-stop-shorting-ath-2024-07-03.html">
+          <span class="page-nav-label">← 上一篇 · 第 24 讲</span>
+          <span class="page-nav-title">停止做空历史新高：顺大势顺内部与 K 线包含处理（2024-07-03）</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="26-people-lie-math-does-not.html">
+          <span class="page-nav-label">下一篇 · 第 26 讲 →</span>
+          <span class="page-nav-title">人不老实，数学不会撒谎：鲍威尔讲话日的流动性扫荡与 1 比 3 概率优势</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
