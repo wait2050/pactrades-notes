@@ -76,7 +76,6 @@ body {
 a {
   color: var(--accent);
   text-decoration: none;
-  transition: color 0.15s ease;
 }
 
 a:hover {
@@ -105,7 +104,6 @@ button {
   border-radius: 4px;
   font-size: 0.8125rem;
   line-height: 1.2;
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .theme-toggle:hover {
@@ -186,7 +184,6 @@ button {
   border: 1px solid var(--border);
   border-radius: 5px;
   outline: none;
-  transition: border-color 0.15s ease;
 }
 
 .search-input::placeholder {
@@ -405,7 +402,6 @@ button {
   font-size: 0.84375rem;
   line-height: 1.45;
   color: var(--text-secondary);
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .toc-link:hover {
@@ -568,7 +564,6 @@ button {
   background: transparent;
   position: relative;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .check-input:checked {
