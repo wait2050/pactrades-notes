@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 03 讲 · 如何选择正确的交易区域（已回补与未回补） — PacTRADES 交易笔记</title>
+  <meta name="description" content="提出用 50% 回补法则严格区分已回补（Mitigated）与未回补（Unmitigated）摆动点区域，并揭示浅触未达 50% 后价格再次回踩必将深探起点的核心机制。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="03-choose-correct-zone">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 03 讲</p>
+        <h1 class="article-title">如何选择正确的交易区域（已回补与未回补）</h1>
+        <p class="article-meta">原片：3. How to Choose the Correct Zone to Trade · PacTRADES · 时长 11:43 · <a href="https://www.youtube.com/watch?v=IFlECnJnmSA" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>第 2 讲学会了在图表上标出大量摆动点、SNDR 与走势起点，但如果面对满屏区域不知如何取舍，就会在已经失效的位置盲目接刀。本课通过极简的 <strong>50% 法则</strong> 解决区域筛选问题：只有订单尚未被收集的 <strong>未回补区域（Unmitigated Zone）</strong> 才具备预期价值，而已经被用到至少 <strong>50% 位置</strong> 的区域通常已被消耗殆尽。这一筛选逻辑直接服务于第 4 讲“价格究竟在探向哪里”的价格叙事判断。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 什么是回补（Mitigation）与 50% 判定法则</h3>
+<p>在 PacTRADES 的语境下，<strong>回补（Mitigation）</strong> 的本质是<strong>收集（Collect）</strong>——已回补意味着该区域内的订单已经被市场收集使用过；未回补则意味着该区域的订单尚未被收集 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=16s" target="_blank" rel="noopener noreferrer">00:16</a>)。因此，交易者的首要原则是尽量从<strong>未回补区域</strong>寻找交易机会。</p>
+<p>那么如何机械地界定一个区域是否真正“被回补”？<strong>规则一（50% 法则）</strong>：一个摆动点区域必须<strong>至少被价格使用（触及）到 50% 的位置</strong>，才能被认定为<strong>已回补（Mitigated）</strong> (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=76s" target="_blank" rel="noopener noreferrer">01:16</a>)。</p>
+<ul>
+<li><strong>已回补区域的预期</strong>：一旦某个摆动点已经被回踩到 <strong>50% 位置</strong>（随后哪怕尝试反弹过一次），如果价格再度回到这里，就<strong>不再预期它能守住价格并推动创出新高或新低</strong> (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=107s" target="_blank" rel="noopener noreferrer">01:47</a>)。它或许仍会出现微弱停顿，但大概率会直接被击穿。</li>
+<li><strong>未回补区域的预期</strong>：如果价格完全没有触及前一个摆动点的 <strong>50% 位置</strong>（视频中以蓝色框标出），那么即便当下低周期表面上切换了结构、看起来像是要一路下跌，有经验的交易者依然知道下方还有未回补区域等待收集订单，不会盲目追空，而是等待价格到达该未回补区域后延续大方向 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=154s" target="_blank" rel="noopener noreferrer">02:34</a>)。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/IFlECnJnmSA/f1.jpg" alt="图 1：已回补（达50%）与未回补（蓝色区域）摆动点对比示意" loading="lazy" data-caption="图 1：已回补（达50%）与未回补（蓝色区域）摆动点对比示意" data-video-url="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=183s" data-mmss="03:03">
+  <figcaption>图 1：已回补（达50%）与未回补（蓝色区域）摆动点对比示意 · <a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=183s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 03:03</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 规则二：浅触区域却未及 50% 的“深探法则”</h3>
+<p>在现实走势中，经常出现一种极易诱骗交易者的局部情况：<strong>价格确实刺入了摆动点区域的顶部或底部（例如仅触及 50% 上方的边缘或 SNDR），但自始至终没有触及 50% 位置</strong>便反弹离开 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=223s" target="_blank" rel="noopener noreferrer">03:43</a>)。</p>
+<p>对于这种“浅尝辄止”的区域，PacTRADES 给出了第二条核心规则：</p>
+<ul>
+<li>若价格未触及 <strong>50% 位置</strong> 就向上反弹并<strong>未能创出新高</strong>（甚至哪怕仅仅勉强创出微弱新高后又回落），当价格再次回到这个摆动点区域时，<strong>不要预期价格会在 50% 位置停下反弹</strong> (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=259s" target="_blank" rel="noopener noreferrer">04:19</a>)。</li>
+<li>相反，价格大概率会<strong>直接无视 50% 位置</strong>，刺穿到 <strong>50% 位置下方更深处</strong>去收集订单——在绝大多数情况下，那个更深处的目标正是我们在第 2 讲学到的<strong>走势起点（Origin）</strong> (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=290s" target="_blank" rel="noopener noreferrer">04:50</a>)。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/IFlECnJnmSA/f2.jpg" alt="图 2：浅触区域但未及50%后再度回落深探起点的规则示意" loading="lazy" data-caption="图 2：浅触区域但未及50%后再度回落深探起点的规则示意" data-video-url="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=290s" data-mmss="04:50">
+  <figcaption>图 2：浅触区域但未及50%后再度回落深探起点的规则示意 · <a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=290s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:50</a></figcaption>
+</figure>
+<p>只要某个摆动点尚未被使用到至少 <strong>50% 位置</strong>，它就仍处于未回补状态，必须始终留在你的图表上——它可能在今天、明天、下周、下个月甚至明年被价格回来使用 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=314s" target="_blank" rel="noopener noreferrer">05:14</a>)。</p>
+<h3 id="sub-3">3. 实战复盘：已回补区被击穿 vs. 浅触未回补区的深探</h3>
+<p>在 2024 年 3 月 19 日周二的 1 分钟图与 144 分钟图实战复盘中，PacTRADES 逐一验证了上述两条规则：</p>
+<ul>
+<li><strong>50% 已回补后击穿失效</strong>：一旦某个摆动点先前已触及 <strong>50% 位置</strong>却未能走出新高或新低（或者之前回踩过 50% 后结构已转变），当价格再次回到这里时，虽偶有微小反弹，最终几乎都是毫无悬念地直接穿破整个区域 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=451s" target="_blank" rel="noopener noreferrer">07:31</a>)。即使在 <strong>144 分钟高周期</strong>上也是同理：价格反抽至 50% 后未能创出新低，随后预期就是更深地刺入甚至彻底扫穿该高点 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=577s" target="_blank" rel="noopener noreferrer">09:37</a>)。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/IFlECnJnmSA/f3.jpg" alt="图 3：50%已回补区域被直接击穿失效的实战图例" loading="lazy" data-caption="图 3：50%已回补区域被直接击穿失效的实战图例" data-video-url="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=466s" data-mmss="07:46">
+  <figcaption>图 3：50%已回补区域被直接击穿失效的实战图例 · <a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=466s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 07:46</a></figcaption>
+</figure>
+<ul>
+<li><strong>仅触及 SNDR 而未及 50%</strong>：在视频末尾的案例中，某个摆动点仅仅触及了顶部的 SNDR 就推进突破了结构，自始至终未曾摸到 <strong>50% 位置</strong> (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=630s" target="_blank" rel="noopener noreferrer">10:30</a>)。因此它依然属于未回补区域；当未来价格重新回到该位置时，预期同样是直接忽略 50%，向下方更深处（如 1700s 一带的起点区域）寻找反应 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=646s" target="_blank" rel="noopener noreferrer">10:46</a>)。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/IFlECnJnmSA/f4.jpg" alt="图 4：仅触及SNDR未及50%的未回补区域深探预期案例" loading="lazy" data-caption="图 4：仅触及SNDR未及50%的未回补区域深探预期案例" data-video-url="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=646s" data-mmss="10:46">
+  <figcaption>图 4：仅触及SNDR未及50%的未回补区域深探预期案例 · <a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=646s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 10:46</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">区域回补状态</th><th style="text-align:left">价格历史触及深度</th><th style="text-align:left">后续再次测试时的核心预期</th><th style="text-align:left">交易应对策略</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">完全未回补区域</td><td style="text-align:left">从未进入或远离该摆动点 <strong>50% 位置</strong></td><td style="text-align:left">极高概率吸引价格前来收集订单并产生趋势延续反应</td><td style="text-align:left">长期保留在图表上，作为重要目标区或反弹预期区</td></tr><tr><td style="text-align:left">浅触但未及 50% 区域</td><td style="text-align:left">仅碰触边缘或 SNDR 就离开，未达 <strong>50% 位置</strong></td><td style="text-align:left">再度回踩时大概率<strong>无视 50% 位置</strong>，继续深探 50% 下方（多为起点）</td><td style="text-align:left">不在 50% 位置盲目抢反弹，将视线后移至更深处的起点</td></tr><tr><td style="text-align:left">已回补且推进失败</td><td style="text-align:left">已触及至少 <strong>50% 位置</strong>，但随后未能创出新高或新低</td><td style="text-align:left">订单已基本消耗，再次回来极易<strong>直接击穿该高低点与整个区域</strong></td><td style="text-align:left">禁止依赖该区域顺势挂单，警惕其成为被扫穿的目标</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>看到低周期结构反转就忽视高周期未回补区</strong>：当高周期下方还留有未回补摆动点时，即使低周期看似转为看跌结构并让人想追空，价格也常常只是为了下行触及那个未回补区域，随后便大幅拉起将追空者全部打爆 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=191s" target="_blank" rel="noopener noreferrer">03:11</a>)。</li>
+<li><strong>重复使用已经触及 50% 的老区域</strong>：只要摆动点此前用过 50% 且没能再创新高/新低，再次跌回或涨回时它大概率不再是支撑/阻力，看到轻微反弹就冲进去往往正好接在被击穿前 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=427s" target="_blank" rel="noopener noreferrer">07:07</a>)。</li>
+<li><strong>在“浅触过但未及 50%”的区域里机械挂单在 50%</strong>：如果区域边缘已被轻触（如碰到 SNDR）却未到 50%，再次回踩时市场通常不会在 50% 停留，而是会直接刺穿 50% 去触及更深处的起点 (<a href="https://www.youtube.com/watch?v=IFlECnJnmSA&amp;t=290s" target="_blank" rel="noopener noreferrer">04:50</a>)。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>检查图表上所有现存摆动点，凡是已经触及至少 <strong>50% 位置</strong> 且未能继续创新高/新低的区域，标为已回补失效，不再作为后续核心支撑/阻力位。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>对尚未触及 <strong>50% 位置</strong> 的摆动点使用醒目颜色（如蓝色）单独保留，作为未来价格可能回探的重点区域。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>若发现某区域仅在边缘（SNDR）产生过一次反应但未碰到 <strong>50% 位置</strong>，提前在摆动点更深处的走势起点（Origin）做好标记，避免在 50% 位置过早入场。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>结合第 2 讲与本讲规则，统计至少 20 次“50% 已回补失败后被直接击穿”的历史图例，强化止损敬畏与过滤能力。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="02-zones-within-zones.html">
+          <span class="page-nav-label">← 上一篇 · 第 02 讲</span>
+          <span class="page-nav-title">区域与区域之中的内部区域</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="04-narrative-expectations.html">
+          <span class="page-nav-label">下一篇 · 第 04 讲 →</span>
+          <span class="page-nav-title">价格叙事与价格预期</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

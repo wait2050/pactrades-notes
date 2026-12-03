@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 07 讲 · 三大入场模型与严格准入条件 — PacTRADES 交易笔记</title>
+  <meta name="description" content="确立“在区域内 + 先扫流动性”两大入场铁律，并拆解 1 分钟 50% 模型、5 秒 SNDR 结构切换模型与 5 秒区间突破模型三大具体入场标准与取舍。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="07-entry-models">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 07 讲</p>
+        <h1 class="article-title">三大入场模型与严格准入条件</h1>
+        <p class="article-meta">原片：7. Entry models and the criteria · PacTRADES · 时长 21:09 · <a href="https://www.youtube.com/watch?v=PgGwFxAH3I4" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本课解决交易执行的最后一公里问题：看懂了结构、区域与叙事之后，究竟在什么位置、用什么信号精确按下开仓键。PacTRADES 强调任何入场模型都必须满足两项不可妥协的前提条件——必须处于有效区域内，且必须先扫取某种形式的流动性——在此基础上再依交易节奏选择 1 分钟 K 线 50% 模型、5 秒 SNDR 结构切换模型或 5 秒区间突破模型。本课承接第 2 至 3 讲的区域判定与第 5 至 6 讲的 K 线翻转和区间识别，为第 8 讲与第 9 讲的每日交易流程及仓位风控提供标准化的入场触发器。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 所有入场模型不可违背的两大铁律</h3>
+<p>在讨论任何具体模型之前，PacTRADES 反复重申：<strong>就算入场形态完美出现，只要以下两条硬性标准缺了一项，这笔单子就绝对不做</strong>（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=34s" target="_blank" rel="noopener noreferrer">00:34</a>）：</p>
+<ul>
+<li><strong>第一条：没有区域，就没有交易（No Zone, No Trade）</strong>：价格必须打入你提前划定好的高周期或关键区域内部；如果在空旷的图表中间随便看到入场形态，直接过滤（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=58s" target="_blank" rel="noopener noreferrer">00:58</a>）。</li>
+<li><strong>第二条：必须先扫取流动性（Must Take Something）</strong>：在入场信号出现之前，价格必须先扫掉前方的某个流动性点位（Liquidity Point）。这里的流动性不必非得是显眼的大波段高低点，哪怕只是邻近或前一根 K 线的高点或低点被刺穿扫过也成立（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=81s" target="_blank" rel="noopener noreferrer">01:21</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=138s" target="_blank" rel="noopener noreferrer">02:18</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/PgGwFxAH3I4/f1.jpg" alt="图 1：入场前必须同时满足位于区域内与先扫取流动性点的前置示意图" loading="lazy" data-caption="图 1：入场前必须同时满足位于区域内与先扫取流动性点的前置示意图" data-video-url="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=131s" data-mmss="02:11">
+  <figcaption>图 1：入场前必须同时满足位于区域内与先扫取流动性点的前置示意图 · <a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=131s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 02:11</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 模型一：高周期 1 分钟 K 线 50% 回踩模型</h3>
+<p>在入场模型语境下，PacTRADES 把 <strong>1 分钟图</strong>归为高周期入场视角，对应最简单、节奏最从容的第一类模型（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=164s" target="_blank" rel="noopener noreferrer">02:44</a>）：</p>
+<ul>
+<li><strong>机械触发步骤（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=172s" target="_blank" rel="noopener noreferrer">02:52</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=255s" target="_blank" rel="noopener noreferrer">04:15</a>）</strong>：<ol>
+<li>价格进入区域并扫取流动性；</li>
+<li>收盘确认一个<strong>有效低点（Valid Low）</strong>或<strong>有效高点（Valid High）</strong>——例如做多时，需要收盘站上创出最低点的那根下跌 K 线；做空时，需要收盘跌破创出最高点的那根上涨 K 线；</li>
+<li>标记出这根创出极值的基准 K 线，等待价格回踩至该 K 线的 <strong>50% 位置</strong>挂单入场；</li>
+<li><strong>止损与目标（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=523s" target="_blank" rel="noopener noreferrer">08:43</a>）</strong>：止损覆盖整个形态的最高点或最低点（注意是全段极值点，而不仅是被突破的验证 K 线），目标至少 <strong>1:1 盈亏比</strong>起步，再根据个人回测数据调整。</li>
+</ol></li>
+<li><strong>特征与实盘细节（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=212s" target="_blank" rel="noopener noreferrer">03:32</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=498s" target="_blank" rel="noopener noreferrer">08:18</a>–<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=751s" target="_blank" rel="noopener noreferrer">12:31</a>）</strong>：有时行情只回踩到基准 K 线顶部就立刻启动、不会每次都给到 <strong>50%</strong>，因此需要通过大量回测统计最常命中的位置；PacTRADES 本人偏爱 <strong>50%</strong> 因为止损更紧。原片演示了 4 组多空实盘案例，同时明确提示：这是三个模型中<strong>胜率最低、潜在回撤（Drawdown）相对较大</strong>的一个，但对觉得 5 秒图切换太快、容易手忙脚乱的交易者最为友好（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=734s" target="_blank" rel="noopener noreferrer">12:14</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/PgGwFxAH3I4/f2.jpg" alt="图 2：1 分钟 K 线 50% 模型实盘做空案例：触区扫流动性后确认有效高点并回踩 50% 入场" loading="lazy" data-caption="图 2：1 分钟 K 线 50% 模型实盘做空案例：触区扫流动性后确认有效高点并回踩 50% 入场" data-video-url="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=540s" data-mmss="09:00">
+  <figcaption>图 2：1 分钟 K 线 50% 模型实盘做空案例：触区扫流动性后确认有效高点并回踩 50% 入场 · <a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=540s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:00</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 模型二：低周期 5 秒图 SNDR 结构切换模型</h3>
+<p>切入 <strong>5 秒图</strong>后，需要增加一条更严格的确认条件：<strong>结构切换（Shift in Structure）</strong>（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=281s" target="_blank" rel="noopener noreferrer">04:41</a>）。</p>
+<ul>
+<li><strong>为什么等结构切换</strong>：低周期波动极快，单纯单根 K 线翻转噪音较多，必须看到对受保护结构点的实体破位，才能确认微观订单流真正转向。</li>
+<li><strong>机械触发步骤（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=288s" target="_blank" rel="noopener noreferrer">04:48</a>–<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=348s" target="_blank" rel="noopener noreferrer">05:48</a>）</strong>：<ol>
+<li>在“区域内 + 已扫流动性”的前提下，沿着 5 秒图逐一追踪高低点；</li>
+<li>等待 K 线<strong>实体收盘突破受保护高点</strong>（做多）或<strong>实体收盘跌破受保护低点</strong>（做空）；</li>
+<li>标记出引发这次结构切换的最后一段摆动区域——即 <strong>SNDR 区域</strong>（有时只有一根小 K 线，有时是一段包含影线的末段摆动区域）；</li>
+<li>价格回踩<strong>触及（Tap）该 SNDR 区域</strong>（或按回测习惯取 50%）立即市价或限价进场，止损覆盖整个低点/高点或全区，目标最低 <strong>1:1</strong> 起步。</li>
+</ol></li>
+<li><strong>爆发力与实盘案例（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=358s" target="_blank" rel="noopener noreferrer">05:58</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=758s" target="_blank" rel="noopener noreferrer">12:38</a>–<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=973s" target="_blank" rel="noopener noreferrer">16:13</a>）</strong>：一旦做对，这套模型爆发力极强，经常在 <strong>20 秒以内</strong>直接给出 <strong>5 至 10 点</strong>利润。原片接连展示了 5 秒图上的多空触碰案例，包括单根微 K 线 SNDR 与影线区域被精准轻触后瞬间发力的走势。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/PgGwFxAH3I4/f3.jpg" alt="图 3：5 秒图 SNDR 结构切换模型实盘做多案例：实体突破受保护高点后回踩 SNDR 立即入场" loading="lazy" data-caption="图 3：5 秒图 SNDR 结构切换模型实盘做多案例：实体突破受保护高点后回踩 SNDR 立即入场" data-video-url="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=810s" data-mmss="13:30">
+  <figcaption>图 3：5 秒图 SNDR 结构切换模型实盘做多案例：实体突破受保护高点后回踩 SNDR 立即入场 · <a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=810s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 13:30</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 模型三：低周期 5 秒图区间突破回踩模型</h3>
+<p>第三个模型同样在 <strong>5 秒图</strong>使用，专门解决“大波段急跌/急涨导致 SNDR 止损太大”的难题（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=367s" target="_blank" rel="noopener noreferrer">06:07</a>）。</p>
+<ul>
+<li><strong>为什么需要这个模型</strong>：当价格快速砸入区域时，上一个受保护高点（或受保护低点）可能高高挂在上方很远处；若硬等它突破那个远端高点再做 SNDR，止损往往需要覆盖整个区域，动辄变成 <strong>10 个点</strong>的宽止损（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=382s" target="_blank" rel="noopener noreferrer">06:22</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1009s" target="_blank" rel="noopener noreferrer">16:49</a>）。</li>
+<li><strong>机械触发步骤与核心细节（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=413s" target="_blank" rel="noopener noreferrer">06:53</a>–<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=483s" target="_blank" rel="noopener noreferrer">08:03</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1213s" target="_blank" rel="noopener noreferrer">20:13</a>）</strong>：<ol>
+<li>在区域内并已扫过流动性后，5 秒图上形成一个微型震荡区间或双底/双顶结构（有时是多根 K 线来回震荡，有时甚至极简到一上一下的单根 K 线交替）；</li>
+<li><strong>关键过滤条件</strong>：做多时，希望看到价格先用<strong>影线刺穿区间底部扫出流动性、但实体不收盘跌破（Wick out the bottom, not close）</strong>，随后立刻实体收盘突破该小区间的高点（做空则先用影线刺破顶部不收盘，再收盘跌破区间低点）；</li>
+<li>回扣第 6 讲的区间脱离规则：一旦实体收盘破出小区间，标记出该区间并等待价格回踩至区间 <strong>50% 位置</strong>（或回踩区间内部）进场，止损紧凑地放在该小区间极值外侧。</li>
+</ol></li>
+<li><strong>定位与实盘案例（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1017s" target="_blank" rel="noopener noreferrer">16:57</a>–<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1213s" target="_blank" rel="noopener noreferrer">20:13</a>）</strong>：这是三个模型中<strong>最激进（Most Aggressive）、入场最早（Early Entry）</strong>的方案，往往比后面的 SNDR 信号提前一大截进场，能以极窄止损博取极高盈亏比；原片展示了多个多空实例，包含仅差一个最小跳动单位（Tick）向下插针扫底后立刻实体拉破区间上沿、回踩 50% 起涨的标准走势。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/PgGwFxAH3I4/f4.jpg" alt="图 4：5 秒图区间突破回踩模型实盘案例：先影线扫底不破位再实体上破，回踩区间 50% 做多" loading="lazy" data-caption="图 4：5 秒图区间突破回踩模型实盘案例：先影线扫底不破位再实体上破，回踩区间 50% 做多" data-video-url="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1074s" data-mmss="17:54">
+  <figcaption>图 4：5 秒图区间突破回踩模型实盘案例：先影线扫底不破位再实体上破，回踩区间 50% 做多 · <a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1074s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 17:54</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">入场模型</th><th style="text-align:left">适用周期</th><th style="text-align:left">额外触发条件</th><th style="text-align:left">精确入场点与止损位置</th><th style="text-align:left">优缺点与适用人群</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left"><strong>K 线 50% 回踩模型</strong></td><td style="text-align:left">1 分钟图（高周期入场）</td><td style="text-align:left">区域内 + 扫流动性 + 形成有效高点或有效低点</td><td style="text-align:left">创极值基准 K 线的 <strong>50% 位置</strong>（或回测高频命中点）；止损覆盖全形态极值</td><td style="text-align:left">胜率相对最低、回撤略大，但节奏从容，适合不适应 5 秒快节奏的新手</td></tr><tr><td style="text-align:left"><strong>SNDR 结构切换模型</strong></td><td style="text-align:left">5 秒图（低周期入场）</td><td style="text-align:left">区域内 + 扫流动性 + 实体收盘突破受保护高/低点</td><td style="text-align:left">回踩触及（Tap）引发切换的 SNDR 区域；止损覆盖极值或整个区域</td><td style="text-align:left">爆发力极强，常在 20 秒内给出 5–10 点；结构明确、节奏快</td></tr><tr><td style="text-align:left"><strong>区间突破回踩模型</strong></td><td style="text-align:left">5 秒图（低周期早鸟入场）</td><td style="text-align:left">区域内 + 扫流动性 + 影线刺破区间一侧不收盘 + 实体收盘破另一侧</td><td style="text-align:left">收盘破位后回踩该微区间的 <strong>50% 位置</strong>；止损紧贴小区间外侧极值</td><td style="text-align:left">最早入场、止损最窄、潜在盈亏比极高，但最为激进，需大量回测驾驭</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>脱离区域硬做入场形态</strong>：即使图表上走出了教科书般的 50% 回踩、SNDR 切换或区间突破，只要不在有效区域内部，就属于无效信号，必须坚决放弃（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=65s" target="_blank" rel="noopener noreferrer">01:05</a>）。</li>
+<li><strong>没有先看到扫流动性就急着开仓</strong>：在缺乏对前方波段点或邻近 K 线高低点（Liquidity Points）的扫荡前提前入场，极易沦为随后被清洗的流动性本身（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=106s" target="_blank" rel="noopener noreferrer">01:46</a>、<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1251s" target="_blank" rel="noopener noreferrer">20:51</a>）。</li>
+<li><strong>把止损只放在验证 K 线而不是全段极值</strong>：在 1 分钟 50% 模型中，PacTRADES 明确提醒止损必须覆盖整个形态的最高点或最低点，而不是仅仅盖住被突破的那根验证 K 线（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=523s" target="_blank" rel="noopener noreferrer">08:43</a>）。</li>
+<li><strong>5 秒区间突破缺少“影线扫单不收盘”的过滤</strong>：如果小区间底部不是影线插针后收回，而是直接实体收盘跌破再拉起，结构质量就会大打折扣（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1213s" target="_blank" rel="noopener noreferrer">20:13</a>）。</li>
+<li><strong>未经海量回测直接上实盘资金</strong>：PacTRADES 在片尾严肃警告，必须把这些模型和条件回测无数遍后再动用真钱，否则一定会被市场打爆并亏光账户（<a href="https://www.youtube.com/watch?v=PgGwFxAH3I4&amp;t=1230s" target="_blank" rel="noopener noreferrer">20:30</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>准备寻找任何入场机会前，先确认两点：价格已经进入有效区域，且已经扫取至少一个流动性点（含邻近 K 线高低点）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>根据自身反应速度选定执行周期：偏稳健与从容观察用 1 分钟 50% 模型，追求高节奏与低延迟用 5 秒图模型。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>使用 5 秒 SNDR 模型时，确认已出现对受保护高/低点的实体收盘突破，再于回踩触及 SNDR 区域时入场。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>当远端受保护结构点太远导致止损过大时，改看 5 秒微区间：确认先有影线扫边缘不收盘，再实体收盘破另一侧后回踩 <strong>50% 位置</strong>介入。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>所有模型统一用极值外侧做保护止损，先以 <strong>1:1 盈亏比</strong>为最低基准，并建立独立回测样本统计最适合自己的回踩命中位与出场目标。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="06-identify-range.html">
+          <span class="page-nav-label">← 上一篇 · 第 06 讲</span>
+          <span class="page-nav-title">如何在震荡区间诞生的第一秒立刻识别</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="08-winning-day.html">
+          <span class="page-nav-label">下一篇 · 第 08 讲 →</span>
+          <span class="page-nav-title">如何让每一天都成为盈利日：顺势与震荡的每日预期管理</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

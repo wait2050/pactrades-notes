@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 02 讲 · 区域与区域之中的内部区域 — PacTRADES 交易笔记</title>
+  <meta name="description" content="界定有效结构之间的摆动点（Swing Point）区域，并拆解摆动点内部真正引发价格反应的两大精细区域：负责结构突破的 SNDR 与走势起点（Origin）。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="02-zones-within-zones">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 02 讲</p>
+        <h1 class="article-title">区域与区域之中的内部区域</h1>
+        <p class="article-meta">原片：2. Zones and The Zones Within · PacTRADES · 时长 15:44 · <a href="https://www.youtube.com/watch?v=YFQcAoI30QA" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>第 1 讲建立了市场结构骨架，本课则解决“结构画出来之后，究竟该在图表上的哪些具体区域等待交易”这一核心问题。核心收获是先用受保护高低点圈定 <strong>摆动点（Swing Point）</strong> 宏观区间，再进一步锁定摆动点内部的 <strong>SNDR</strong> 与 <strong>走势起点（Origin）</strong> 这两个高概率反应区。本课标记出的区域及其 <strong>50% 位置</strong>，将在第 3 讲中被用于判断“哪些区域仍然有效、哪些区域已经失效”。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 摆动点（Swing Point）的严格界定与标记口诀</h3>
+<p>任何交易系统都需要寻找价格可能产生反应的区域。在 PacTRADES 的框架中，第一步是先找出 <strong>摆动点（Swing Point）</strong>：它是指处于趋势中时，<strong>在趋势延续之前最后一个高点与低点之间的这段区间</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=31s" target="_blank" rel="noopener noreferrer">00:31</a>)。</p>
+<p>摆动点并非随意在走势中框选，它有唯一的合法来源——<strong>必须严格位于第 1 讲定义的有效结构之间</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=87s" target="_blank" rel="noopener noreferrer">01:27</a>)：</p>
+<ul>
+<li><strong>上升趋势中</strong>：摆动点位于<strong>带来受保护低点的那个有效高点</strong>与该<strong>受保护低点</strong>之间。</li>
+<li><strong>下降趋势中</strong>：摆动点位于<strong>有效低点</strong>与<strong>受保护高点</strong>之间。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/YFQcAoI30QA/f1.jpg" alt="图 1：上升与下降趋势中的摆动点区间示意" loading="lazy" data-caption="图 1：上升与下降趋势中的摆动点区间示意" data-video-url="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=78s" data-mmss="01:18">
+  <figcaption>图 1：上升与下降趋势中的摆动点区间示意 · <a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=78s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 01:18</a></figcaption>
+</figure>
+<p>如果上述受保护与有效结构条件未满足，该处就不是摆动点，绝不考虑从那里寻找交易机会 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=113s" target="_blank" rel="noopener noreferrer">01:53</a>)。为了让图表标记直观无误，PacTRADES 给出了极简的方向口诀 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=226s" target="_blank" rel="noopener noreferrer">03:46</a>)：</p>
+<ul>
+<li><strong>在下降趋势中，永远标记的是上涨走势（Up Move）</strong>；</li>
+<li><strong>在上升趋势中，永远标记的是下跌走势（Down Move）</strong>。</li>
+</ul>
+<p>在 2024 年 3 月 15 日周五的图表示例中，一旦价格收盘跌破前低（或突破前高）确立新摆动点，就用灰色矩形将该反向波段拉出。价格通常在摆动点的 <strong>50% 位置</strong> 附近给出非常漂亮的反应并延续趋势；如果价格当下没有回踩到 <strong>50% 位置</strong>，<strong>务必将这个区域保留在图表上</strong>，因为无论今天、明天还是下周，未来价格回到此处时总会触发反应 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=179s" target="_blank" rel="noopener noreferrer">02:59</a>)。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/YFQcAoI30QA/f2.jpg" alt="图 2：实战图表上的灰色摆动点标注与50%回踩反应" loading="lazy" data-caption="图 2：实战图表上的灰色摆动点标注与50%回踩反应" data-video-url="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=258s" data-mmss="04:18">
+  <figcaption>图 2：实战图表上的灰色摆动点标注与50%回踩反应 · <a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=258s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:18</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 摆动点内部的第一核心区域：SNDR</h3>
+<p>摆动点是宏观观察的大框架，而真正需要重点盯防价格反应的，是藏在每个摆动点内部的 <strong>两个特定子区域</strong>：<strong>SNDR</strong> 与 <strong>走势起点（Origin）</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=290s" target="_blank" rel="noopener noreferrer">04:50</a>)。</p>
+<p><strong>SNDR</strong> 指的是<strong>负责突破或延续结构的供需区（S&amp;D responsible for the break / continuation）</strong>，其定位方式极其简单：它就是<strong>结构突破或延续之前，反方向的最后一段走势</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=314s" target="_blank" rel="noopener noreferrer">05:14</a>)。</p>
+<ul>
+<li>在<strong>下降趋势</strong>中，SNDR 是向下跌破结构前的<strong>最后一段上涨走势</strong>（有时甚至只是跌破前那一根阳线）。</li>
+<li>在<strong>上升趋势</strong>中，SNDR 是向上突破结构前的<strong>最后一段下跌走势</strong>。</li>
+</ul>
+<p>关于 SNDR 有一项极其关键的规则：<strong>它不必在当前观察的时间周期上形成有效高点或有效低点</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=340s" target="_blank" rel="noopener noreferrer">05:40</a>)。SNDR 在当前周期上往往只是一个很小的<strong>分形（Fractal）</strong>，甚至只是两根影线；有时在当前周期几乎看不到明显的反向走势时，就可以直接预期价格在摆动点的 <strong>50% 位置</strong>附近反应 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=462s" target="_blank" rel="noopener noreferrer">07:42</a>)。在很多细微的图表案例中，价格仅用一根小影线勉强触及这段最后的反向走势便迅速脱离 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=548s" target="_blank" rel="noopener noreferrer">09:08</a>)。</p>
+<h3 id="sub-3">3. 摆动点内部的第二核心区域：走势起点（Origin）</h3>
+<p><strong>走势起点（Origin）</strong> 则是更深一层的高概率区域，它定义为：<strong>最终引发突破结构那一段波段形成之前的最后一段下跌走势（上升趋势）或最后一段上涨走势（下降趋势）</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=564s" target="_blank" rel="noopener noreferrer">09:24</a>)。从结构位置来看，<strong>走势起点通常会守住整个摆动点的高低点边界</strong>（即上升趋势中摆动点的低点端，或下降趋势中摆动点的高点端）(<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=627s" target="_blank" rel="noopener noreferrer">10:27</a>)。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/YFQcAoI30QA/f3.jpg" alt="图 3：摆动点内部的SNDR与走势起点定位" loading="lazy" data-caption="图 3：摆动点内部的SNDR与走势起点定位" data-video-url="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=582s" data-mmss="09:42">
+  <figcaption>图 3：摆动点内部的SNDR与走势起点定位 · <a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=582s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:42</a></figcaption>
+</figure>
+<p>当价格击穿摆动点 <strong>50% 位置</strong> 或 SNDR 反应失败后，往往会进一步触及或测试起点区域。PacTRADES 特别提示：<strong>“有反应（Reaction）”并不等于一定会立即创出新高或新低</strong>，它只代表价格触及 SNDR 或起点时必然会出现停顿、反弹或折返行为 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=775s" target="_blank" rel="noopener noreferrer">12:55</a>)。</p>
+<h3 id="sub-4">4. 多时间周期验证：144 分钟与 12 分钟实战案例</h3>
+<p>这套嵌套区域的定位方法在更高时间周期同样高度有效：</p>
+<ul>
+<li><strong>144 分钟图案例</strong>：在一个大型摆动点内部锁定最后一段下跌走势（SNDR），价格回踩后直接走出了 <strong>125 点</strong>的波段反应，而其更深处的走势起点尚未被触及，则留待未来预期反应 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=799s" target="_blank" rel="noopener noreferrer">13:19</a>)。</li>
+<li><strong>12 分钟图案例</strong>：PacTRADES 非常喜欢使用 <strong>12 分钟图</strong>，因为它能提供大量交易机会。视频末尾随机抽取一段 12 分钟结构，标出摆动点、其中微小的分形 SNDR（在 1 分钟图上其实对应更大的区域）以及走势起点，价格从 <strong>50% 位置</strong>反弹随即给出 <strong>30 点</strong>反应乃至整体 <strong>109 点</strong>的顺势推进 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=856s" target="_blank" rel="noopener noreferrer">14:16</a>)。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/YFQcAoI30QA/f4.jpg" alt="图 4：12分钟周期SNDR、起点与50%位置反弹实战案例" loading="lazy" data-caption="图 4：12分钟周期SNDR、起点与50%位置反弹实战案例" data-video-url="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=919s" data-mmss="15:19">
+  <figcaption>图 4：12分钟周期SNDR、起点与50%位置反弹实战案例 · <a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=919s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 15:19</a></figcaption>
+</figure>
+<p>需要明确的是，本课划定的摆动点、SNDR 与起点并非让你直接闭眼挂限价单，而是为了<strong>精确锁定“应该从哪里开始观察并寻找入场模型”的区域边界</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=935s" target="_blank" rel="noopener noreferrer">15:35</a>)。</p>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">区域层级</th><th style="text-align:left">下降趋势定位法</th><th style="text-align:left">上升趋势定位法</th><th style="text-align:left">结构要求与核心特征</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">摆动点（Swing Point）</td><td style="text-align:left">有效低点与受保护高点之间的<strong>上涨走势</strong></td><td style="text-align:left">有效高点与受保护低点之间的<strong>下跌走势</strong></td><td style="text-align:left">必须严格基于第 1 讲的有效/受保护结构；核心参考 <strong>50% 位置</strong></td></tr><tr><td style="text-align:left">SNDR（突破供需区）</td><td style="text-align:left">向下跌破结构前的<strong>最后一段上涨走势</strong></td><td style="text-align:left">向上突破结构前的<strong>最后一段下跌走势</strong></td><td style="text-align:left">不必形成有效高低点，常表现为小分形或仅一两根 K 线/影线</td></tr><tr><td style="text-align:left">走势起点（Origin）</td><td style="text-align:left">引发突破波段之前的<strong>最后一段上涨走势</strong></td><td style="text-align:left">引发突破波段之前的<strong>最后一段下跌走势</strong></td><td style="text-align:left">位于摆动点极值端，通常负责守住摆动点的最高点或最低点</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>将非有效结构区间当成摆动点交易</strong>：只要高低点不符合第 1 讲的受保护与有效结构条件，就绝不是摆动点，不能把其中的区域当成入场区 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=113s" target="_blank" rel="noopener noreferrer">01:53</a>)。</li>
+<li><strong>在趋势中标错波段方向</strong>：容易顺手标出同向推动波段，必须牢记上升趋势标<strong>下跌波段</strong>、下降趋势标<strong>上涨波段</strong> (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=226s" target="_blank" rel="noopener noreferrer">03:46</a>)。</li>
+<li><strong>因为 SNDR 太小或没有形成有效高低点而漏掉</strong>：SNDR 本质上是突破前的最后一段反向走势，不需要在当前周期形成有效高低点，可能只是 12 分钟图上的一个小分形（在 1 分钟图上已是清晰区域）(<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=340s" target="_blank" rel="noopener noreferrer">05:40</a>)。</li>
+<li><strong>把“区域必然有反应”误解为“必然创新高/新低”</strong>：价格触及 SNDR 或起点大概率产生反弹或停顿，但是否继续创新高/新低还要结合后续课程的回补状态与价格预期判断 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=775s" target="_blank" rel="noopener noreferrer">12:55</a>)。</li>
+<li><strong>因为价格暂时没回踩到 50% 就删掉旧区域</strong>：未回踩到 50% 的摆动点会一直潜伏效用，即便过几天甚至几周才回到那里，依然会产生反应 (<a href="https://www.youtube.com/watch?v=YFQcAoI30QA&amp;t=187s" target="_blank" rel="noopener noreferrer">03:07</a>)。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在完成结构标注的图表上，按“上升趋势标下跌段、下降趋势标上涨段”拉出所有合法的摆动点矩形并标出 50% 中线。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>检查每个摆动点内部，分别标出突破结构前的最后一段反向走势（SNDR）与波段根部的走势起点（Origin）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>当 12 分钟或 144 分钟图上看不到明显 SNDR 时，标出 50% 位置作为核心观察位，或切到 1 分钟图观察内部细节。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>回测一段历史行情，统计价格触及 SNDR、50% 位置与起点时产生反应的规律，记录哪些区域未被回踩 50% 需长期保留。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="01-market-structure.html">
+          <span class="page-nav-label">← 上一篇 · 第 01 讲</span>
+          <span class="page-nav-title">市场结构与为什么你应该标注图表</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="03-choose-correct-zone.html">
+          <span class="page-nav-label">下一篇 · 第 03 讲 →</span>
+          <span class="page-nav-title">如何选择正确的交易区域（已回补与未回补）</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

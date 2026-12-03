@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 09 讲 · 交易管理：实现长期稳定盈利的核心钥匙 — PacTRADES 交易笔记</title>
+  <meta name="description" content="系统讲解初始止损的两种放法权衡、滞后一区追踪止损的机械规则，以及将止盈设在创极值起点 K 线以同时兼顾高胜率与高盈亏比的实战技巧。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="09-trade-management">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 09 讲</p>
+        <h1 class="article-title">交易管理：实现长期稳定盈利的核心钥匙</h1>
+        <p class="article-meta">原片：9. Trade Management: The KEY to Long Term Profitability · PacTRADES · 时长 23:41 · <a href="https://www.youtube.com/watch?v=VjhshM0kymQ" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>很多交易者能看准大方向，却总是遇到“先被扫掉止损再按预期方向起飞”或“差几个点没到止盈就被打回保本”的问题，根源全在于进场后的仓位与目标管理。本课给出了一套极其清晰的机械化交易管理方案：通过两种初始止损定位平衡胜率与盈亏比，用“滞后一区”规则保护持仓并放大盈利倍数，再将止盈设在创出极值的起点 K 线而非极值本身。作为 PacTRADES 核心系列的收官之作，本课把第 02 课的嵌套区域、第 04 课的价格模型一与第 07 课的入场信号真正落到了实盘风控与兑现利润上。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 初始止损的两种放法：高胜率与高盈亏比的取舍</h3>
+<p>结合第 02 课“区域中的区域（Zones Within Zones）”概念，当高周期大区域（如灰色摆动区）内部套着一个供需反转区（SNDR，蓝色内部区域）时，初始止损存在两种截然不同的放法（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=48s" target="_blank" rel="noopener noreferrer">00:48</a>）：</p>
+<ol>
+<li><strong>保守稳健型（覆盖整个高周期摆动区）</strong>：将初始止损放在整个灰色高周期摆动区域外侧再加 <strong>1 至 2 个最小跳动点（通常仅 1 tick）</strong>，初始目标至少按 <strong>1 比 1 盈亏比</strong>计算（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=81s" target="_blank" rel="noopener noreferrer">01:21</a>）。这种放法给价格留足了呼吸空间——即便价格先击穿内部小区域去测试大区间起点再反弹，也不会被轻易扫损，因此<strong>胜率极高</strong>，代价是单笔初始盈亏比偏低。</li>
+<li><strong>激进高倍型（仅覆盖内部 SNDR 区域）</strong>：等价格打入内部蓝色供需反转区并形成有效高点或有效低点后，仅把止损放在该内部区域外侧，同样以至少 <strong>1 比 1</strong> 起步（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=129s" target="_blank" rel="noopener noreferrer">02:09</a>）。由于止损距离大幅缩小，若拿去冲击相同的远端目标，盈亏比会显著放大，但一旦价格下探测试整个大区域起点就会止损出局，因此<strong>胜率较低、盈亏比较高</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=193s" target="_blank" rel="noopener noreferrer">03:13</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/VjhshM0kymQ/f1.jpg" alt="图 1：初始止损两种放法对比：覆盖高周期摆动区域与仅覆盖内部供需反转区" loading="lazy" data-caption="图 1：初始止损两种放法对比：覆盖高周期摆动区域与仅覆盖内部供需反转区" data-video-url="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=160s" data-mmss="02:40">
+  <figcaption>图 1：初始止损两种放法对比：覆盖高周期摆动区域与仅覆盖内部供需反转区 · <a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=160s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 02:40</a></figcaption>
+</figure>
+<p>在 5 秒图多空实战对比中（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=226s" target="_blank" rel="noopener noreferrer">03:46</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=322s" target="_blank" rel="noopener noreferrer">05:22</a>），采用保守放法覆盖完整灰色摆动区的多单稳稳打到 <strong>1 比 1</strong> 止盈；而如果采用激进放法仅覆盖内部蓝色区域却依然贪心目标 <strong>15 点</strong> 远端位置，就会在回踩中被提前扫损（尽管按内部区自身的 1 比 1 也能拿到 <strong>7.25 至 8 点</strong> 利润）。因此，PacTRADES 明确建议新手与稳健交易者<strong>始终从覆盖整个区域、起步至少 1 比 1 开始，再通过进场后的追踪管理去放大盈亏比</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=360s" target="_blank" rel="noopener noreferrer">06:00</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/VjhshM0kymQ/f2.jpg" alt="图 2：5秒图做多实战对比：完整区域大止损稳稳兑现1比1与激进小止损的取舍" loading="lazy" data-caption="图 2：5秒图做多实战对比：完整区域大止损稳稳兑现1比1与激进小止损的取舍" data-video-url="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=265s" data-mmss="04:25">
+  <figcaption>图 2：5秒图做多实战对比：完整区域大止损稳稳兑现1比1与激进小止损的取舍 · <a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=265s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:25</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 持仓追踪止损：永远滞后一个区域（Trail One Zone Behind）</h3>
+<p>进场后如何既锁住利润又不被正常二次回踩洗掉？核心铁律只有一句：<strong>始终滞后一个区域移动止损（Trail One Zone Behind）</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=400s" target="_blank" rel="noopener noreferrer">06:40</a>）。具体推进步骤如下：</p>
+<ol>
+<li><strong>首次突破触发第一轮上移</strong>：进场时止损放在大区域底部；当价格向上突破并<strong>实体收盘</strong>在送价格下来的那个高点之上时，立刻将止损上移到<strong>内部 SNDR 区域下方</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=434s" target="_blank" rel="noopener noreferrer">07:14</a>）。在原片演示中，仅仅这一步就把整笔交易的盈亏比从 <strong>1.8R</strong> 直接拉升到 <strong>4.3R 至 4.4R</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=450s" target="_blank" rel="noopener noreferrer">07:30</a>）。</li>
+<li><strong>确认新受保护结构后再跟进</strong>：随后每当价格突破新的前高、确认前方的低点成为新的受保护低点时，才把止损上移到该受保护低点或前一格内部区下方（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=473s" target="_blank" rel="noopener noreferrer">07:53</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=497s" target="_blank" rel="noopener noreferrer">08:17</a>）。</li>
+<li><strong>为什么要滞后一区而非贴着当前低点</strong>：实战中价格经常在回调时走成“双底/双顶试探”，甚至用长影线刺破刚形成的受保护低点（但不实体收盘跌破）并再次踩中内部 SNDR 起飞。如果你把止损贴死在最新摆动点或逐根 K 线移动，就会在起飞前夕被精准扫掉（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=536s" target="_blank" rel="noopener noreferrer">08:56</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=742s" target="_blank" rel="noopener noreferrer">12:22</a>）。</li>
+</ol>
+<p>在多单实盘回放中（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=570s" target="_blank" rel="noopener noreferrer">09:30</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=650s" target="_blank" rel="noopener noreferrer">10:50</a>），滞后一区移动止损不仅最终吃下 <strong>4R</strong> 利润，更重要的是在中途就把实际风险从 <strong>10 点</strong> 压缩到了 <strong>2.5 点</strong>；在空单买入止损（Buy Stop / Sell Stop）示例中（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=815s" target="_blank" rel="noopener noreferrer">13:35</a>），止损一路推进到锁盈 <strong>5 点</strong>，将原本 <strong>1 比 1</strong> 的单子变成了近 <strong>5R</strong> 的零风险高收益交易（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=876s" target="_blank" rel="noopener noreferrer">14:36</a>）。如果当前大波段内部根本没有形成次级有效高低点结构（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=710s" target="_blank" rel="noopener noreferrer">11:50</a>），则保持耐心不动止损，绝不逐根 K 线乱移。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/VjhshM0kymQ/f3.jpg" alt="图 3：滞后一区追踪止损实战：随次级结构收盘推进止损将盈亏比提升至4R" loading="lazy" data-caption="图 3：滞后一区追踪止损实战：随次级结构收盘推进止损将盈亏比提升至4R" data-video-url="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=650s" data-mmss="10:50">
+  <figcaption>图 3：滞后一区追踪止损实战：随次级结构收盘推进止损将盈亏比提升至4R · <a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=650s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 10:50</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 止盈目标设置：不要强迫自己 100% 正确</h3>
+<p>关于“止盈到底应该挂在哪里”，PacTRADES 给出了颠覆多数人直觉的答案：<strong>不要把止盈设在极值高点或低点本身，而要设在“创造出那个极值高点或低点的起点 K 线（Origin Candle）”位置</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=916s" target="_blank" rel="noopener noreferrer">15:16</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=972s" target="_blank" rel="noopener noreferrer">16:12</a>）。</p>
+<p>背后的逻辑与第 04 课完全打通：</p>
+<ul>
+<li><strong>拒绝“必须 100% 正确”的陷阱</strong>：把止盈挂在极值高点，等于强迫自己必须 <strong>100% 赌对</strong> 行情会一次性直接突破；而事实上有 <strong>70% 的概率</strong> 会先走出价格模型一（Price Model 1）——价格触及创极值的起点 K 线附近就受阻深幅回踩，甚至直接打回你的保本止损位后才重新出发（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=987s" target="_blank" rel="noopener noreferrer">16:27</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1180s" target="_blank" rel="noopener noreferrer">19:40</a>、<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1367s" target="_blank" rel="noopener noreferrer">22:47</a>）。</li>
+<li><strong>两段式拆解反超单笔长拿利润</strong>：止盈设在起点 K 线位置，只要仍满足最低 <strong>1 比 1</strong> 的门槛（若空间被压缩到只有 <strong>0.4R</strong> 则直接放弃等待下一波机会，<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1333s" target="_blank" rel="noopener noreferrer">22:13</a>），你就能高概率提前落袋，并在价格模型一回调形成新有效高低点时二次进场。原片给出了两组惊人对比：一段总共 <strong>27 点</strong> 的行情，通过先吃 <strong>21 点</strong> 再接 <strong>10 至 11 点</strong>，最终收获 <strong>32 点</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1012s" target="_blank" rel="noopener noreferrer">16:52</a>）；另一段本想拿 <strong>33 点</strong> 的空单，拆成 <strong>26 点 + 17 点</strong> 两笔后累计拿下 <strong>42 点</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1116s" target="_blank" rel="noopener noreferrer">18:36</a>）；甚至一段 <strong>19 点</strong> 的波段内连续抓出 <strong>12 点 + 14 点 + 12 点</strong>（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1249s" target="_blank" rel="noopener noreferrer">20:49</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/VjhshM0kymQ/f4.jpg" alt="图 4：止盈选在创极值起点 K 线：拆解两段进场合计吃下42点而非单笔33点" loading="lazy" data-caption="图 4：止盈选在创极值起点 K 线：拆解两段进场合计吃下42点而非单笔33点" data-video-url="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1116s" data-mmss="18:36">
+  <figcaption>图 4：止盈选在创极值起点 K 线：拆解两段进场合计吃下42点而非单笔33点 · <a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1116s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 18:36</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">管理环节</th><th style="text-align:left">稳健标准规则（推荐）</th><th style="text-align:left">激进或错误做法</th><th style="text-align:left">核心机制依据</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">初始止损定位</td><td style="text-align:left">覆盖整个高周期摆动区域外侧 <strong>1 至 2 tick</strong>，起步至少 <strong>1 比 1</strong></td><td style="text-align:left">仅覆盖内部供需反转区却仍期待远端大目标</td><td style="text-align:left">高周期区域可能被二次深探，大止损保住基础胜率</td></tr><tr><td style="text-align:left">追踪止损节奏</td><td style="text-align:left"><strong>滞后一区（Trail One Zone Behind）</strong>，等实体收盘破位再推进</td><td style="text-align:left">贴死最新波段点，或逐根 K 线紧贴跟踪</td><td style="text-align:left">防止影线双探刺破结构点后瞬间按原方向起飞</td></tr><tr><td style="text-align:left">无次级结构时</td><td style="text-align:left">保持初始止损不动，耐心等待新有效高低点形成</td><td style="text-align:left">强行按普通 K 线高低点上移或下移止损</td><td style="text-align:left">仅在低/当前周期存在真实受保护结构时才移动</td></tr><tr><td style="text-align:left">止盈目标定位</td><td style="text-align:left">设在创出前高/前低的起点 K 线位置（前提满足至少 <strong>1 比 1</strong>）</td><td style="text-align:left">死挂极值最高点或最低点，硬等一次性穿透</td><td style="text-align:left">价格模型一占 <strong>70%</strong>，先落袋再接二段可同时提升胜率与总点数</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>既要窄止损又要远目标</strong>：把止损缩在内部供需反转区（SNDR），止盈却依然挂在需要完整大区域保护才能到达的远端位置，导致胜率大幅下滑（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=280s" target="_blank" rel="noopener noreferrer">04:40</a>）。</li>
+<li><strong>逐根 K 线紧贴移动止损</strong>：大波段内部没有形成次级有效高低点时盲目逐根推止损，稍微一个正常洗盘就会被震下车，错过整段主升或主跌（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=742s" target="_blank" rel="noopener noreferrer">12:22</a>）。</li>
+<li><strong>把止盈死挂在极值影线最顶端/最底端</strong>：行情明明已经在起点 K 线处遇阻并准备走价格模型一深回撤，却因为死等最后两三个点破极值而坐过山车被打保本甚至止损（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1173s" target="_blank" rel="noopener noreferrer">19:33</a>）。</li>
+<li><strong>忽略起步盈亏比底线强行开单</strong>：当到达起点 K 线目标位的空间只剩下 <strong>0.4R</strong> 时仍勉强进场，违背了至少 <strong>1 比 1</strong> 的风控底线，正确做法是直接跳过等待下一个结构（<a href="https://www.youtube.com/watch?v=VjhshM0kymQ&amp;t=1333s" target="_blank" rel="noopener noreferrer">22:13</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>入场时优先将初始止损放在完整高周期摆动区外侧 <strong>1 tick</strong>，并核查至起点 K 线止盈位是否至少满足 <strong>1 比 1</strong> 盈亏比。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>仅在价格实体收盘突破前波段起点或形成新有效高低点时，才按照“滞后一区”原则将止损推进至前一个供需反转区或受保护结构外侧。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>遇大单边波段内部缺乏次级结构时，克制逐根 K 线推止损的冲动，保持保护位稳定。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>将第一段核心止盈放在创出前高/前低的起点 K 线处，若随后走出价格模型一回调并出现新有效高低点，再果断开启第二段入场。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>复盘统计近 20 笔交易：对比“死拿极值”与“起点 K 线止盈+二段接回”在胜率、最大回撤和累计净点数上的实际差异。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="08-winning-day.html">
+          <span class="page-nav-label">← 上一篇 · 第 08 讲</span>
+          <span class="page-nav-title">如何让每一天都成为盈利日：顺势与震荡的每日预期管理</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="10-full-strategy-tutorial.html">
+          <span class="page-nav-label">下一篇 · 第 10 讲 →</span>
+          <span class="page-nav-title">你唯一需要掌握的交易策略：从市场本质到分形执行全教程</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
