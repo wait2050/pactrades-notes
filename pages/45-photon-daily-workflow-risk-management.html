@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 45 讲 · 每日实战全流程与固定 R 风控：空白图表自上而下拆解与两笔实盘复盘 — PacTRADES 交易笔记</title>
+  <meta name="description" content="Matt Donlevey 30 分钟实战收官课：从空白日线图出发，完整串演 Daily -&gt; 4H -&gt; M15 -&gt; M5/M1 每日机械工作流，通过同一伦敦时段两笔真实交易（-1R 零干预止损 + 扫亚盘低点翻转拿下 +4.9R，净赚 +3.9R）揭示客观翻偏与固定 5R 风控哲学。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="45-photon-daily-workflow-risk-management">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 45 讲</p>
+        <h1 class="article-title">每日实战全流程与固定 R 风控：空白图表自上而下拆解与两笔实盘复盘</h1>
+        <p class="article-meta">原片：How I Trade Everyday For Maximum Profit · Photon Trading · 时长 30:38 · <a href="https://www.youtube.com/watch?v=AK157_GX8CM" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>前面七课分别拆解了市场结构、多周期嵌套、三层升级、四象限、溢折价、供需区与流动性七大核心模块；本课作为 Photon 配套基础课的压轴收官实战课，将所有零散拼图真正融合成一套<strong>每天打开空白图表即可照单执行的标准化工作流</strong>。Matt 摒弃了复杂冗长的主观预测，演示了自己在伦敦盘法兰克福开盘前（英国时间 6:30 AM）如何从日线一路下钻至 15 分钟制定当日作战图，并毫无保留地复盘了同一交易时段内亲自执行的两笔真实订单——包括<strong>如何冷静扛过第一笔 -1R 止损绝不提前干预、如何瞬间切换视角躲过第二笔亏损，以及为何在抓到扫亚盘低点供需翻转的暴涨大单时坚持固定 5R 止盈落袋</strong>。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 自上而下定偏见（日线 -&gt; 4H）：看懂强多头下的“旧供给区只是回调跳板”</h3>
+<p>从完全空白的 EURUSD 日线图起步，Matt 展示了一套永远不变的固定起手式（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=52s" target="_blank" rel="noopener noreferrer">00:52</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=585s" target="_blank" rel="noopener noreferrer">09:45</a>）：</p>
+<ol>
+<li><strong>日线第一步永远先框摆动区间</strong>：确认当前处于多头强摆动低点与弱摆动高点之间。价格回踩缓解了摆动极值的孕线枢轴需求区，随即打出看涨 CHoCH，紧接着新生的日线需求区接连被尊重并不断创新高，多头订单流一目了然（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=60s" target="_blank" rel="noopener noreferrer">01:00</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=278s" target="_blank" rel="noopener noreferrer">04:38</a>）。</li>
+<li><strong>破除“撞到高周期旧供给区不敢做多”的分析瘫痪</strong>：此时价格正好停留在左侧一个新鲜日线供给区内并出现长上影。但 Matt 给出一条极度实用的机械法则——<strong>当主订单流明确看涨时，左侧旧的未缓解供给区仅仅只是触发回踩至需求区的“反应跳板（Reaction Points for Pullbacks）”，最终预期是需求胜出、供给失效</strong>。不要因为看见一个对立供给区就陷入分析瘫痪（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=298s" target="_blank" rel="noopener noreferrer">04:58</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=379s" target="_blank" rel="noopener noreferrer">06:19</a>）。</li>
+<li><strong>4 小时对齐与宽幅区间未触达提醒</strong>：下钻 4H 同样先标摆动区间，发现 4H 与日线完全看涨对齐，且 4H 需求区嵌套在日线需求区内。但需牢记：<strong>在极强多头订单流与紧凑波段中，价格不必非要精准踩到最深处的 4H 精炼枢轴框</strong>，往往仅回踩大卖转买区间（Sell-to-Buy Range）就足以重新启动（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=436s" target="_blank" rel="noopener noreferrer">07:16</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=565s" target="_blank" rel="noopener noreferrer">09:25</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/AK157_GX8CM/f1.jpg" alt="图 1：EURUSD 日线空白图表自上而下标注：极值需求链与旧供给区跳板法则" loading="lazy" data-caption="图 1：EURUSD 日线空白图表自上而下标注：极值需求链与旧供给区跳板法则" data-video-url="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=260s" data-mmss="04:20">
+  <figcaption>图 1：EURUSD 日线空白图表自上而下标注：极值需求链与旧供给区跳板法则 · <a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=260s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:20</a></figcaption>
+</figure>
+<h3 id="sub-2">2. M15 主战图盘前筹划：锁定回调阶段、筛除无效供给与警报纪律</h3>
+<p>来到占据全天核心精力的 <strong>M15 主战图</strong>（英国时间早 6:30 法兰克福开盘前完成标注），作战计划极其清晰（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=585s" target="_blank" rel="noopener noreferrer">09:45</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1064s" target="_blank" rel="noopener noreferrer">17:44</a>）：</p>
+<ul>
+<li><strong>四象限定位</strong>：日线、4H、M15 摆动三者全多，但 M15 内部已出现看跌 iBOS——说明当前处于 <strong>M15 摆动回调阶段（Phase C）</strong>。拉出 50% 溢折价尺，目标非常明确：先看能否顺内部做一笔短空打向 50% 折价区与 4H 需求区；一旦价格进入折价区，立刻把重心切回更高概率的顺大势多单（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=644s" target="_blank" rel="noopener noreferrer">10:44</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=855s" target="_blank" rel="noopener noreferrer">14:15</a>）。</li>
+<li><strong>未破内部低点前的供给区一律不碰</strong>：价格横向盘整时，上方虽有看似不错的供给区，但因它们<strong>尚未向下打破内部弱低点</strong>，可信度偏低；必须耐心等到第二次看跌 iBOS 实体收破后，该链条中最后一块未缓解的资金注入供给区才具备设警报的价值（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=876s" target="_blank" rel="noopener noreferrer">14:36</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1024s" target="_blank" rel="noopener noreferrer">17:04</a>）。</li>
+<li><strong>逆势空单黄金区位原则</strong>：顺内部做回调短空（Phase C）最好在区间顶部溢价区完成；一旦价格率先触碰下方需求区再弹回来，回调使命可能已经终结，供给区胜率将大幅下降（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=928s" target="_blank" rel="noopener noreferrer">15:28</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1044s" target="_blank" rel="noopener noreferrer">17:24</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/AK157_GX8CM/f2.jpg" alt="图 2：法兰克福开盘前 M15 摆动区间、看跌内部回调与 50% 溢折价作战图" loading="lazy" data-caption="图 2：法兰克福开盘前 M15 摆动区间、看跌内部回调与 50% 溢折价作战图" data-video-url="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=760s" data-mmss="12:40">
+  <figcaption>图 2：法兰克福开盘前 M15 摆动区间、看跌内部回调与 50% 溢折价作战图 · <a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=760s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 12:40</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 实盘第一单（-1R 止损）：零情绪干预纪律与立即退回 M15 重估</h3>
+<p>进入伦敦盘实战，第一笔交易堪称交易员职业素养的教科书示范（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1064s" target="_blank" rel="noopener noreferrer">17:44</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1275s" target="_blank" rel="noopener noreferrer">21:15</a>）：</p>
+<ul>
+<li><strong>理性入场</strong>：由于下跌腿内没有诱导流动性，唯一可用流动性就在 M5 清晰结构高点上方；价格拉升扫荡该高点并在 M1 给出流动性入场确认后，Matt 果断执行短空（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1105s" target="_blank" rel="noopener noreferrer">18:25</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1143s" target="_blank" rel="noopener noreferrer">19:03</a>）。</li>
+<li><strong>绝不手痒干预浮亏单</strong>：入场后价格在止损边缘折磨晃荡了二三十分钟，始终未触发机械保本（Break Even）条件。绝大多数散户此时会心想“看起来不太妙，先手动平仓少亏点”，但 Matt 铁律执行<strong>绝对脱手管理（Hands-Off Management）</strong>——盘中浮盈浮亏是情绪最狂躁的时刻，必须 100% 机械服从规则，平静接受这笔 <strong>-1R 止损</strong>（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1143s" target="_blank" rel="noopener noreferrer">19:03</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1197s" target="_blank" rel="noopener noreferrer">19:57</a>）。</li>
+<li><strong>止损后立刻退出 M1，重返 M15 避免报复交易</strong>：第一单止损后绝不赖在 M1 上报复性乱点，立刻切回 M15 审视“原定空头逻辑还成立吗”。随后价格真的打进了预设的 M15 核心供给区，但切入 M1 观察发现<strong>根本没给所需的流动性确认模型</strong>——机械纪律立刻帮他躲过了第二笔无谓亏损（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1197s" target="_blank" rel="noopener noreferrer">19:57</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1275s" target="_blank" rel="noopener noreferrer">21:15</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/AK157_GX8CM/f3.jpg" alt="图 3：第一笔扫高点短空单全程零干预接受 -1R 止损并切回 M15 冷静重估" loading="lazy" data-caption="图 3：第一笔扫高点短空单全程零干预接受 -1R 止损并切回 M15 冷静重估" data-video-url="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1160s" data-mmss="19:20">
+  <figcaption>图 3：第一笔扫高点短空单全程零干预接受 -1R 止损并切回 M15 冷静重估 · <a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1160s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 19:20</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 客观翻转偏见与实盘第二单（+4.9R）：亚盘低点扫荡 + 供需翻转</h3>
+<p>紧接着价格回踩 M15 孕线需求区并爆发出强力拉升，直接击穿了刚才的空头供给链。此时 Matt 分享了一个立竿见影打破执念的心理学提问（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1275s" target="_blank" rel="noopener noreferrer">21:15</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1567s" target="_blank" rel="noopener noreferrer">26:07</a>）：</p>
+<blockquote><p><strong>打破多空执念的黄金自问</strong>：当你感觉自己死死抱住空头（或多头）偏见不放时，立刻问自己一句——<strong>“如果我现在站在多头阵营，我会看到什么？”</strong>（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1295s" target="_blank" rel="noopener noreferrer">21:35</a>）</p></blockquote>
+<p>切换视角后，五大压倒性看涨共振瞬间浮出水面（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1336s" target="_blank" rel="noopener noreferrer">22:16</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1547s" target="_blank" rel="noopener noreferrer">25:47</a>）：</p>
+<ol>
+<li><strong>日线与 4H 双重强多头对齐</strong>，且价格已落入日线需求区与 4H 卖转买区间。</li>
+<li><strong>估值进入 M15 50% 折价区（Discount）</strong>。</li>
+<li><strong>精准扫荡全部亚盘低点卖方流动性（Asia Lows SSL Sweep）</strong>，给机构提供了充沛的低滑点做多对手盘。</li>
+<li><strong>扫荡后爆发凌厉的 V 型买盘反抽</strong>，并打出看涨 CHoCH。</li>
+<li><strong>空头供给链条正面溃败</strong>，M5 上形成教科书级的<strong>供给转需求翻转区（Supply-to-Demand Flip Zone）</strong>。</li>
+</ol>
+<p>尽管此时 M15 内部结构技术上尚未完全翻多（仍带一点 Phase B 风险），但压倒性的高周期与流动性共振足以支撑果断出手。Matt 在 M5 翻转区间 <strong>25% 位置</strong>挂多单、止损覆盖下方低点，瞄准 <strong>固定 5R</strong> 目标（因挂单微差加手续费实际净落袋 <strong>+4.9R</strong>），单时段扣除首单亏损后净斩获 <strong>+3.9R</strong>（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1507s" target="_blank" rel="noopener noreferrer">25:07</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1567s" target="_blank" rel="noopener noreferrer">26:07</a>、<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1656s" target="_blank" rel="noopener noreferrer">27:36</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/AK157_GX8CM/f4.jpg" alt="图 4：扫荡亚盘低点流动性叠加 M5 供需翻转区入场斩获 +4.9R 实战收割图" loading="lazy" data-caption="图 4：扫荡亚盘低点流动性叠加 M5 供需翻转区入场斩获 +4.9R 实战收割图" data-video-url="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1545s" data-mmss="25:45">
+  <figcaption>图 4：扫荡亚盘低点流动性叠加 M5 供需翻转区入场斩获 +4.9R 实战收割图 · <a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1545s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 25:45</a></figcaption>
+</figure>
+<h3 id="sub-5">5. 为什么宁可“少赚利润”也要死守固定 5R？（纸面回测 vs 实盘心理）</h3>
+<p>这笔多单止盈离场后，行情在纽约开盘数据催化下继续一路狂飙，错过了后面一大截利润。对此 Matt 给出了与 PacTRADES 第 24 课高度呼应的终极风控哲学（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1567s" target="_blank" rel="noopener noreferrer">26:07</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1677s" target="_blank" rel="noopener noreferrer">27:57</a>）：</p>
+<ul>
+<li><strong>“纸面回测最赚钱”不等于“实盘你能执行出来”</strong>：回测软件里死拿 10R 或日线前高在账面上也许收益率更高，但放到真金白银的实盘中，如果你连续三笔单子都浮盈到 7R、8R、9R 却因为死等 10R 全部回撤归零，你的心态将彻底崩塌，接下来就会报复性下单、FOMO 乱做，毁掉整个月度成绩。</li>
+<li><strong>固定 5R 的稳健蓄水池效应</strong>：5R 是 Matt 自己心理承受力与大样本期望的最佳甜蜜点——像水滴持续注满水桶一样稳定落袋；再加上当时临近伦敦收盘与纽约重大高影响财经新闻（消息面完全可能瞬间反向砸盘），且 M15 内部结构当时仍未彻底翻多，机械落袋 <strong>+4.9R</strong> 才是经得起数百笔大样本考验的职业打法（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1603s" target="_blank" rel="noopener noreferrer">26:43</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1677s" target="_blank" rel="noopener noreferrer">27:57</a>）。</li>
+</ul>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">每日流程环节</th><th style="text-align:left">机械执行清单</th><th style="text-align:left">避坑红线与心理纪律</th><th style="text-align:left">实战案例印证</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">1. 高周期定调（D/4H）</td><td style="text-align:left">框定当前摆动区间 -&gt; 标出最近关键 POI -&gt; 确认主订单流方向</td><td style="text-align:left">顺大势时把旧反向供需区视作“回调跳板”，不陷入分析瘫痪</td><td style="text-align:left">日线/4H 强多头，无视左侧日线供给恐惧，锁定看涨主轴</td></tr><tr><td style="text-align:left">2. 中周期筹划（M15）</td><td style="text-align:left">标定摆动 + 内部结构 + 50% PD 尺 -&gt; 仅标记破过结构的有效 POI 并设警报</td><td style="text-align:left">绝不画满屏无用框；不交易尚未打破内部结构的半成品区域</td><td style="text-align:left">等第二次看跌 iBOS 确认后才锁定最后一块有效空头供给区</td></tr><tr><td style="text-align:left">3. 低周期触发（M5/M1）</td><td style="text-align:left">警报响后才切低周期 -&gt; 严守流动性确认与翻转条件 -&gt; 固定位置挂单</td><td style="text-align:left">止损后<strong>立刻退出 M1 回 M15</strong>，严禁留在 M1 报复性连续开单</td><td style="text-align:left">预设 M15 供给区未给 M1 流动性模型，直接躲过第二单止损</td></tr><tr><td style="text-align:left">4. 持仓零干预管理</td><td style="text-align:left">入场前锁定止损与机械保本触发点，未达触发点绝不手动平仓</td><td style="text-align:left">不因浮亏盘整 30 分钟“看着难受”而提前情绪割肉</td><td style="text-align:left">第一单死守规则冷静接受 -1R，保持清晰头脑迎接下一单</td></tr><tr><td style="text-align:left">5. 客观翻偏与固定 R 离场</td><td style="text-align:left">自问“对手方看到了什么” + 核对新闻风险 + 机械执行固定 5R 止盈</td><td style="text-align:left">追求“大样本下能稳定执行的方案”，而非纸面最暴利却拿不住的方案</td><td style="text-align:left">扫亚盘低点 + M5 翻转精准切入，避开 NY 新闻风险净赚 +3.9R</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>见对立周期旧供给区就恐慌瘫痪，不敢顺大势做多</strong>：没有区分主订单流方向与局部回调阻力，在日线/4H 明显需求主导的行情里被左侧一个旧供给区吓得错失主升浪（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=298s" target="_blank" rel="noopener noreferrer">04:58</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=338s" target="_blank" rel="noopener noreferrer">05:38</a>）。</li>
+<li><strong>盘中看着浮亏晃荡就提前手动干预，破坏机械统计</strong>：未触发预设保本或止损条件就凭直觉手动平仓，让原本完整的概率分布与复盘数据彻底失真（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1164s" target="_blank" rel="noopener noreferrer">19:24</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1179s" target="_blank" rel="noopener noreferrer">19:39</a>）。</li>
+<li><strong>止损后赖在 M1 图表里死磕，并死死抱住原有偏见不放</strong>：没有第一时间退回 M15 客观重估，也没有反问自己“对手方此刻看到了什么”，结果在趋势翻转后逆势连环爆仓（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1197s" target="_blank" rel="noopener noreferrer">19:57</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1216s" target="_blank" rel="noopener noreferrer">20:16</a>、<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1295s" target="_blank" rel="noopener noreferrer">21:35</a>）。</li>
+<li><strong>盲目模仿纸面最高收益的 10R/20R 死扛方案，忽视心理承压与重大新闻风险</strong>：多次大浮盈坐过山车归零后心态崩坏引发 FOMO 与报复交易，最终实盘收益远不如稳稳落袋的固定 3R–5R（<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1587s" target="_blank" rel="noopener noreferrer">26:27</a>–<a href="https://www.youtube.com/watch?v=AK157_GX8CM&amp;t=1656s" target="_blank" rel="noopener noreferrer">27:36</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>制定一份自己的“每日盘前 5 步空白图表打卡表”（日线摆动与主订单流 -&gt; 4H 对齐与核心区间 -&gt; M15 摆动/内部四象限 + 50% PD -&gt; 标记最近 1–2 个有效 POI 设警报 -&gt; 核对当日重大财经新闻时间）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在交易软件中强制开启警报提醒，强迫自己平时只停留在 M15 界面，<strong>仅在警报触发后才允许切换到 M5/M1</strong>，每笔单子无论盈亏结束后立刻退回 M15。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在实盘日志中新增一栏“是否发生盘中人为干预（提前手动平亏/提前移保本/改止盈）”，立下连续 20 笔零人为干预的铁律。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>每次止损或感觉思路发懵时，强迫自己在笔记上写下“如果我现在是对手盘，我能列出哪 3 个支持反方向做单的理由”，训练客观翻偏肌肉记忆。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>回测对比自己最近 50 笔有效交易在“固定 3R、固定 5R 与死拿弱摆动高/低点”三种离场方式下的最大连亏、利润回吐次数与心理舒适度，选定最适合自己长期实盘执行的固定离场规则。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="44-photon-master-liquidity-concepts.html">
+          <span class="page-nav-label">← 上一篇 · 第 44 讲</span>
+          <span class="page-nav-title">流动性机械战法全解析：诱导、扫荡区、三类入场模型与高低阻力循环</span>
+        </a>
+      </div>
+
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

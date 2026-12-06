@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 33 讲 · 构建盘面叙事（下）：内部/外部流动性交替与 NQ 逐段复盘推演 — PacTRADES 交易笔记</title>
+  <meta name="description" content="HigherLowsTrader 43 分钟深度实盘回放推演：以近期 NQ 行情从 4 小时到 15 分钟再至 1 分钟逐段叙事，揭示市场在内部流动性（SNDR / FVG）与外部流动性（老高低点）之间往复切换的底层规律，并示范如何以高周期为锚识破低周期假翻转与逆势减速带。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="33-hl-building-narrative-part2">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 33 讲</p>
+        <h1 class="article-title">构建盘面叙事（下）：内部/外部流动性交替与 NQ 逐段复盘推演</h1>
+        <p class="article-meta">原片：Building Narrative Part 2 - How the Market moves - Narrating recent NQ price movement · HigherLowsTrader · 时长 43:13 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集是《构建盘面叙事》的实战进阶篇（全长 43 分钟），作者直接在 TradingView 回放模式中，带领观众从 4 小时高时间框架一路切入 15 分钟与 1 分钟图表，逐根 K 线实时推演近期纳斯达克（NQ）从亚盘到纽约开盘的完整运行逻辑。全片不仅把“内部区间流动性（IRL）与外部区间流动性（ERL）交替运行”讲得通透无比，还深入演示了<strong>负责任供需区（SNDR）作为流动性磁石</strong>、<strong>强弱趋势的低效区留白特征</strong>、<strong>首次假翻转（Fake First Flip）诱导</strong>以及<strong>高周期主跌趋势下逆势需求区仅仅是减速带（Speed Bump）</strong>等核心实战细节。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 市场运行引擎：内部流动性（IRL）与外部流动性（ERL）交替</h3>
+<p>做市商推动价格的底层循环只有一件事：<strong>先奔向内部区间流动性（Internal Range Liquidity，填补公允价值缺口 FVG、回踩供需区以再平衡库存），再去攻击外部区间流动性（External Range Liquidity，扫荡老高点或老低点止损），如此周而复始直至触及高周期最终目标</strong>（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=63s" target="_blank" rel="noopener noreferrer">01:03</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=106s" target="_blank" rel="noopener noreferrer">01:46</a>、<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=496s" target="_blank" rel="noopener noreferrer">08:16</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=515s" target="_blank" rel="noopener noreferrer">08:35</a>）。</p>
+<p>在 4 小时 NQ 图表上，这一规律体现得淋漓尽致（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=126s" target="_blank" rel="noopener noreferrer">02:06</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=414s" target="_blank" rel="noopener noreferrer">06:54</a>）：</p>
+<ul>
+<li><strong>保护低点实体击穿定调大方向</strong>：4 小时图经历漫长单边拉升、仅在上方留下一处完整有效高/低点构成的保护低点；随后价格带着极强动能<strong>实体跌破该保护低点</strong>并走出更低的高点，确立高周期转向看跌的叙事基调（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=187s" target="_blank" rel="noopener noreferrer">03:07</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=268s" target="_blank" rel="noopener noreferrer">04:28</a>）。</li>
+<li><strong>SNDR（负责任供需区）是天然流动性磁石</strong>：回看历史 4 小时波段可以发现，每一次价格大幅拉升离开后，区间顶部新建的小区域往往沦为<strong>诱导（Inducement）</strong>并被清算，价格几乎每次都会回踩至下方推动破位的 <strong>SNDR（Supply and Demand Responsible）</strong> 填补遗留订单后再重新起飞——因此未缓解的 4 小时 SNDR 构成当下空头叙事最清晰的高周期下跌目标（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=288s" target="_blank" rel="noopener noreferrer">04:48</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=414s" target="_blank" rel="noopener noreferrer">06:54</a>、<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=637s" target="_blank" rel="noopener noreferrer">10:37</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=755s" target="_blank" rel="noopener noreferrer">12:35</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/XCE_oFYsxy8/f1.jpg" alt="图 1：4 小时 NQ 图表中多个历史负责任供需区（SNDR）作为高周期流动性磁石与诱导清算案例" loading="lazy" data-caption="图 1：4 小时 NQ 图表中多个历史负责任供需区（SNDR）作为高周期流动性磁石与诱导清算案例" data-video-url="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=345s" data-mmss="05:45">
+  <figcaption>图 1：4 小时 NQ 图表中多个历史负责任供需区（SNDR）作为高周期流动性磁石与诱导清算案例 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=345s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 05:45</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 强弱趋势的订单流密码与破高后的三种预期</h3>
+<p>为什么单边拉升途中留下的“缺口与未缓解区”反而代表强势，而一路边涨边回补的走势反而脆弱？作者点出关键的订单流鉴别法则（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=435s" target="_blank" rel="noopener noreferrer">07:15</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=616s" target="_blank" rel="noopener noreferrer">10:16</a>）：</p>
+<ul>
+<li><strong>强趋势留白 vs 弱趋势一路回补</strong>：极强的单边趋势会留下大量未填补的低效区（FVG）与供需区，后期回调到这些位置能提供强劲买盘支撑；相反，如果价格上涨途中不断把每个缺口和区域都提前缓解掉，说明趋势偏弱，形成<strong>低阻力流动性跑道（Low Resistance Liquidity Run）</strong>——一旦反转，下方毫无支撑，往往直接垂直暴跌一穿到底（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=435s" target="_blank" rel="noopener noreferrer">07:15</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=476s" target="_blank" rel="noopener noreferrer">07:56</a>）。</li>
+<li><strong>为何盲目追突破胜率低</strong>：正因为市场每次扫完外部高点都需要回头再平衡内部低效区，突破追涨极易买在回调起点；每当价格扫掉一个重要高/低点后，标准预期共有三种（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=535s" target="_blank" rel="noopener noreferrer">08:55</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=616s" target="_blank" rel="noopener noreferrer">10:16</a>）：<ol>
+<li><strong>直接改变订单流（Change in Order Flow）</strong>回踩区间内部填补低效区/SNDR；</li>
+<li><strong>高位吸筹（Accumulation）</strong>制造假翻转与顶区诱导，随后清算顶部区域后再走主方向；</li>
+<li><strong>持续奔跑（Liquidity Run）</strong>在极强趋势中头也不回地继续直奔下一处更远目标。</li>
+</ol></li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/XCE_oFYsxy8/f2.jpg" alt="图 2：内部与外部流动性交替循环，以及破高后吸筹清算、直接转流与持续奔跑三种预期" loading="lazy" data-caption="图 2：内部与外部流动性交替循环，以及破高后吸筹清算、直接转流与持续奔跑三种预期" data-video-url="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=580s" data-mmss="09:40">
+  <figcaption>图 2：内部与外部流动性交替循环，以及破高后吸筹清算、直接转流与持续奔跑三种预期 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=580s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:40</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 15 分钟与 1 分钟逐段实盘推演：溢价区 50%、首次假翻转与 9:30 开盘清扫</h3>
+<p>切入 15 分钟与 1 分钟回放后，作者完整示范了如何在盘中动态修正与验证空头叙事：</p>
+<ul>
+<li><strong>位移下跌、50% 溢价区与首次假翻转（Fake First Flip）</strong>：15 分钟图大幅向下位移留下大片公允价值缺口后，价格自然反弹寻找 <strong>50% 溢价区（Premium）</strong> 再平衡（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=873s" target="_blank" rel="noopener noreferrer">14:33</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=912s" target="_blank" rel="noopener noreferrer">15:12</a>）。作者特别指出，<strong>第一次结构翻转往往是假的（The First Flip is Fake）</strong>——它先制造一小波下跌诱空，把买入止损聚集在上方，再拉高扫掉这批流动性并精准打入上方 FVG，主力借机对着散户买单大举派发空单，随后才触发真正的 15 分钟空头结构突破（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=912s" target="_blank" rel="noopener noreferrer">15:12</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=993s" target="_blank" rel="noopener noreferrer">16:33</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/XCE_oFYsxy8/f3.jpg" alt="图 3：15 分钟 NQ 下跌位移后反弹至 50% 溢价区、首次假翻转造诱并扫高点进入 FVG 后真正砸盘" loading="lazy" data-caption="图 3：15 分钟 NQ 下跌位移后反弹至 50% 溢价区、首次假翻转造诱并扫高点进入 FVG 后真正砸盘" data-video-url="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=940s" data-mmss="15:40">
+  <figcaption>图 3：15 分钟 NQ 下跌位移后反弹至 50% 溢价区、首次假翻转造诱并扫高点进入 FVG 后真正砸盘 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=940s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 15:40</a></figcaption>
+</figure>
+<ul>
+<li><strong>1 分钟分形推进与关键 SNDR 失效信号</strong>：在 1 分钟图上，价格同样严格按“回踩 SND/FVG -&gt; 扫内部流动性 -&gt; 击穿外部低点”的锯齿节奏运行（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1095s" target="_blank" rel="noopener noreferrer">18:15</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1156s" target="_blank" rel="noopener noreferrer">19:16</a>）。当价格反弹进入多头本该发力的关键 SNDR 却毫无强力反应、反而将其击穿时，说明买盘已经枯竭，强化了空头即将发力的判断（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1376s" target="_blank" rel="noopener noreferrer">22:56</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1417s" target="_blank" rel="noopener noreferrer">23:37</a>）。</li>
+<li><strong>纽约 9:30 开盘的终极洗盘与主跌释放</strong>：开盘前价格处于区间中部反复震荡诱发假翻转，直到 <strong>9:30 纽约开盘</strong> 巨量波动涌入，瞬间向上扫光 50% 上方所有高点流动性，紧接着释放排山倒海的高周期空头抛压，直接与大周期看跌叙事完美共振（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1480s" target="_blank" rel="noopener noreferrer">24:40</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1543s" target="_blank" rel="noopener noreferrer">25:43</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/XCE_oFYsxy8/f4.jpg" alt="图 4：纽约 9:30 开盘剧烈波动瞬间扫穿 50% 上方流动性并启动主跌波段" loading="lazy" data-caption="图 4：纽约 9:30 开盘剧烈波动瞬间扫穿 50% 上方流动性并启动主跌波段" data-video-url="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1545s" data-mmss="25:45">
+  <figcaption>图 4：纽约 9:30 开盘剧烈波动瞬间扫穿 50% 上方流动性并启动主跌波段 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1545s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 25:45</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 震荡与趋势的区分、缩小视角与“逆势区皆为减速带”</h3>
+<p>大跌触及阶段低点后，盘面进入一段极具迷惑性的多空拉锯，作者借此提炼了三条保命法则：</p>
+<ul>
+<li><strong>趋势看“低效区 -&gt; 外部流动性”，震荡看“区对区（SND to SND）”</strong>：单边趋势中价格填补缺口后直奔外部高低点；而震荡市中价格只在上下两个供需区之间来回折返（SND to SND），方向模糊时最聪明的做法就是<strong>管住手观望（Sit on Your Hands）</strong>，等突破震荡区间再行动（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1751s" target="_blank" rel="noopener noreferrer">29:11</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1792s" target="_blank" rel="noopener noreferrer">29:52</a>）。</li>
+<li><strong>缩小视角（Zoom Out）破除低周期幻觉</strong>：当你在 1 分钟图盯盘太近时，几次反弹很容易让你恐慌并怀疑大空头叙事失效；此时只需切回高周期缩小视角，就能看清大结构依然稳固看跌，低周期反弹不过是回踩 50% 填补缺口与诱多洗盘（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2032s" target="_blank" rel="noopener noreferrer">33:52</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2116s" target="_blank" rel="noopener noreferrer">35:16</a>）。</li>
+<li><strong>高周期为王，逆势 SNDR 只是减速带（Speed Bump）</strong>：只要高周期主方向看空，沿途遇到的所有多头 SNDR 与 FVG 最多只能提供短暂反弹（可作短线剥头皮），注定会被主力彻底无视并击穿（Disrespected / Cooked）（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1690s" target="_blank" rel="noopener noreferrer">28:10</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1711s" target="_blank" rel="noopener noreferrer">28:31</a>、<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2137s" target="_blank" rel="noopener noreferrer">35:37</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2182s" target="_blank" rel="noopener noreferrer">36:22</a>）。片尾价格进入下方大级别行情起点 SNDR 后，反应依然极其微弱且未扫除任何有效流动性，作者据此断言“绝不会直接 V 形反转”，后续仍将向下清算低点奔向更远高周期目标（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2323s" target="_blank" rel="noopener noreferrer">38:43</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2449s" target="_blank" rel="noopener noreferrer">40:49</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/XCE_oFYsxy8/f5.jpg" alt="图 5：高周期主跌叙事下，价格彻底无视并击穿逆势多头 SNDR 与高周期低点" loading="lazy" data-caption="图 5：高周期主跌叙事下，价格彻底无视并击穿逆势多头 SNDR 与高周期低点" data-video-url="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2165s" data-mmss="36:05">
+  <figcaption>图 5：高周期主跌叙事下，价格彻底无视并击穿逆势多头 SNDR 与高周期低点 · <a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2165s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 36:05</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">趋势强弱与留白评估</td><td style="text-align:left">强趋势沿途留下大量未填补 FVG/SND；弱趋势一路提前回补所有区域</td><td style="text-align:left">弱趋势反转时形成低阻力流动性跑道，容易垂直砸穿，切勿在已缓解弱区抄底</td></tr><tr><td style="text-align:left">溢价/折价再平衡</td><td style="text-align:left">强位移波段结束后，预期价格回调至 <strong>50%</strong> 附近填补 FVG 或测试 SNDR</td><td style="text-align:left">警惕<strong>首次假翻转（Fake First Flip）</strong>造诱，耐心等待扫掉诱导高/低点入区后再行动</td></tr><tr><td style="text-align:left">趋势 vs 震荡识别</td><td style="text-align:left">趋势呈“低效区 -&gt; 外部极值”推进；震荡呈“SND 到 SND”往复折返</td><td style="text-align:left">震荡期且低周期与高周期叙事冲突时直接空仓观望，不强行猜方向</td></tr><tr><td style="text-align:left">逆势供需区定位</td><td style="text-align:left">位于高周期主趋势路径上的反向 SNDR / FVG</td><td style="text-align:left">仅视为<strong>减速带（Speed Bump）</strong>，预期其最终被无视击穿（Cooked）；若被直接穿透则是强顺势信号</td></tr><tr><td style="text-align:left">拐点反转质量校验</td><td style="text-align:left">触及大级别 SNDR 后是否出现强买盘反应、扫除流动性及结构翻转</td><td style="text-align:left">若大跌后仅微弱横盘且未扫任何流动性，绝不臆测 V 形反转，维持顺势空头预期</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>过度放大低周期图表，被小级别反弹骗出主趋势</strong>：在 1 分钟图上看到局部看涨结构就推翻 4 小时/15 分钟主跌叙事，忘了随时缩小视角（Zoom Out）核对高周期大局（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2032s" target="_blank" rel="noopener noreferrer">33:52</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2116s" target="_blank" rel="noopener noreferrer">35:16</a>）。</li>
+<li><strong>把首次小翻转当成真启动，在诱导位提前进场被扫</strong>：忽略“第一次翻转常为造诱”的规律，在价格尚未扫高进入 50% 上方 FVG 或开盘洗盘前就重仓做空，刚好成为主力拉升派发的流动性（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=912s" target="_blank" rel="noopener noreferrer">15:12</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=955s" target="_blank" rel="noopener noreferrer">15:55</a>、<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1501s" target="_blank" rel="noopener noreferrer">25:01</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=1543s" target="_blank" rel="noopener noreferrer">25:43</a>）。</li>
+<li><strong>在强下跌叙事中把逆势需求区当成必守铁底</strong>：无视“高周期为王”原则，在顺势空头奔向大目标的半路上死守逆势 SNDR 抄底，结果被顺势动能瞬间击穿（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2137s" target="_blank" rel="noopener noreferrer">35:37</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2182s" target="_blank" rel="noopener noreferrer">36:22</a>）。</li>
+<li><strong>在下跌动能未歇、无流动性清扫时幻想 V 形大底</strong>：看到价格跌到左侧某个区域后稍微止跌，不看买盘反应强度便主观预测大反转，忽视市场需要造诱、扫损与多次翻转才能真正筑底（<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2344s" target="_blank" rel="noopener noreferrer">39:04</a>–<a href="https://www.youtube.com/watch?v=XCE_oFYsxy8&amp;t=2407s" target="_blank" rel="noopener noreferrer">40:07</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>打开 TradingView 回放功能，任选 NQ 最近 3 个交易日，先在 4 小时与 15 分钟图上标出所有未缓解 <strong>SNDR</strong>、大波段 <strong>50%</strong> 位与外部高低点目标。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在 15 分钟与 1 分钟图上逐根推进 K 线，每当价格扫掉一个重要高/低点时暂停，口头推演接下来更可能走“直接转流回补 / 吸筹造诱 / 强力奔跑”中的哪一种，并记录准确率。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>专门统计 5 组“首次假翻转造诱 -&gt; 扫过诱导进入 50% FVG/SNDR -&gt; 真正启动主波段”的案例，强化对首次假动作的免疫力。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>当回放中出现低周期逆势反弹让你动摇时，立即切回 15 分钟或 4 小时图缩小视角，练习“看不清或与大叙事冲突就空仓观望”的纪律。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="32-hl-building-narrative.html">
+          <span class="page-nav-label">← 上一篇 · 第 32 讲</span>
+          <span class="page-nav-title">构建盘面叙事（上）：强势信号、失败测试与聪明钱库存博弈</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="34-hl-narrative-pitfall.html">
+          <span class="page-nav-label">下一篇 · 第 34 讲 →</span>
+          <span class="page-nav-title">叙事陷阱：切忌固守偏见，用“条件反应”替代主观预测</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 44 讲 · 流动性机械战法全解析：诱导、扫荡区、三类入场模型与高低阻力循环 — PacTRADES 交易笔记</title>
+  <meta name="description" content="Photon 频道 150 万观看王牌流动性专讲：剥离事后画线的玄学噪音，从机构低滑点建仓刚需切入，系统构建“过去看扫荡区（Sweep Zones）+ 未来看 POI 前诱导（左/右诱导与无诱导陷阱）+ 三类机械入场模型 + 高低阻力流动性（HRL/LRL）”完整闭环。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="44-photon-master-liquidity-concepts">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 44 讲</p>
+        <h1 class="article-title">流动性机械战法全解析：诱导、扫荡区、三类入场模型与高低阻力循环</h1>
+        <p class="article-meta">原片：Master Liquidity Concepts (Mechanical Strategy) · Photon Trading · 时长 25:27 · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>流动性（Liquidity）是当下 SMC 领域最容易被过度神秘化、也最容易沦为“事后诸葛亮”的概念——无数视频在行情走完后满屏画满趋势线与美元符号，看似无所不能，实盘却根本无法复制。本课作为 Photon 体系“<strong>市场结构定方向 + 供需区定位置 + 流动性定精准时机</strong>”三大支柱的收官拼图，彻底剔除了主观画线噪音。Matt Donlevey 将流动性归结为“往后看扫荡区（验证机构曾介入）+ 往前看诱导池（预判机构将在哪里进场）”两条机械主线，详细拆解了 <strong>POI 前左/右诱导校验法则、三大机械入场模型、高低阻力流动性（HRL/LRL）对回调深度的预判</strong>，最终串联出可落地的全套流动性循环。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 策略铁三角与流动性的底层经济本质</h3>
+<p>开篇 Matt 先把流动性放回 Photon 整体架构的正确坐标，避免孤立迷信单一工具（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=82s" target="_blank" rel="noopener noreferrer">01:22</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=143s" target="_blank" rel="noopener noreferrer">02:23</a>）：</p>
+<ul>
+<li><strong>三位一体分工</strong>：<strong>市场结构</strong>负责给方向偏见（高周期判顺势波还是回调波，中周期定日内方向）；<strong>供需区（POI）</strong>负责给高概率交易位置；<strong>流动性</strong>负责精炼区域并敲定最终扣扳机时机。</li>
+<li><strong>为什么大机构痴迷于对手盘流动性？</strong> 流动性本质上是每个价位上挂着的买卖单深度。假设大资金要在薄弱盘口市价买入 70 万美元，但当前卖一仅有 50 万美元卖单，剩余仓位就会一路向上吃光高价卖档，造成剧烈的<strong>滑点（Slippage）</strong>。因此，<strong>大型机构为了以极低滑点建仓和平仓，必须寻找海量反向挂单集中停泊的“流动性池”作为对手盘</strong>（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=201s" target="_blank" rel="noopener noreferrer">03:21</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=283s" target="_blank" rel="noopener noreferrer">04:43</a>）。</li>
+</ul>
+<h3 id="sub-2">2. 机械识别流动性池与诱导（Inducement）生成机制</h3>
+<p>行情图表上趋势线、等高低点（EQH/EQL）、亚盘高低点、前日高低点随处可见，但如果缺乏机械边界，就会陷入“满图都是流动性、等于没有规则”的混乱。Matt 建议初学者直接把焦点锁定在<strong>强高点与强低点</strong>上（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=303s" target="_blank" rel="noopener noreferrer">05:03</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=362s" target="_blank" rel="noopener noreferrer">06:02</a>）：</p>
+<ul>
+<li><strong>买方流动性（Buy-Side Liquidity，BSL）</strong>：停泊在显著结构高点上方（空头止损买入单 + 突破派追多买单）。</li>
+<li><strong>卖方流动性（Sell-Side Liquidity，SSL）</strong>：停泊在显著结构低点下方（多头止损卖出单 + 突破派追空卖单）。</li>
+<li><strong>什么是诱导（Inducement）？</strong> 诱导是指市场通过经典图形（例如双底支撑、看似破位的新高/新低）<strong>引诱散户提前进场并把止损整齐堆在结构极值外侧</strong>的过程（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=384s" target="_blank" rel="noopener noreferrer">06:24</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=462s" target="_blank" rel="noopener noreferrer">07:42</a>）。当一个高概率供给区前方刚好堆出结构高点（买方流动性）时，机构就有了现成的对手盘卖给买方、低滑点砸盘做空（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=462s" target="_blank" rel="noopener noreferrer">07:42</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=482s" target="_blank" rel="noopener noreferrer">08:02</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/YUUefUXeZwI/f1.jpg" alt="图 1：围绕强高低点机械标定买方流动性（BSL）与卖方流动性（SSL）池" loading="lazy" data-caption="图 1：围绕强高低点机械标定买方流动性（BSL）与卖方流动性（SSL）池" data-video-url="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=360s" data-mmss="06:00">
+  <figcaption>图 1：围绕强高低点机械标定买方流动性（BSL）与卖方流动性（SSL）池 · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=360s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 06:00</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 流动性的两大机械用法：往后看“扫荡区” + 往前看“POI 诱导”</h3>
+<p>Matt 将所有复杂的流动性分析精简为时间轴上的一后一前两大核心动作（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=503s" target="_blank" rel="noopener noreferrer">08:23</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=943s" target="_blank" rel="noopener noreferrer">15:43</a>）：</p>
+<h4>用法一（看过去）：流动性扫荡区（Sweep Zones）</h4>
+<p>如果某个供需区在诞生那一刻，<strong>顺手向下刺破扫荡了前低止损（或向上扫荡了前高止损）</strong>，就构成了高含金量的<strong>扫荡区</strong>——它强烈证明机构正是借着那波止损单完成了大额建仓。在多头趋势实盘中，绝大多数能够推动下一段主升浪的强低点，全都是通过扫荡左侧低点或等低点流动性催生出来的（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=523s" target="_blank" rel="noopener noreferrer">08:43</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=666s" target="_blank" rel="noopener noreferrer">11:06</a>）。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/YUUefUXeZwI/f2.jpg" alt="图 2：多头强低点反复通过扫荡左侧卖方流动性催生主升波段的扫荡区实盘" loading="lazy" data-caption="图 2：多头强低点反复通过扫荡左侧卖方流动性催生主升波段的扫荡区实盘" data-video-url="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=555s" data-mmss="09:15">
+  <figcaption>图 2：多头强低点反复通过扫荡左侧卖方流动性催生主升波段的扫荡区实盘 · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=555s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:15</a></figcaption>
+</figure>
+<h4>用法二（看未来）：POI 前方诱导校验（避开流动性陷阱）</h4>
+<p>决定一个未来待回踩的 POI 究竟是“真支撑/真阻力”还是“被一穿到底的陷阱”，只需机械检查该 POI 前方是否存在可用诱导流动性（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=687s" target="_blank" rel="noopener noreferrer">11:27</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=804s" target="_blank" rel="noopener noreferrer">13:24</a>）：</p>
+<ul>
+<li><strong>左侧腿内诱导（Liquidity to the Left）</strong>：在推动波本身留有清晰的结构低点或高点停在 POI 前方。</li>
+<li><strong>右侧回调现造诱导（Built to the Right）</strong>：即便左侧是一根直线暴涨/暴跌腿（毫无回调结构），只要价格在回踩接近 POI 的过程中，在右侧先走出等高/等低点或破小结构的高低点，同样能现造出充足诱导。</li>
+<li><strong>致命无诱导陷阱（Trap Rule）</strong>：<strong>如果左侧腿内既没有任何可用流动性，右侧回踩途中也没有构建出任何诱导结构，那么市场上唯一可用的流动性就只剩下这个 POI 自身的止损单！</strong> 此时该 POI 本身就会沦为诱导诱饵被机构直接打穿，用来给它后方的极值区（Extreme POI）提供建仓燃料（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=707s" target="_blank" rel="noopener noreferrer">11:47</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=748s" target="_blank" rel="noopener noreferrer">12:28</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=824s" target="_blank" rel="noopener noreferrer">13:44</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=924s" target="_blank" rel="noopener noreferrer">15:24</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/YUUefUXeZwI/f3.jpg" alt="图 3：POI 前方左侧/右侧诱导校验规则与“无诱导即陷阱”实战对照" loading="lazy" data-caption="图 3：POI 前方左侧/右侧诱导校验规则与“无诱导即陷阱”实战对照" data-video-url="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=755s" data-mmss="12:35">
+  <figcaption>图 3：POI 前方左侧/右侧诱导校验规则与“无诱导即陷阱”实战对照 · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=755s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 12:35</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 三类机械流动性入场模型（Entry Models 1 / 2 / 3）</h3>
+<p>价格抵达中周期 POI 并完成强诱导清算（Strong Liquidation）后，切入低周期（如 M5/M1）共有三种主流机械入场方式，各有利弊，交易者须选定唯一契合自己心态的模式长期测试（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=948s" target="_blank" rel="noopener noreferrer">15:48</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1083s" target="_blank" rel="noopener noreferrer">18:03</a>）：</p>
+<ol>
+<li><strong>入场模型 1 — 扫荡后直接限价挂单（Limit Order）</strong>：确认前方存在强结构低点诱导后，将 POI 精炼后直接在其后方挂限价单，待价格扫掉诱导精准点入。优点是不易踏空、盈亏比极佳；缺点是没有右侧结构转向确认，风险相对偏高（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=965s" target="_blank" rel="noopener noreferrer">16:05</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=987s" target="_blank" rel="noopener noreferrer">16:27</a>）。</li>
+<li><strong>入场模型 2 — 追踪 K 线触发单（Trailing Candles）</strong>：不提前盲挂限价单，而是等强清算发生、价格开始顺势拐头时，逐根追踪 K 线高点（做多）或低点（做空）挂止损突破单进场。要求预先机械规定“清算点必须离 POI 多近”及失效条件（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1008s" target="_blank" rel="noopener noreferrer">16:48</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1026s" target="_blank" rel="noopener noreferrer">17:06</a>）。</li>
+<li><strong>入场模型 3 — 低周期结构转向后回踩（LTF Shift + Pullback）</strong>：耐心等待价格扫完流动性并<strong>明确完成低周期结构向上/向下翻转</strong>后，在二次回踩极值需求区、斐波那契 61.8% 或失衡缺口（FVG）时切入。确认度最高，但代价是行情直接暴拉时踏空率最高（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1046s" target="_blank" rel="noopener noreferrer">17:26</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1064s" target="_blank" rel="noopener noreferrer">17:44</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/YUUefUXeZwI/f4.jpg" alt="图 4：强流动性清算后的三大机械入场模型（限价挂单、K线追踪与结构转向回踩）" loading="lazy" data-caption="图 4：强流动性清算后的三大机械入场模型（限价挂单、K线追踪与结构转向回踩）" data-video-url="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1050s" data-mmss="17:30">
+  <figcaption>图 4：强流动性清算后的三大机械入场模型（限价挂单、K线追踪与结构转向回踩） · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1050s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 17:30</a></figcaption>
+</figure>
+<h3 id="sub-5">5. 高低阻力流动性（HRL vs LRL）与完整流动性循环</h3>
+<p>视频后段引入了极具实战价值的<strong>高低阻力流动性（High &amp; Low Resistance Liquidity）</strong>来预判回调深度（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1085s" target="_blank" rel="noopener noreferrer">18:05</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1250s" target="_blank" rel="noopener noreferrer">20:50</a>）：</p>
+<ul>
+<li><strong>低阻力流动性（浅回调信号）</strong>：空头急跌后如果底部<strong>没有任何强流动性扫荡</strong>，且反弹走得极其拖沓、一路留下层层密集的修正低点，说明机构根本没借到卖方止损来驱动深反弹——价格大概率只是<strong>浅回调</strong>，即使在偏折价的供给区遇到强清算，也完全可以大胆做空，轻松横扫下方这一串毫无抵抗力的低阻力流动性（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1085s" target="_blank" rel="noopener noreferrer">18:05</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1127s" target="_blank" rel="noopener noreferrer">18:47</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1168s" target="_blank" rel="noopener noreferrer">19:28</a>）。</li>
+<li><strong>强扫荡催化深回调（警惕浅区陷阱）</strong>：反之，如果底部<strong>强力扫荡了重要摆动低点并叠加破前高结构低点清算</strong>，表明大机构已经吃足卖方流动性准备推动<strong>深度回调</strong>；此时千万别在下方浅层供给区死扛做空，而应预期浅区成为陷阱、价格将一路拉回上方溢价区高价值供给区（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1147s" target="_blank" rel="noopener noreferrer">19:07</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1168s" target="_blank" rel="noopener noreferrer">19:28</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1210s" target="_blank" rel="noopener noreferrer">20:10</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1250s" target="_blank" rel="noopener noreferrer">20:50</a>）。</li>
+<li><strong>全周期流动性循环</strong>：在结尾综合示意图中，Matt 串联了全套博弈链条——无诱导中段供给区先引诱早盘空头入场并制造等高点 -&gt; 扫掉该批买方流动性冲入极值供给区完成机构做空建仓 -&gt; 随后向下击穿并收割下方不知高周期方向的抄底双底多头止损（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1270s" target="_blank" rel="noopener noreferrer">21:10</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1426s" target="_blank" rel="noopener noreferrer">23:46</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/YUUefUXeZwI/f5.jpg" alt="图 5：高低阻力流动性与完整机构扫荡—诱导—极值反杀流动性循环总图" loading="lazy" data-caption="图 5：高低阻力流动性与完整机构扫荡—诱导—极值反杀流动性循环总图" data-video-url="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1345s" data-mmss="22:25">
+  <figcaption>图 5：高低阻力流动性与完整机构扫荡—诱导—极值反杀流动性循环总图 · <a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1345s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 22:25</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心模块</th><th style="text-align:left">机械识别特征</th><th style="text-align:left">背后机构逻辑</th><th style="text-align:left">实战执行决策</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">扫荡区（Sweep Zone）</td><td style="text-align:left">供需区创建时顺手刺破前低或前高极值</td><td style="text-align:left">机构借助对手盘止损低滑点吃进大单</td><td style="text-align:left">作为高优先级加分项，优选带有扫荡基因的 POI</td></tr><tr><td style="text-align:left">有效诱导 POI</td><td style="text-align:left">POI 前方<strong>左侧腿内</strong>或<strong>右侧回踩</strong>存在清晰结构极值/等高低点</td><td style="text-align:left">机构入场前具备现成的反向流动性燃料</td><td style="text-align:left">满足流动性入场前置条件，等待扫荡诱导后执行模型</td></tr><tr><td style="text-align:left">无诱导陷阱 POI</td><td style="text-align:left">直线推动腿（左侧无结构）+ 右侧无有效诱导</td><td style="text-align:left">唯一可用流动性就在该 POI 自身止损后方</td><td style="text-align:left"><strong>主动回避或预期被击穿</strong>，耐心在后方极值 POI 等待</td></tr><tr><td style="text-align:left">浅回调（低阻力 LRL）</td><td style="text-align:left">底部无强扫荡、反弹缓慢拖沓留下密集未扫低点</td><td style="text-align:left">缺乏推动深度回调的机构买单燃料</td><td style="text-align:left">可适当放宽估值限制，在浅层优质供给区顺势击穿下方低点</td></tr><tr><td style="text-align:left">深回调（底部强扫荡）</td><td style="text-align:left">底部强力扫荡重要摆动低点后结构翻多</td><td style="text-align:left">大资金已借卖方止损完成多单建仓</td><td style="text-align:left">警惕低位供给区成为陷阱，仅做短反抽或等待价格回溢价区</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>把流动性当成“事后解释一切的万能贴纸”满屏乱画</strong>：缺乏机械边界（何时看左、何时看右、离 POI 多近有效、何时失效），盘中随意用流动性给自己每一笔冲动交易找借口（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=0s" target="_blank" rel="noopener noreferrer">00:00</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=39s" target="_blank" rel="noopener noreferrer">00:39</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=787s" target="_blank" rel="noopener noreferrer">13:07</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=804s" target="_blank" rel="noopener noreferrer">13:24</a>）。</li>
+<li><strong>去交易“左无结构、右无诱导”的直线腿中段 POI</strong>：看到一根极其凌厉的大阳线或大阴线留下的孤立区域就迫不及待挂单，全然不知自己正站在唯一的止损流动性靶心上（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=707s" target="_blank" rel="noopener noreferrer">11:47</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=748s" target="_blank" rel="noopener noreferrer">12:28</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=903s" target="_blank" rel="noopener noreferrer">15:03</a>）。</li>
+<li><strong>忽视市场结构与供需位置，孤立交易流动性扫荡</strong>：仅仅看到某个小高点或双底被扫就盲目反向重仓，忘记了流动性必须服务于高/中周期结构方向与高价值 POI（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=482s" target="_blank" rel="noopener noreferrer">08:02</a>、<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=943s" target="_blank" rel="noopener noreferrer">15:43</a>）。</li>
+<li><strong>不区分三种入场模型的心理适配度，来回反复摇摆</strong>：用模型 3 踏空一次就气急败坏换成模型 1 盲挂吃损，吃损一次又改回模型 3，始终没有在单一模型上积累足够样本（<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1064s" target="_blank" rel="noopener noreferrer">17:44</a>–<a href="https://www.youtube.com/watch?v=YUUefUXeZwI&amp;t=1083s" target="_blank" rel="noopener noreferrer">18:03</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>复盘你最近 20 笔在供需区被打止损的交易，逐一检查入场前该 POI 的左侧腿内和右侧回踩中是否存在明确诱导结构——统计“无诱导陷阱”占了总止损的百分比。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在 EURUSD 或主做品种 M15 图表上，找出 15 个引发大幅主升/主跌的强低点与强高点，核验其中有多少个是在诞生瞬间通过扫荡左侧流动性（Sweep Zone）形成的。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>从“模型 1（限价挂单）、模型 2（K 线追踪）、模型 3（低周期结构转向回踩）”中选定唯一最契合自己性格的模式，写明精确失效条件并完成至少 30 笔历史回测。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>刻意在图表上寻找 5 组“底部无扫荡的拖沓浅回调（LRL）”与 5 组“底部强扫荡引发的深回调”对比案例，训练根据底部扫荡质量动态评估浅区陷阱的能力。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在每日盘前检查单中加入硬性一栏：“我的目标 POI 前方是否已有清晰反向流动性（BSL/SSL）可供机构借力？若没有，等待扫穿后在后方极值区出手。”</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="43-photon-institutional-supply-demand.html">
+          <span class="page-nav-label">← 上一篇 · 第 43 讲</span>
+          <span class="page-nav-title">机构供需区与订单流全指南：盘口撮合、机械画法与八大过滤标准</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="45-photon-daily-workflow-risk-management.html">
+          <span class="page-nav-label">下一篇 · 第 45 讲 →</span>
+          <span class="page-nav-title">每日实战全流程与固定 R 风控：空白图表自上而下拆解与两笔实盘复盘</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

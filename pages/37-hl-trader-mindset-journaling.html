@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 37 讲 · 交易员心智与执行体系：概率思维、500 笔验证与情绪复盘日志 — PacTRADES 交易笔记</title>
+  <meta name="description" content="HigherLowsTrader 压轴必修课：阐明为何“至少 500 笔回测策略”之后决定 5% 赢家的关键是执行心智；借 Frantz 情绪崩盘案例与 Mark Douglas 赌场概率思维，给出包含技术指标、恶魔探测器（Demon Finder）与情绪状态追踪的实操复盘日志模板。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="37-hl-trader-mindset-journaling">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 37 讲</p>
+        <h1 class="article-title">交易员心智与执行体系：概率思维、500 笔验证与情绪复盘日志</h1>
+        <p class="article-meta">原片：The Mindset of a Trader · HigherLowsTrader · 时长 23:58 · <a href="https://www.youtube.com/watch?v=MOj5mEs16qg" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集被 HigherLowsTrader 本人称为“<strong>频道上传过最重要的一支视频</strong>”，也是整个《日内交易基础（Foundations for Day Trading）》播放列表的压轴总结篇。许多交易者已经掌握了供需区、市场结构、叙事与三大价格预期，却依然无法实现稳定盈利——核心症结不在技术不足，而在<strong>每日稳定执行的心智技能（Mindset Skills）</strong>。全片从“先有经 500 笔回测验证的规则化策略”这一前置条件出发，通过《交易心理游戏》中的真实情绪崩溃案例，整合 Mark Douglas、Tom Hougaard 与 David Paul 的概率思维精髓，最终落脚到一套可直接照搬的<strong>双轨交易日志系统（技术指标 + 恶魔探测器与情绪追踪）</strong>。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 前置铁律：先用 500 笔样本铸造规则化策略，再谈心智</h3>
+<p>作者开宗明义指出：<strong>仅有心智没有经过验证的优势（Edge）毫无意义，但有了优势却无法完美执行同样必败</strong>（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=2s" target="_blank" rel="noopener noreferrer">00:02</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=110s" target="_blank" rel="noopener noreferrer">01:50</a>）。在修炼心智前，你的策略必须满足硬性标准（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=25s" target="_blank" rel="noopener noreferrer">00:25</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=90s" target="_blank" rel="noopener noreferrer">01:30</a>）：</p>
+<ul>
+<li><strong>拒绝碎片化拼凑</strong>：策略不能来自随手刷到的 30 分钟视频、网红晒单、只见过一两次的形态或主观直觉。</li>
+<li><strong>至少 500 笔大样本规则化回测</strong>：必须经过<strong>至少 500 笔交易样本（At least 500 trades）</strong>的系统回测与多轮反馈迭代，囊括不同市场环境变量，最终提炼为极简、清晰的书面交易计划（如尚未定型，作者建议从社区的 Golden Goose 模型起步打磨）（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=47s" target="_blank" rel="noopener noreferrer">00:47</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=90s" target="_blank" rel="noopener noreferrer">01:30</a>）。</li>
+<li><strong>为何 95% 交易者失败</strong>：不是因为不够聪明或知识不够多，而是因为在连损、平台期与诱惑面前无法日复一日机械执行策略——就像绝大多数减肥计划都有效，但人们总在体重停滞期放弃，而真正把跑步融入身份认同的跑者无论寒冬酷暑都会雷打不动出发（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=110s" target="_blank" rel="noopener noreferrer">01:50</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=153s" target="_blank" rel="noopener noreferrer">02:33</a>、<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=429s" target="_blank" rel="noopener noreferrer">07:09</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=549s" target="_blank" rel="noopener noreferrer">09:09</a>）。</li>
+</ul>
+<h3 id="sub-2">2. Frantz 的情绪雪崩与九大高成本执行错误</h3>
+<p>作者引用 Jared Tendler《交易心理游戏（The Mental Game of Trading）》中前高校学者 Frantz 剥头皮股指期货的真实案例，还原了情绪是如何像滚雪球般摧毁交易员的（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=153s" target="_blank" rel="noopener noreferrer">02:33</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=344s" target="_blank" rel="noopener noreferrer">05:44</a>）：</p>
+<ul>
+<li><strong>连锁崩塌路径</strong>：原本每天只需抓 1 笔 A+ 机会即可达标，却因等待的焦躁强行做了计划外的一单 -&gt; 亏损后剧烈自责并带着未消化的挫败感进入次日 -&gt; 次日为急于挽回错误追单再亏 -&gt; 自责升级为愤怒，大脑关闭分析能力疯狂报复开单 -&gt; 带着残余火气影响家庭晨间情绪，导致第三天错过真正 A+ 机会后彻底失控乱点下单（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=195s" target="_blank" rel="noopener noreferrer">03:15</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=344s" target="_blank" rel="noopener noreferrer">05:44</a>）。</li>
+<li><strong>九大最昂贵的执行错误</strong>：强行做平庸形态、入场犹豫、过早平仓、追涨杀跌、过早移动止损、提前挪动止盈、自我否定放过好单、报复性交易、过度交易（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=365s" target="_blank" rel="noopener noreferrer">06:05</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=407s" target="_blank" rel="noopener noreferrer">06:47</a>）。我们的目标不是瞬间变成零失误圣人，而是让这些错误越来越稀疏，逐步迈向稳定一致（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=407s" target="_blank" rel="noopener noreferrer">06:47</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/MOj5mEs16qg/f1.jpg" alt="图 1：九大最昂贵的交易执行错误清单——情绪失控如何系统性瓦解策略优势" loading="lazy" data-caption="图 1：九大最昂贵的交易执行错误清单——情绪失控如何系统性瓦解策略优势" data-video-url="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=375s" data-mmss="06:15">
+  <figcaption>图 1：九大最昂贵的交易执行错误清单——情绪失控如何系统性瓦解策略优势 · <a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=375s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 06:15</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 像赌场一样用概率思考：结果导向为何双向有毒</h3>
+<p>要跻身前 5%，必须彻底跳出 95% 散户紧盯“单笔盈亏”的思维，切换至<strong>概率思维（Thinking in Probabilities）</strong>（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=571s" target="_blank" rel="noopener noreferrer">09:31</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1003s" target="_blank" rel="noopener noreferrer">16:43</a>）：</p>
+<ul>
+<li><strong>我们是赌场，不是赌徒（We Are the Casino）</strong>：赌博是对不确定结果的盲目下注，而交易是以数据为背书计算风险的商业运营。赌场从不因某位幸运赌客赢走一大笔钱就推翻商业模式，因为大数定律终将兑现优势（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=675s" target="_blank" rel="noopener noreferrer">11:15</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=737s" target="_blank" rel="noopener noreferrer">12:17</a>）。</li>
+<li><strong>单笔思维的双向毒害</strong>：<ul>
+<li><strong>单笔亏损的危害</strong>：普通交易者连亏 2–3 笔就怀疑系统、犹豫不敢做下一单，或为了立刻止痛而情绪化重仓报复——<strong>亏损后紧接着做的那一单，往往是思考最少、最危险的一单</strong>（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=737s" target="_blank" rel="noopener noreferrer">12:17</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=797s" target="_blank" rel="noopener noreferrer">13:17</a>）。</li>
+<li><strong>单笔“计划外盈利”同样致命</strong>：如果一笔违背规则、凭直觉做的烂单碰巧赚了钱，它会强力训练你的大脑把“坏决策”错当成“好习惯”；此外连胜后的<strong>狂喜与过度自信（Euphoria）</strong>会诱使你违规加仓博命，迅速把利润吐光（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=818s" target="_blank" rel="noopener noreferrer">13:38</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=880s" target="_blank" rel="noopener noreferrer">14:40</a>）。</li>
+</ul></li>
+<li><strong>双重信念法则</strong>：引用 David Paul、Tom Hougaard 与 Mark Douglas 的核心共识——<strong>在单笔交易层面坚信“任何事都可能发生”，在 30 笔交易层面坚信“我的统计优势必然兑现”</strong>；成功不建立在单次结果上，而建立在日复一日忠于流程之上（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=880s" target="_blank" rel="noopener noreferrer">14:40</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=981s" target="_blank" rel="noopener noreferrer">16:21</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/MOj5mEs16qg/f2.jpg" alt="图 2：概率思维与赌场商业模式——以概率序列替代单笔盈亏评判交易成败" loading="lazy" data-caption="图 2：概率思维与赌场商业模式——以概率序列替代单笔盈亏评判交易成败" data-video-url="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=700s" data-mmss="11:40">
+  <figcaption>图 2：概率思维与赌场商业模式——以概率序列替代单笔盈亏评判交易成败 · <a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=700s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 11:40</a></figcaption>
+</figure>
+<figure class="article-figure">
+  <img src="../assets/frames/MOj5mEs16qg/f3.jpg" alt="图 3：Tom Hougaard、David Paul 与 Mark Douglas 共识——流程优先、30 笔双重信念与大数定律" loading="lazy" data-caption="图 3：Tom Hougaard、David Paul 与 Mark Douglas 共识——流程优先、30 笔双重信念与大数定律" data-video-url="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=910s" data-mmss="15:10">
+  <figcaption>图 3：Tom Hougaard、David Paul 与 Mark Douglas 共识——流程优先、30 笔双重信念与大数定律 · <a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=910s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 15:10</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 落地武器：双轨交易日志、“恶魔探测器”与情绪追踪</h3>
+<p>如何把抽象的心智落地成每天可执行的改进闭环？作者直言第一法宝就是<strong>精准追踪与记录交易日志（Journaling）</strong>——正如 Tom Hougaard 所说，盈利始于觉察自己反复在哪里犯错（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1045s" target="_blank" rel="noopener noreferrer">17:25</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1130s" target="_blank" rel="noopener noreferrer">18:50</a>）。作者公开了自己的双轨追踪维度：</p>
+<ul>
+<li><strong>轨道一 — 技术指标追踪（Technical Metrics）</strong>：记录是否<strong>顺应主趋势（With the Trend）</strong>、采用的<strong>入场类型（Entry Type：保守型 vs 激进型）</strong>以及<strong>目标选择（1 比 1 vs 弱高/弱低点等特定目标）</strong>，用真实数据对比不同细项的胜率差异并持续精炼系统（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1130s" target="_blank" rel="noopener noreferrer">18:50</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1171s" target="_blank" rel="noopener noreferrer">19:31</a>）。</li>
+<li><strong>轨道二 — 心智与行为追踪（Mindset Metrics）</strong>：<ol>
+<li><strong>恶魔探测器（Demon Finder）</strong>：逐笔勾选是否犯下具体错误——进场过早/过晚、离场过早/过晚、过早移止损、仓位风控过重、止损摆放不当、或忽略了纽约开盘与重磅财经新闻时间点（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1171s" target="_blank" rel="noopener noreferrer">19:31</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1234s" target="_blank" rel="noopener noreferrer">20:34</a>）。</li>
+<li><strong>情绪状态标签（Emotional State）</strong>：诚实记录交易当时的心理状态——<strong>恐惧（Fearful，如盈利回撤时坐立不安）</strong>、<strong>狂喜（Euphoric，赢钱后膨胀加仓）</strong>、<strong>分心（Distracted，受家庭事务打扰被迫早平）</strong>还是<strong>急躁（Impatient，看直播见别人赚钱手痒强行开单）</strong>。一旦能实时觉察负面情绪冒头，就可以先发制人做心理纠偏，甚至果断关掉屏幕离开，等恢复<strong>冷静、清明、自信（Calm, Clarity, Confident）</strong>再回来（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1234s" target="_blank" rel="noopener noreferrer">20:34</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1341s" target="_blank" rel="noopener noreferrer">22:21</a>）。</li>
+<li><strong>是否遵守计划（Followed Plan：Yes / No）</strong>：这是最响亮的红色警报——哪怕原本系统有 60% 胜率，只要你不断掺杂计划外杂单，真实胜率就会断崖式暴跌（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1362s" target="_blank" rel="noopener noreferrer">22:42</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1382s" target="_blank" rel="noopener noreferrer">23:02</a>）。</li>
+</ol></li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/MOj5mEs16qg/f4.jpg" alt="图 4：双轨复盘日志模板——顶部技术列字段与“恶魔探测器（Demon Finder）”、情绪状态及计划服从度审计" loading="lazy" data-caption="图 4：双轨复盘日志模板——顶部技术列字段与“恶魔探测器（Demon Finder）”、情绪状态及计划服从度审计" data-video-url="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1230s" data-mmss="20:30">
+  <figcaption>图 4：双轨复盘日志模板——顶部技术列字段与“恶魔探测器（Demon Finder）”、情绪状态及计划服从度审计 · <a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1230s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 20:30</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">策略前置门槛</td><td style="text-align:left">规则明确、覆盖多变行情、完成至少 <strong>500 笔</strong>样本回测验证</td><td style="text-align:left">未达标前严禁归咎于心态问题；先用回测迭代把策略固化为书面交易计划</td></tr><tr><td style="text-align:left">胜负评估尺度</td><td style="text-align:left">单笔层面接受一切可能结果；以 <strong>30 笔序列</strong>作为检验优势的最小窗口</td><td style="text-align:left">成功唯一标准是“是否严格执行计划”，不因连亏 2–3 笔改系统，不因计划外盈利沾沾自喜</td></tr><tr><td style="text-align:left">恶魔探测器审计</td><td style="text-align:left">每笔交易强制勾选早进/晚进、早出/晚出、乱移损、超风控、漏看新闻等错误</td><td style="text-align:left">每周汇总出现频率最高的 1–2 个“恶魔”，下一周专项刻意消除</td></tr><tr><td style="text-align:left">情绪红绿灯机制</td><td style="text-align:left">交易中监测是否出现恐惧、狂喜、分心或急躁状态</td><td style="text-align:left">监测到负面情绪立即停止开单或关闭电脑，仅在冷静、清明、自信状态下操作</td></tr><tr><td style="text-align:left">计划服从度红线</td><td style="text-align:left">每单标记 <strong>Followed Plan（是/否）</strong>，严守单一证明过的系统</td><td style="text-align:left">任何计划外 FOMO 下单都是在花真金白银毁掉长期进度，宁可错过也不破戒</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>策略尚未经过大样本回测就空谈交易心理</strong>：没有经过 500 笔样本验证的正期望系统作为地基，心态再稳也无法长期赚钱（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=25s" target="_blank" rel="noopener noreferrer">00:25</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=68s" target="_blank" rel="noopener noreferrer">01:08</a>）。</li>
+<li><strong>把“计划外坏单碰巧盈利”当成能力提升</strong>：坏决策碰巧遇到好结果会重塑大脑错误神经回路，比直接亏损更具隐蔽破坏力（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=818s" target="_blank" rel="noopener noreferrer">13:38</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=860s" target="_blank" rel="noopener noreferrer">14:20</a>）。</li>
+<li><strong>连续亏损两三笔就情绪崩溃、重仓翻本或推翻策略</strong>：连亏在 60% 胜率系统中本属完全正常的概率分布；亏损后紧接着的报复单通常是全月最致命的灾难（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=726s" target="_blank" rel="noopener noreferrer">12:06</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=797s" target="_blank" rel="noopener noreferrer">13:17</a>）。</li>
+<li><strong>懒得写交易日志，或者只记盈亏不记“恶魔错误与情绪”</strong>：不记录就无法量化看见自己到底反复死在哪一种错误和哪一种情绪之下，只能原地打转（<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1066s" target="_blank" rel="noopener noreferrer">17:46</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1130s" target="_blank" rel="noopener noreferrer">18:50</a>、<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1213s" target="_blank" rel="noopener noreferrer">20:13</a>–<a href="https://www.youtube.com/watch?v=MOj5mEs16qg&amp;t=1341s" target="_blank" rel="noopener noreferrer">22:21</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>盘点当前主战入场模型（如三大价格预期或 Golden Goose），核对是否已完成至少 <strong>500 笔</strong>规则化回测并形成白纸黑字的书面交易计划。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>建立个人双轨交易日志表格，左侧设技术列（是否顺势、保守/激进入场类型、目标类型），右侧设心智列（<strong>恶魔探测器错误多选</strong>、<strong>情绪状态</strong>、<strong>是否遵守计划 Yes/No</strong>）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>以 <strong>30 笔交易</strong>为一个完整考核周期，承诺期间绝不临时修改规则，并在周期结束时单独对比“遵守计划”与“违背计划”两组交易的真实盈亏。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在每次亏损或大赚后强制离屏深呼吸 5 分钟，自查是否出现恐惧、急躁或狂喜信号，彻底斩断类似 Frantz 案例中的情绪跨日滚雪球链条。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="36-hl-trailing-runners.html">
+          <span class="page-nav-label">← 上一篇 · 第 36 讲</span>
+          <span class="page-nav-title">实战持仓与移动止损：追踪趋势奔跑单的攻防线与退出时机</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="38-photon-market-structure-part1.html">
+          <span class="page-nav-label">下一篇 · 第 38 讲 →</span>
+          <span class="page-nav-title">市场结构机械化入门：摆动与内部、强弱高低点、CHoCH 及双轨画法（Part 1）</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

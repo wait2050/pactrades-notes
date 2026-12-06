@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 36 讲 · 实战持仓与移动止损：追踪趋势奔跑单的攻防线与退出时机 — PacTRADES 交易笔记</title>
+  <meta name="description" content="HigherLowsTrader 实盘录屏精讲：全流程演示一笔顺应高周期空头叙事的实时空单，如何利用“最后防线（Last Line in the Sand）”、SNDR 攻防追踪买盘衰竭，以及在第一目标兑现后动态下移追踪止损（Trailing Stop）并权衡拿长单与分波段再入场的利弊。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="36-hl-trailing-runners">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 36 讲</p>
+        <h1 class="article-title">实战持仓与移动止损：追踪趋势奔跑单的攻防线与退出时机</h1>
+        <p class="article-meta">原片：Trailing runners · HigherLowsTrader · 时长 17:17 · <a href="https://www.youtube.com/watch?v=Z2f2xXviyvI" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>前面几讲已经解决了画区、定结构、建叙事与抓入场，但真正拉开收益差距的往往是<strong>入场之后怎么拿住利润（Trade Management）</strong>。本集《追踪奔跑单（Trailing Runners）》是一段极具临场感的实盘持仓教学录屏：作者顺应 15 分钟与 5 分钟空头结构切入空单，面对盘中多次多头反扑与买盘支撑测试，逐帧解说自己如何通过观察<strong>买卖双方对关键供给区（SNDR）的捍卫力度</strong>决定继续持有、如何划定不可逾越的<strong>最后防线（Last Line in the Sand）</strong>、何时下移追踪止损，以及持有奔跑单时如何避免遭遇深度回调吞噬利润。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 高周期空头定调、相对等低点目标与回调 POI 切入</h3>
+<p>交易启动前，作者先给出清晰的高周期空头叙事（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=2s" target="_blank" rel="noopener noreferrer">00:02</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=63s" target="_blank" rel="noopener noreferrer">01:03</a>）：</p>
+<ul>
+<li><strong>卖压主导与磁铁目标</strong>：盘面呈现顶部圆弧转弱，上方连续出现多波强劲抛压，下方则堆积着极具吸引力的<strong>相对等低点（Relative Equal Lows）</strong>，且更下方是大波段的 <strong>50% 中轴决策位</strong>——该中轴将是决定后续大幅拉升还是继续深跌的分水岭（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=2s" target="_blank" rel="noopener noreferrer">00:02</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=42s" target="_blank" rel="noopener noreferrer">00:42</a>）。</li>
+<li><strong>多周期共振切入空单</strong>：15 分钟与 5 分钟结构同步看空，价格反弹冲高未能创出新高后遇阻回落，进入回调阶段并触及左侧前期重磅抛压所在的<strong>兴趣点（POI）</strong>出现拒绝反应，作者果断切入空单（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=125s" target="_blank" rel="noopener noreferrer">02:05</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=165s" target="_blank" rel="noopener noreferrer">02:45</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/Z2f2xXviyvI/f1.jpg" alt="图 1：15 分钟与 5 分钟空头结构共振下，反弹测试重磅抛压 POI 受阻后的空单切入与下方等低点目标" loading="lazy" data-caption="图 1：15 分钟与 5 分钟空头结构共振下，反弹测试重磅抛压 POI 受阻后的空单切入与下方等低点目标" data-video-url="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=155s" data-mmss="02:35">
+  <figcaption>图 1：15 分钟与 5 分钟空头结构共振下，反弹测试重磅抛压 POI 受阻后的空单切入与下方等低点目标 · <a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=155s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 02:35</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 盘中动态读盘：评估沿途买盘强度与“最后防线”</h3>
+<p>持仓过程中，价格必然会经过左侧前期买盘区域，作者示范了如何通过实时订单流而非盲目猜想来决定去留（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=223s" target="_blank" rel="noopener noreferrer">03:43</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=572s" target="_blank" rel="noopener noreferrer">09:32</a>）：</p>
+<ul>
+<li><strong>区分已耗尽需求区与真实抵抗</strong>：针对下方一处前期行情起点小需求区，作者观察到其中大量买单此前已被消耗，若空头力量足够强劲便会轻松一穿而过；结果价格果然毫无反弹直接穿透，印证卖盘占绝对主导（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=223s" target="_blank" rel="noopener noreferrer">03:43</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=287s" target="_blank" rel="noopener noreferrer">04:47</a>）。</li>
+<li><strong>划定“最后防线（Last Line in the Sand）”与阶梯卖压</strong>：当价格进一步跌入下方更强的前期买盘区并引发反弹时，作者没有惊慌平仓，而是清晰划出两道空头观察线（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=428s" target="_blank" rel="noopener noreferrer">07:08</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=551s" target="_blank" rel="noopener noreferrer">09:11</a>）：<ul>
+<li><strong>动态追击防线（卖方阶梯供给区）</strong>：下跌途中卖方持续追打压低价格形成的近期供给区——只要买盘连这道防线都推不过去，说明多头极其虚弱，空单完全可以安心持有（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=510s" target="_blank" rel="noopener noreferrer">08:30</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=551s" target="_blank" rel="noopener noreferrer">09:11</a>）。</li>
+<li><strong>最后防线（Last Line in the Sand）</strong>：上方前期重磅卖盘启动位。作者指出，多头此前为了冲入该区域已经耗费大量资金，不太可能再组织足够买盘一路攻回那里；一旦多头真的强行突破这条最后防线，则说明空头防线彻底失守，必须无条件出局（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=448s" target="_blank" rel="noopener noreferrer">07:28</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=510s" target="_blank" rel="noopener noreferrer">08:30</a>）。</li>
+</ul></li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/Z2f2xXviyvI/f2.jpg" alt="图 2：盘中空单持仓防守分析：识别多头反扑位置、阶梯供给区防线与上方“最后防线”" loading="lazy" data-caption="图 2：盘中空单持仓防守分析：识别多头反扑位置、阶梯供给区防线与上方“最后防线”" data-video-url="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=465s" data-mmss="07:45">
+  <figcaption>图 2：盘中空单持仓防守分析：识别多头反扑位置、阶梯供给区防线与上方“最后防线” · <a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=465s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 07:45</a></figcaption>
+</figure>
+<h3 id="sub-3">3. SNDR 对 SNDR 博弈、吸收限价买单与阶梯下移追踪止损</h3>
+<p>价格进一步下行扫掉低点流动性并触及起点需求区后，再次出现轻微停顿与回抽（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=609s" target="_blank" rel="noopener noreferrer">10:09</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=735s" target="_blank" rel="noopener noreferrer">12:15</a>）：</p>
+<ul>
+<li><strong>SNDR 到 SNDR 的拉锯验证</strong>：价格回抽至刚才的下跌供给区（SNDR），只要没有实体强势反穿，就证明卖方依然牢牢掌控节奏；随后价格在下方支撑位短暂停滞，作者精准指出“价格只是在吃掉挂在那里的静态限价买单（Limit Orders），但主动进场的市价买盘根本没跟上”，一旦限价单被全部吃光，行情立刻放量暴跌击穿第一目标（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=649s" target="_blank" rel="noopener noreferrer">10:49</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=735s" target="_blank" rel="noopener noreferrer">12:15</a>）。</li>
+<li><strong>第一目标后的移动止损与核心权衡</strong>：拿下第一目标（最低预期低点）后，作者没有盲目死扛，而是开始<strong>将追踪止损（Trailing Stop Loss）紧贴最新一段强抛压供给区上沿逐步下移</strong>（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=779s" target="_blank" rel="noopener noreferrer">12:59</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=820s" target="_blank" rel="noopener noreferrer">13:40</a>）。他点出了持有奔跑单最核心的决策困境：<strong>如果行情继续单边扩张就一路顺势追踪持有；但一旦价格突破最近供给区、释放深度回调信号，死拿奔跑单反而不划算——不如立刻落袋止盈，等深度回调到位后再做第二笔全新空单</strong>（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=820s" target="_blank" rel="noopener noreferrer">13:40</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=861s" target="_blank" rel="noopener noreferrer">14:21</a>、<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=930s" target="_blank" rel="noopener noreferrer">15:30</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=951s" target="_blank" rel="noopener noreferrer">15:51</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/Z2f2xXviyvI/f3.jpg" alt="图 3：第一目标击穿后紧贴最新空头供给区上沿下移追踪止损，防范深度回调吞噬利润" loading="lazy" data-caption="图 3：第一目标击穿后紧贴最新空头供给区上沿下移追踪止损，防范深度回调吞噬利润" data-video-url="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=800s" data-mmss="13:20">
+  <figcaption>图 3：第一目标击穿后紧贴最新空头供给区上沿下移追踪止损，防范深度回调吞噬利润 · <a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=800s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 13:20</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 高潮扩张段（Euphoric Move）触及目标与纪律收割</h3>
+<p>随着空头持续加速（哪怕是在平时波动较小的亚盘时段，因当天纽约盘表现平淡反而由亚盘释放主行情），5 分钟图走出一根极其酣畅的<strong>高潮加速阴线（Euphoric Move）</strong>直抵既定流动性目标（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=908s" target="_blank" rel="noopener noreferrer">15:08</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=977s" target="_blank" rel="noopener noreferrer">16:17</a>）。此时最关键的自问是：<strong>目标已经达成，接下来是继续扩张还是立刻开启回调？</strong>（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=977s" target="_blank" rel="noopener noreferrer">16:17</a>）作者一边坦言贪念涌上心头、甚至试图把止盈再往下挪一点，结果市场瞬间触及预设止盈位将其带出（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=999s" target="_blank" rel="noopener noreferrer">16:39</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=1021s" target="_blank" rel="noopener noreferrer">17:01</a>）——这一真实细节恰恰印证：高潮加速触及既定目标时，提前挂好止盈或紧贴结构追踪止损，反而能帮你在情绪贪婪发作前稳稳锁住最高段利润。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/Z2f2xXviyvI/f4.jpg" alt="图 4：5 分钟图走出高潮加速阴线抵达流动性目标位时的终极止盈与奔跑单离场时机" loading="lazy" data-caption="图 4：5 分钟图走出高潮加速阴线抵达流动性目标位时的终极止盈与奔跑单离场时机" data-video-url="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=995s" data-mmss="16:35">
+  <figcaption>图 4：5 分钟图走出高潮加速阴线抵达流动性目标位时的终极止盈与奔跑单离场时机 · <a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=995s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 16:35</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">奔跑单启动前提</td><td style="text-align:left">顺应多周期主结构（15M + 5M 共振），且远端存在清晰流动性目标（等低点 / 50% 中轴）</td><td style="text-align:left">先定义<strong>第一最低目标</strong>，打到第一目标后视当下是否继续扩张决定是否追踪持仓</td></tr><tr><td style="text-align:left">两级防守结构线</td><td style="text-align:left">①近期阶梯抛压供给区（优先守住）；②上方原始重磅供给区（<strong>最后防线</strong>）</td><td style="text-align:left">阶梯供给区不破则安心持仓；一旦有效突破并站稳供给区，警惕深度回调果断退出</td></tr><tr><td style="text-align:left">支撑位真伪判断</td><td style="text-align:left">价格在旧需求区停滞，需区分“被动吃限价单”还是“主动买盘强力推升”</td><td style="text-align:left">若仅有短暂停顿、无主动买盘推离区域，继续持有等待限价单耗尽后加速破位</td></tr><tr><td style="text-align:left">追踪止损核心法则</td><td style="text-align:left">紧贴最新一段强抛压/强拉升的供给/需求区外侧逐级推进止损</td><td style="text-align:left">宁愿在深回调前止盈离场再等<strong>二次入场</strong>，也不让奔跑单坐过山车回吐大幅盈利</td></tr><tr><td style="text-align:left">高潮加速段退出</td><td style="text-align:left">出现陡峭加速 K 线（Euphoric Move）直抵预设流动性目标</td><td style="text-align:left">严防贪念盲目无限下移止盈，按预设目标落袋或极致收紧追踪止损</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>一看到价格碰上左侧小需求区就恐慌平仓</strong>：忽略该区域此前买单已被多次消耗、或者仅在消化静态限价单的事实，导致刚下车行情就加速瀑布（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=245s" target="_blank" rel="noopener noreferrer">04:05</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=287s" target="_blank" rel="noopener noreferrer">04:47</a>、<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=714s" target="_blank" rel="noopener noreferrer">11:54</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=735s" target="_blank" rel="noopener noreferrer">12:15</a>）。</li>
+<li><strong>死扛奔跑单忍受深度回调，错失分波段复利机会</strong>：当价格明确站上近期强抛压供给区、发出深度回调信号时，继续死抱远端目标不仅白白回吐利润，还错过了平仓后在更高位置二次做空的机会（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=820s" target="_blank" rel="noopener noreferrer">13:40</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=861s" target="_blank" rel="noopener noreferrer">14:21</a>、<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=930s" target="_blank" rel="noopener noreferrer">15:30</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=951s" target="_blank" rel="noopener noreferrer">15:51</a>）。</li>
+<li><strong>高潮加速抵达目标后因贪婪反复后移止盈</strong>：面对垂直加速行情容易上头幻想无限延伸，反而容易在目标位遭遇剧烈获利回吐反抽（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=977s" target="_blank" rel="noopener noreferrer">16:17</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=1021s" target="_blank" rel="noopener noreferrer">17:01</a>）。</li>
+<li><strong>轻视冷门交易时段的结构延续性</strong>：当纽约盘波动平淡、能量未充分释放时，亚盘同样可能顺着高周期结构走出一波极其流畅的主升/主跌行情（<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=908s" target="_blank" rel="noopener noreferrer">15:08</a>–<a href="https://www.youtube.com/watch?v=Z2f2xXviyvI&amp;t=930s" target="_blank" rel="noopener noreferrer">15:30</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>每次入场前同时标出三个点位：<strong>第一保底目标（Target 1）</strong>、<strong>远端奔跑目标（Runner Target）</strong>以及持仓期间的<strong>最后防线（Last Line in the Sand）</strong>。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在过去 10 笔大波段趋势行情的 5 分钟图上，模拟练习“每跌破一处低点后，将追踪止损下移至最新强抛压供给区外侧”的持仓方法，对比死拿与追踪止损的回撤差异。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>回顾自己曾经“卖飞”或“利润大幅回吐”的盈利单，对照检查当时是因为没看懂“仅在消化静态限价单”过早下车，还是因为突破近期供给区出现深回调信号却不愿止盈。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>设定一条铁律：当行情在高潮加速阴/阳线中触及既定目标时，禁止临时取消止盈，确保情绪贪婪无法破坏利润兑现。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="35-hl-three-price-expectations.html">
+          <span class="page-nav-label">← 上一篇 · 第 35 讲</span>
+          <span class="page-nav-title">扫流动性后的三大价格预期：破解过早入场与踏空难题</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="37-hl-trader-mindset-journaling.html">
+          <span class="page-nav-label">下一篇 · 第 37 讲 →</span>
+          <span class="page-nav-title">交易员心智与执行体系：概率思维、500 笔验证与情绪复盘日志</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

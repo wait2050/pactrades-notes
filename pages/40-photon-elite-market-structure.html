@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 40 讲 · 进阶三层机械结构：摆动、内部与分形分层及 iBOS 升级法则 — PacTRADES 交易笔记</title>
+  <meta name="description" content="针对高波动行情下旧版 CHoCH 假信号频发与宽幅区间无所适从的痛点，Matt Donlevey 将市场结构升级为“摆动—内部—分形”三层体系：CHoCH 仅负责界定内部回调，唯有内部结构突破（iBOS）才确认摆动回调起止，彻底打通顺势全波段跟踪与复杂宽幅区间交易。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="40-photon-elite-market-structure">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 40 讲</p>
+        <h1 class="article-title">进阶三层机械结构：摆动、内部与分形分层及 iBOS 升级法则</h1>
+        <p class="article-meta">原片：Elite Market Structure (Mechanical Trading Strategy) · Photon Trading · 时长 20:41 · <a href="https://www.youtube.com/watch?v=M_bvmRYL5wk" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本课是 Photon Trading 在 2022 年高波动宏观行情实战洗礼后，对 Part 1 与 Part 2 市场结构框架做出的最核心一次机械化升级。此前仅依赖“摆动（Swing）+ 性质转变（CHoCH）”双层结构时，一旦市场因战争或重大宏观消息拉出超宽幅摆动区间，单靠灵敏的 CHoCH 会不断触发假反转止损，让交易者陷入“连损后不敢再进、错过真正大行情”的恶性循环。本集引入介于摆动与分形之间的<strong>内部结构（Internal Structure）</strong>与<strong>内部结构突破（iBOS）</strong>，清晰界定了三层结构的逐级服务关系，让你在任何剧烈震荡或宽幅区间中都能机械定位当前所处位置与高胜率方向。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 旧版双层框架的痛点：2022 高波动下的 CHoCH 假信号陷阱</h3>
+<p>Matt 坦诚回顾了 2022 年初（俄乌冲突及密集宏观数据冲击期间）旧版双层结构框架暴露出的两大致命弱点（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=0s" target="_blank" rel="noopener noreferrer">00:00</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=40s" target="_blank" rel="noopener noreferrer">00:40</a>、<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=253s" target="_blank" rel="noopener noreferrer">04:13</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=362s" target="_blank" rel="noopener noreferrer">06:02</a>）：</p>
+<ul>
+<li><strong>CHoCH 过于灵敏导致连环吃损</strong>：旧规则把摆动 BOS 后出现的第一个微小结构破位（CHoCH）直接视作“摆动回调启动信号”。但在高波动行情中，价格往往先给一个看涨 CHoCH 诱多，立刻下杀打损；紧接着再给第二个看涨 CHoCH 再次打损；等到第三次真正启动回调时，交易员因恐惧与犹豫彻底不敢下单，眼睁睁踏空整轮行情（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=312s" target="_blank" rel="noopener noreferrer">05:12</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=329s" target="_blank" rel="noopener noreferrer">05:29</a>）。</li>
+<li><strong>超宽幅摆动区间中段“无规则可依”</strong>：剧烈抛售会制造出空间极大的 4 小时摆动区间，价格可能在区间中段盘整耗费数天甚至数周，期间充斥大量毫无意义的 CHoCH 噪音，迫使交易员要么干坐冷板凳一周无单可做，要么在低价值中段频繁挨打（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=343s" target="_blank" rel="noopener noreferrer">05:43</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=362s" target="_blank" rel="noopener noreferrer">06:02</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/M_bvmRYL5wk/f1.jpg" alt="图 1：高波动宽幅区间中旧版单靠 CHoCH 触发连续假信号示意" loading="lazy" data-caption="图 1：高波动宽幅区间中旧版单靠 CHoCH 触发连续假信号示意" data-video-url="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=325s" data-mmss="05:25">
+  <figcaption>图 1：高波动宽幅区间中旧版单靠 CHoCH 触发连续假信号示意 · <a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=325s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 05:25</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 新版三层结构体系：摆动（Swing）、内部（Internal）与分形（Fractal）</h3>
+<p>破局之道是将同一张图表的结构严格拆分为<strong>三个层级</strong>，并重新分配确认职责（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=362s" target="_blank" rel="noopener noreferrer">06:02</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=528s" target="_blank" rel="noopener noreferrer">08:48</a>）：</p>
+<ol>
+<li><strong>摆动结构（Swing Structure）</strong>：最高级别主骨架，由实体收盘的 Swing BOS 界定主方向与核心强弱极值。</li>
+<li><strong>内部结构（Internal Structure）</strong>：位于摆动区间内部、尺度明显大于单根 K 线波动但又不足以构成摆动级别的中观波段；其有效突破称为<strong>内部结构突破（Internal Break of Structure，简称 iBOS）</strong>。</li>
+<li><strong>分形结构（Fractal Structure）</strong>：最微观的单根或数根 K 线波动，其转向即原本的 <strong>CHoCH</strong>。</li>
+</ol>
+<p>由此诞生两条不可动摇的新铁律：</p>
+<ul>
+<li><strong>CHoCH（分形转向）只负责确认“内部回调（Internal Pullback）”的开始与结束</strong>，它仅是摆动回调可能开始的极早期预警，绝不直接等同于摆动回调确认（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=382s" target="_blank" rel="noopener noreferrer">06:22</a>、<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=458s" target="_blank" rel="noopener noreferrer">07:38</a>）。</li>
+<li><strong>iBOS（内部结构突破）才真正确认“摆动回调（Swing Pullback）”的开始与结束</strong>：空头摆动 BOS 后，必须看到内部结构向上走出清晰的看涨 iBOS，才确认深度摆动回调正式启动；待反弹进入溢价区强摆动高点附近后，也必须等到向下走出<strong>看跌 iBOS</strong>，才算真正确认摆动回调结束、内部重新与空头摆动对齐（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=419s" target="_blank" rel="noopener noreferrer">06:59</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=440s" target="_blank" rel="noopener noreferrer">07:20</a>、<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=510s" target="_blank" rel="noopener noreferrer">08:30</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=566s" target="_blank" rel="noopener noreferrer">09:26</a>）。</li>
+</ul>
+<blockquote><p><strong>为什么极值处仅靠 CHoCH 仍有风险？</strong> 因为在反弹顶部的强摆动高点处，虽然出现看跌 CHoCH 可以借助高价值供给区提前试空，但此时下方仍存在一个<strong>强内部低点（Strong Internal Low）</strong>；在看跌 iBOS 真正击穿该内部低点前，价格随时可能依托强内部低点再次翻多并冲破高点（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=528s" target="_blank" rel="noopener noreferrer">08:48</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=547s" target="_blank" rel="noopener noreferrer">09:07</a>）。</p></blockquote>
+<figure class="article-figure">
+  <img src="../assets/frames/M_bvmRYL5wk/f2.jpg" alt="图 2：摆动、内部与分形三层结构联动及 iBOS 确认摆动回调起止模型" loading="lazy" data-caption="图 2：摆动、内部与分形三层结构联动及 iBOS 确认摆动回调起止模型" data-video-url="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=515s" data-mmss="08:35">
+  <figcaption>图 2：摆动、内部与分形三层结构联动及 iBOS 确认摆动回调起止模型 · <a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=515s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 08:35</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 核心威力法则：对齐后的内部区间一路延续与形态变体</h3>
+<p>升级为三层结构后，实战中立刻解锁了两大极高价值的应用法则：</p>
+<ul>
+<li><strong>顺势全波段跟踪法则（The Powerful Rule）</strong>：一旦空头摆动回调到位并走出<strong>看跌 iBOS</strong>（摆动、内部、分形三层全空对齐），后续每一个新形成的空头内部强高点都会大概率持续受保护并一路向下延续。这彻底解放了交易员的心理顾虑——即使价格已经跌至摆动区间下半部的低价值/折价区，只要摆动回调任务已完成且内部与摆动共振，依然可以极具信心地顺着每一个空头内部强高点持续做空，直到击穿弱摆动低点（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=586s" target="_blank" rel="noopener noreferrer">09:46</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=623s" target="_blank" rel="noopener noreferrer">10:23</a>）。</li>
+<li><strong>主推动波内置内部回调的变体（Variation）</strong>：高波动行情中，有时空头主下跌波本身就包含了一段清晰的内部回调（比单根 K 线分形大，但不足以算摆动）。此时底部出现第一个看涨 CHoCH，千万不要误以为大级别摆动回调来了——它只代表价格要回测当前空头<strong>强内部高点</strong>（顺势派反而可借此在强内部高点继续做空）；唯有当价格向上突破该强内部高点打出<strong>看涨 iBOS</strong>，才宣告摆动回调真正开启，随后可顺着多头内部强低点一路做多至高周期溢价区（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=641s" target="_blank" rel="noopener noreferrer">10:41</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=749s" target="_blank" rel="noopener noreferrer">12:29</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/M_bvmRYL5wk/f3.jpg" alt="图 3：主推动波内含内部回调的变体结构及 CHoCH 与 iBOS 的精准分工" loading="lazy" data-caption="图 3：主推动波内含内部回调的变体结构及 CHoCH 与 iBOS 的精准分工" data-video-url="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=715s" data-mmss="11:55">
+  <figcaption>图 3：主推动波内含内部回调的变体结构及 CHoCH 与 iBOS 的精准分工 · <a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=715s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 11:55</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 实盘图表解析、最高铁律与超宽区间嵌套（iiBOS）</h3>
+<p>在两段 EURUSD 4 小时高波动实盘推演中，Matt 展示了三层结构如何化繁为简（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=773s" target="_blank" rel="noopener noreferrer">12:53</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=1221s" target="_blank" rel="noopener noreferrer">20:21</a>）：</p>
+<ul>
+<li><strong>实盘滤除 CHoCH 假信号并吃满回调波段</strong>：下跌中段出现过一次由孕线引发的看涨 CHoCH，旧框架会直接做多并瞬间被砸止损；而新框架清楚判定这只是向空头内部溢价区的小回调。直到后续扫荡流动性并向上打出<strong>看涨 iBOS</strong>，摆动回调才真正确认；交易员随即拥有整整一周的清晰多头内部区间，反复在内部折价区等待看涨 CHoCH 切入，精准打向 4 小时摆动均衡点（EQ）与供给区（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=842s" target="_blank" rel="noopener noreferrer">14:02</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=969s" target="_blank" rel="noopener noreferrer">16:09</a>）。</li>
+<li><strong>全片最高铁律（The Major Key）</strong>：<strong>摆动结构为王（Swing Structure is King）——内部结构的存在是为了完成摆动结构的任务，分形结构的存在是为了完成内部结构的任务</strong>。绝对不能盲目无止境地追随逆势内部趋势：多头内部结构之所以存在，唯一使命就是把价格送回 4 小时空头摆动区间的 EQ/溢价供给区；一旦任务达成，必须立刻停止追多，转为预期内部反转并重回空头主跌浪（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=988s" target="_blank" rel="noopener noreferrer">16:28</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=1060s" target="_blank" rel="noopener noreferrer">17:40</a>）。</li>
+<li><strong>宽幅区间嵌套（iiBOS）与失效反手规则</strong>：遇到空间极大的内部区间时，其内部还会再嵌套一层<strong>次级内部结构突破（iiBOS，Internal of Internal）</strong>，机械逻辑完全一致。此外，如果对齐后的空头内部强高点突然被向上击穿，说明整段空头推动波已经失职、上方摆动高点变为弱高点，交易员可顺势跟随新生的多头内部区间一路向上冲击弱高点（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=1148s" target="_blank" rel="noopener noreferrer">19:08</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=1221s" target="_blank" rel="noopener noreferrer">20:21</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/M_bvmRYL5wk/f4.jpg" alt="图 4：4 小时实盘对比：过滤底部 CHoCH 陷阱、待 iBOS 确认后沿多头内部区间做至 EQ 供给区" loading="lazy" data-caption="图 4：4 小时实盘对比：过滤底部 CHoCH 陷阱、待 iBOS 确认后沿多头内部区间做至 EQ 供给区" data-video-url="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=940s" data-mmss="15:40">
+  <figcaption>图 4：4 小时实盘对比：过滤底部 CHoCH 陷阱、待 iBOS 确认后沿多头内部区间做至 EQ 供给区 · <a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=940s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 15:40</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">结构层级</th><th style="text-align:left">核心突破信号</th><th style="text-align:left">专属职责与所服务的上级目标</th><th style="text-align:left">实战操作意义</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">摆动结构（Swing）</td><td style="text-align:left">Swing BOS（实体收盘）</td><td style="text-align:left"><strong>最高统帅</strong>，界定大方向强弱极值与终极目标</td><td style="text-align:left">决定当前是顺摆动还是逆摆动，摆动结构为王</td></tr><tr><td style="text-align:left">内部结构（Internal）</td><td style="text-align:left">iBOS（内部结构突破）</td><td style="text-align:left">确认<strong>摆动回调</strong>的开始与结束</td><td style="text-align:left">逆摆动 iBOS 启动回调波；顺摆动 iBOS 确认回调结束，可一路沿内部强极值顺势推进</td></tr><tr><td style="text-align:left">分形结构（Fractal）</td><td style="text-align:left">CHoCH（影线刺破）</td><td style="text-align:left">确认<strong>内部回调</strong>的开始与结束</td><td style="text-align:left">仅作极早期预警或用于内部区间折价/溢价回踩后的精准入场确认</td></tr><tr><td style="text-align:left">嵌套内部（iiBOS）</td><td style="text-align:left">宽幅内部区间的次级 iBOS</td><td style="text-align:left">拆解高波动下跨度过大的单一内部区间</td><td style="text-align:left">避免在超宽幅震荡中无单可做或盲目猜顶底</td></tr><tr><td style="text-align:left">顺势对齐失效判定</td><td style="text-align:left">顺势内部强高/低点被反向突破</td><td style="text-align:left">宣告原顺势波段失职、前摆动极值转为弱极值</td><td style="text-align:left">停止盲目续做原方向，迅速切换跟踪新方向内部区间</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>仍用单次 CHoCH 当作摆动回调启动信号</strong>：在高波动市场中，CHoCH 仅仅意味着微小内部回调，提前据此逆势抄底摸顶会连续吃损并摧毁交易信心（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=312s" target="_blank" rel="noopener noreferrer">05:12</a>、<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=861s" target="_blank" rel="noopener noreferrer">14:21</a>）。</li>
+<li><strong>只看内部结构却忘了“摆动结构为王”</strong>：在逆摆动回调的内部多头已经顺利抵达 4 小时 EQ/溢价供给区、完成摆动回调使命后，依然机械追多内部结构，结果正好撞在空头主跌重启的枪口上（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=988s" target="_blank" rel="noopener noreferrer">16:28</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=1026s" target="_blank" rel="noopener noreferrer">17:06</a>）。</li>
+<li><strong>摆动与内部对齐后，因价格进入折价区而不敢顺势做空</strong>：误以为折价区绝对不能卖，忽视了一旦摆动回调已完成且看跌 iBOS 确立三层共振，后续内部空头区间会持续有效直至击穿弱摆动低点（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=586s" target="_blank" rel="noopener noreferrer">09:46</a>–<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=623s" target="_blank" rel="noopener noreferrer">10:23</a>）。</li>
+<li><strong>在宽幅摆动区间中段毫无章法地交易或彻底躺平</strong>：没有用内部结构与 iiBOS 拆解大区间，导致要么在低价值中段乱做，要么连续一两周找不到交易机会（<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=40s" target="_blank" rel="noopener noreferrer">00:40</a>、<a href="https://www.youtube.com/watch?v=M_bvmRYL5wk&amp;t=343s" target="_blank" rel="noopener noreferrer">05:43</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>找出自己交易品种最近一段高波动单边行情（如重大利率决议或趋势急跌段），在 4H 或 M15 图上用三种不同颜色分别标出 Swing、Internal 与 Fractal（CHoCH）三层结构。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>统计该段行情中“单靠 CHoCH 反向进场”与“等待 iBOS 确认后再顺内部方向进场”的胜率对比，直观体会升级规则过滤掉多少假信号。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在图表上专门标记出 5 组“主推动波内置内部回调（Variation）”的案例，验证第一次反向 CHoCH 回踩内部强极值后顺势延续的概率。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>每次准备交易逆摆动但顺内部的行情前，先测量摆动区间 50% EQ 位置，确认距离目标供给/需求区仍有足够空间、摆动回调使命尚未终结。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>当观察到摆动回调到位且顺势 iBOS 重新对齐后，复盘后续每个顺势内部强高/低点被尊重的次数，建立持有顺势延续单的信心。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="39-photon-mtf-market-structure-part2.html">
+          <span class="page-nav-label">← 上一篇 · 第 39 讲</span>
+          <span class="page-nav-title">多周期市场结构嵌套：高周期单波即低周期趋势与三周期协同框架（Part 2）</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="41-photon-four-phase-cheatsheet.html">
+          <span class="page-nav-label">下一篇 · 第 41 讲 →</span>
+          <span class="page-nav-title">Photon 四象限机械速查表：顺逆摆动与内部四阶段评级（胜率翻倍指南）</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 30 讲 · 供需区域基础入门：订单簿逻辑、有效高低点与核心区定位 — PacTRADES 交易笔记</title>
+  <meta name="description" content="HigherLowsTrader 基础系列第一讲：从盘口深度（DOM）的撮合拍卖机制出发，定义有效高点与有效低点（Valid High / Low），并聚焦能打破结构的负责任供需区（SND）与行情起点（Move Origin），阐明机构遗留订单如何驱动回踩反应。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="30-hl-supply-demand-zones">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 30 讲</p>
+        <h1 class="article-title">供需区域基础入门：订单簿逻辑、有效高低点与核心区定位</h1>
+        <p class="article-meta">原片：Introduction to Supply and Demand Zones · HigherLowsTrader · 时长 12:04 · <a href="https://www.youtube.com/watch?v=sW7vg9IRuKw" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集是 HigherLowsTrader（Paul）《日内交易基础（Foundations for Day Trading）》系列的第一讲，专门解答新手最常忽略的底层问题：<strong>价格究竟为什么会涨跌，以及如何在满屏 K 线中精准划定真正有价值的供需区域（Supply and Demand Zones）</strong>。全片从比特币订单簿（DOM）的买卖挂单撮合讲起，将微观流动性吸收映射到 1 分钟纳斯达克（NQ）K 线图上，给出一套极其机械的“有效高点/有效低点”画区标准，并教你过滤掉满屏噪音、只锁定能引发结构突破或大级别趋势启动的<strong>关键供需区</strong>与<strong>行情起点（Move Origin）</strong>。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 价格运行的本质：订单簿（DOM）与拍卖撮合机制</h3>
+<p>许多交易者盯着 K 线交易多年，却并不真正理解是什么推动了价格上下波动（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=22s" target="_blank" rel="noopener noreferrer">00:22</a>）。作者借助<strong>盘口深度（Depth of Market，简称 DOM）</strong>订单簿做了最直观的演示：盘口两侧分别是买方出价（Bid）与卖方要价（Ask），背后站着持有库存的做市商、大型机构与大额买卖盘（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=42s" target="_blank" rel="noopener noreferrer">00:42</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=84s" target="_blank" rel="noopener noreferrer">01:24</a>）。</p>
+<ul>
+<li><strong>买单吃穿卖盘的推升过程</strong>：以比特币盘口为例，假设在 18,727 至 18,745 美元区间内共挂有 <strong>145.06 枚</strong>比特币卖单；当一名大买方突然进场想要买入 <strong>200 枚</strong>比特币时，他会瞬间吃光这 145.06 枚流动性，而剩余未成交的 54.94 枚买单将迫使价格继续向上搜寻更高价位的卖盘库存，直至全部成交（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=62s" target="_blank" rel="noopener noreferrer">01:02</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=124s" target="_blank" rel="noopener noreferrer">02:04</a>）。</li>
+<li><strong>市场如同拍卖行</strong>：价格本质上是持续寻找对手方流动性的拍卖机制——买盘耗尽当前卖盘就向上推高，卖盘耗尽当前买盘就向下砸穿，直到找到足够承接的对手盘为止（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=124s" target="_blank" rel="noopener noreferrer">02:04</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/sW7vg9IRuKw/f1.jpg" alt="图 1：盘口深度（DOM）买卖挂单与大额订单吃穿流动性推升价格的机制示意" loading="lazy" data-caption="图 1：盘口深度（DOM）买卖挂单与大额订单吃穿流动性推升价格的机制示意" data-video-url="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=75s" data-mmss="01:15">
+  <figcaption>图 1：盘口深度（DOM）买卖挂单与大额订单吃穿流动性推升价格的机制示意 · <a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=75s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 01:15</a></figcaption>
+</figure>
+<h3 id="sub-2">2. 从 K 线读懂多空博弈：有效高点与有效低点的机械定义</h3>
+<p>在 1 分钟纳斯达克（NQ）K 线图上，每一段急跌都代表卖方压倒并吞噬了所有买盘；随后卖方库存耗尽、买方入场接管并推高价格（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=166s" target="_blank" rel="noopener noreferrer">02:46</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=207s" target="_blank" rel="noopener noreferrer">03:27</a>）。为了客观界定买卖双方真正发生过激烈交锋并分出胜负的供需区间，作者引入了全系列最核心的机械标尺（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=227s" target="_blank" rel="noopener noreferrer">03:47</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=269s" target="_blank" rel="noopener noreferrer">04:29</a>）：</p>
+<ul>
+<li><strong>有效高点（Valid High）</strong>：一段上涨波段中，出现<strong>最后一根阳线（Bullish Candle）的实体收盘价</strong>后，紧接着被一根阴线以<strong>实体收盘跌破</strong>该阳线收盘位。这是空头开始压过并接管多头的第一个客观信号（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=249s" target="_blank" rel="noopener noreferrer">04:09</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=269s" target="_blank" rel="noopener noreferrer">04:29</a>）。</li>
+<li><strong>有效低点（Valid Low）</strong>：与有效高点完全镜像——一段下跌波段中，<strong>最后一根阴线（Bearish Candle）的实体收盘价</strong>被随后的阳线以<strong>实体收盘突破</strong>，表明买方重新压制了空头动能（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=249s" target="_blank" rel="noopener noreferrer">04:09</a>）。</li>
+<li><strong>供需区的成型条件</strong>：当图上同时出现一组<strong>有效高点与有效低点</strong>（代表买卖双方在此充分博弈），并且最终有一方以强劲动能胜出离开该区间，这一带便构成一个标准的<strong>供需区域（Supply and Demand Zone）</strong>（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=290s" target="_blank" rel="noopener noreferrer">04:50</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=331s" target="_blank" rel="noopener noreferrer">05:31</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/sW7vg9IRuKw/f2.jpg" alt="图 2：1 分钟 NQ 图表中有效高点（Valid High）与有效低点（Valid Low）的实体收盘判定" loading="lazy" data-caption="图 2：1 分钟 NQ 图表中有效高点（Valid High）与有效低点（Valid Low）的实体收盘判定" data-video-url="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=258s" data-mmss="04:18">
+  <figcaption>图 2：1 分钟 NQ 图表中有效高点（Valid High）与有效低点（Valid Low）的实体收盘判定 · <a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=258s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:18</a></figcaption>
+</figure>
+<h3 id="sub-3">3. 去伪存真：如何筛选“负责任的供需区”与行情起点</h3>
+<p>图表上几乎处处都有买卖博弈形成的供需区，但如果把所有小区域全部画出来，只会让盘面变成一团乱麻（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=351s" target="_blank" rel="noopener noreferrer">05:51</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=392s" target="_blank" rel="noopener noreferrer">06:32</a>）。实战中只应标注具备<strong>明确结构功绩（Responsible）</strong>的关键兴趣点（POI）（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=392s" target="_blank" rel="noopener noreferrer">06:32</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=453s" target="_blank" rel="noopener noreferrer">07:33</a>）：</p>
+<ol>
+<li><strong>负责打破前高/前低或引发结构突破（Break of Structure）的供需区</strong>：该区域出发的动能足够强劲，不仅消化了当下对手盘，还一举击穿了左侧前期的卖盘/买盘防线，证明背后存在压倒性的主力资金介入（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=412s" target="_blank" rel="noopener noreferrer">06:52</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=453s" target="_blank" rel="noopener noreferrer">07:33</a>）。</li>
+<li><strong>启动大级别单边推动浪的行情起点（Move Origin）</strong>：位于整段大波段最源头、开启整波趋势拉升或砸盘的初始区域，通常蕴含最核心的机构成本区（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=432s" target="_blank" rel="noopener noreferrer">07:12</a>、<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=619s" target="_blank" rel="noopener noreferrer">10:19</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/sW7vg9IRuKw/f3.jpg" alt="图 3：筛选引发前高突破、结构转换与大波段启动的核心供需区（Responsible SND / Move Origin）" loading="lazy" data-caption="图 3：筛选引发前高突破、结构转换与大波段启动的核心供需区（Responsible SND / Move Origin）" data-video-url="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=440s" data-mmss="07:20">
+  <figcaption>图 3：筛选引发前高突破、结构转换与大波段启动的核心供需区（Responsible SND / Move Origin） · <a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=440s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 07:20</a></figcaption>
+</figure>
+<h3 id="sub-4">4. 机构遗留订单与回踩反应：分形普适规律</h3>
+<p>为什么价格离开一个“负责任的供需区”后，再次回踩该区域时往往会立刻出现强烈反应？核心原因在于<strong>机构大资金的成交限制</strong>（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=473s" target="_blank" rel="noopener noreferrer">07:53</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=559s" target="_blank" rel="noopener noreferrer">09:19</a>）：</p>
+<ul>
+<li><strong>大单无法在单点全部成交</strong>：散户买几股或几手合约可以瞬间成交，但大型机构一次要建仓数百万美元或数十万股，在低点根本没有足够对手盘；他们在把价格一路买上去的过程中，会在最初发动进攻的价格带留下大量<strong>未成交的遗留限价单（Leftover Orders）</strong>（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=473s" target="_blank" rel="noopener noreferrer">07:53</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=517s" target="_blank" rel="noopener noreferrer">08:37</a>）。</li>
+<li><strong>回踩的双重买盘支撑</strong>：当价格回调触及这一区域时，一方面会触发残留的机构买单成交，另一方面原主力也会再次进场<strong>捍卫自己的持仓成本区（Defend Their Position）</strong>，从而推升价格延续趋势（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=538s" target="_blank" rel="noopener noreferrer">08:58</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=581s" target="_blank" rel="noopener noreferrer">09:41</a>）。</li>
+<li><strong>逐级消耗与行情起点兜底</strong>：高位的突破供需区在反复测试后买盘可能逐步耗尽，此时价格往往会进一步深探至最底层的<strong>行情起点（Move Origin）</strong>，触发最后一批强力遗留订单并重新推动趋势创出新高（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=601s" target="_blank" rel="noopener noreferrer">10:01</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=639s" target="_blank" rel="noopener noreferrer">10:39</a>）。这一原理完全具有<strong>跨周期分形特征</strong>，在秒图、1 分钟、15 分钟乃至 1 小时图表上反复重演（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=680s" target="_blank" rel="noopener noreferrer">11:20</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=700s" target="_blank" rel="noopener noreferrer">11:40</a>）。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/sW7vg9IRuKw/f4.jpg" alt="图 4：价格回踩负责任供需区与底层行情起点后触发遗留买单强烈反应的实盘走势" loading="lazy" data-caption="图 4：价格回踩负责任供需区与底层行情起点后触发遗留买单强烈反应的实盘走势" data-video-url="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=575s" data-mmss="09:35">
+  <figcaption>图 4：价格回踩负责任供需区与底层行情起点后触发遗留买单强烈反应的实盘走势 · <a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=575s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 09:35</a></figcaption>
+</figure>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">有效高点（Valid High）</td><td style="text-align:left">最后一根阳线收盘后，出现一根阴线以<strong>实体收盘跌破</strong>该阳线收盘位</td><td style="text-align:left">确认空头局部接管，仅看实体收盘而不以单根影线作数</td></tr><tr><td style="text-align:left">有效低点（Valid Low）</td><td style="text-align:left">最后一根阴线收盘后，出现一根阳线以<strong>实体收盘突破</strong>该阴线收盘位</td><td style="text-align:left">确认多头局部接管，作为划定需求区与摆动低点的基础条件</td></tr><tr><td style="text-align:left">有效供需区筛选</td><td style="text-align:left">区域必须同时具备有效高/低点，且离开该区间的动能<strong>负责打破前高/前低或结构</strong></td><td style="text-align:left">忽略未造成任何结构破坏的弱小区间，重点标注负责任区（Responsible SND）</td></tr><tr><td style="text-align:left">行情起点（Move Origin）</td><td style="text-align:left">启动整段大级别推动浪最底端/最顶端的原始供需区</td><td style="text-align:left">当高位中间供需区买盘耗尽被跌穿时，重点观察行情起点处的深回调兜底反应</td></tr><tr><td style="text-align:left">遗留订单与防卫预期</td><td style="text-align:left">离开速度越快、打破对手防线越彻底，区内存留未成交订单的概率越高</td><td style="text-align:left">将核心区标记为兴趣点（POI），等待回踩反应，切忌在逆主趋势的弱区盲目死扛</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>把图表上每一个微小盘整都画成供需区</strong>：图上随处都有小规模买卖博弈，盲目全画会导致图表杂乱且信号冲突；只有真正负责打破结构或启动大波段的区域才具备机构遗留订单价值（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=351s" target="_blank" rel="noopener noreferrer">05:51</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=412s" target="_blank" rel="noopener noreferrer">06:52</a>）。</li>
+<li><strong>忽视实体收盘规则，凭感觉乱标高低点</strong>：如果下跌过程中阳线从未实体收盘站上阴线，或上涨过程中阴线从未实体收盘跌破阳线，就不构成有效高/低点，强行画区容易踩中无效点位（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=227s" target="_blank" rel="noopener noreferrer">03:47</a>–<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=269s" target="_blank" rel="noopener noreferrer">04:29</a>）。</li>
+<li><strong>误以为任何供需区触碰都必然创出新高/新低</strong>：前期多头买盘可能在高位逐步衰竭，仅产生短线反应后便被击穿；同样在强劲多头环境中，空头行情起点往往只能制造短暂回调，最终会被更强的多头吞没（<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=601s" target="_blank" rel="noopener noreferrer">10:01</a>、<a href="https://www.youtube.com/watch?v=sW7vg9IRuKw&amp;t=639s" target="_blank" rel="noopener noreferrer">10:39</a>）。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>打开 NQ 或常用交易品种的 1 分钟与 15 分钟图表，严格按照“实体收盘覆盖”规则，手动标出 20 组<strong>有效高点（Valid High）</strong>与<strong>有效低点（Valid Low）</strong>。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在一段完整的单边趋势行情中，先圈出所有可见供需区，再运用“是否负责打破结构/前极值”与“是否为行情起点（Move Origin）”两条标准剔除弱区，仅保留最核心的 2–3 个兴趣点。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>回测观察价格回踩核心供需区时的即时反应：区分“首测立刻创新高”与“高位区耗尽后深探行情起点再启动”两种走势节奏。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在 15 分钟、1 分钟与秒级图表上各找 3 组供需区回踩案例，验证机构遗留订单逻辑在不同时间框架下的分形一致性。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="29-dtfx-dave-entry-model.html">
+          <span class="page-nav-label">← 上一篇 · 第 29 讲</span>
+          <span class="page-nav-title">拆解 Dave（DTFX）核心入场模型与价格水平位用法</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="31-hl-market-structure-mtf.html">
+          <span class="page-nav-label">下一篇 · 第 31 讲 →</span>
+          <span class="page-nav-title">市场结构与多时间框架分析：保护高低点、影线扫流动性与大小周期传导</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
