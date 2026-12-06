@@ -24,9 +24,9 @@ REPO_URL = "https://github.com/wait2050/pactrades-notes"
 SITE_TITLE = "PacTRADES 交易笔记"
 SITE_SUBTITLE = "市场结构 · 供需区域 · 叙事与执行"
 SITE_INTRO = (
-    "系统化整理 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 模型、"
+    "系统化整理 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 模型、DTFX 核心模型拆解、"
     "15 集 NQ 盘中实战复盘（含 NFP、FOMC、Seek & Destroy 等场景）以及 2 集 CYOE 数据与系统构建教程，"
-    "共收录 28 部视频精讲与 1 篇全系列串通总览（全站 29 页）。每讲均按原片时间轴提炼机械规则、常见误区与实操复盘清单，并附高清图表关键帧。"
+    "共收录 29 部视频精讲与 1 篇全系列串通总览（全站 30 页）。每讲均按原片逻辑提炼机械规则、常见误区与实操复盘清单。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {

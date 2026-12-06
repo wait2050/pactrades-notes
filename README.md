@@ -1,6 +1,6 @@
 # PacTRADES 交易笔记
 
-系统化整理 [PacTRADES](https://www.youtube.com/@PacTRADES) 与 [Stoic Trader](https://www.youtube.com/@StoicTrader) 共 28 部视频精讲及 1 篇全系列串通总览（全站共 29 页）的中文静态知识库：
+系统化整理 [PacTRADES](https://www.youtube.com/@PacTRADES)、[Stoic Trader](https://www.youtube.com/@StoicTrader) 与 [HigherLowsTrader](https://www.youtube.com/@HigherLowsTrader) 共 29 部视频精讲及 1 篇全系列串通总览（全站共 30 页）的中文静态知识库：
 
 - **体系总览（`00`）**：全系列 28 部视频路线图与系统串联
 - **PacTRADES 核心九讲（`01`–`09`）**：市场结构、嵌套供需区、50% 回补法则、价格叙事、区间识别、入场模型与交易管理

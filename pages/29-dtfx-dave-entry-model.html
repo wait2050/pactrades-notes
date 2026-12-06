@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 29 讲 · 拆解 Dave（DTFX）核心入场模型与价格水平位用法 — PacTRADES 交易笔记</title>
+  <meta name="description" content="由前学员 Paul（HigherLowsTrader）现身拆解 Dave（DTFX / DTX）从未在付费群公开的核心入场模型（Dave The Rave / Golden Goose / SBS 变体）：以区间顶底、扫高低点后吸筹、无区域不交易与 CSS 确认四大支柱还原其入场逻辑，并揭秘其价格水平位背后的 50% 与 61.8% 供需区算法与止损美化套路。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="29-dtfx-dave-entry-model">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 29 讲</p>
+        <h1 class="article-title">拆解 Dave（DTFX）核心入场模型与价格水平位用法</h1>
+        <p class="article-meta">原片：Exposing Dave #DTFX and his Main Entry Model. How to use his price Levels · HigherLowsTrader · <a href="https://www.youtube.com/watch?v=y58l0sr1DZ4" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集由前付费学员 Paul（频道 HigherLowsTrader，Modest Touch 社区成员）主讲。作者在 2024 年 1 月至 2 月期间曾加入 Dave（又名 DFX / DTX / Dave Teaches）的导师计划，并在离开后结合自己从 ICT、Cardak Trader、PacTRADES 与 Photon 体系中学到的框架，把 Dave 在直播和收费群里刻意隐瞒的核心入场模型完整拼凑并公开。全片不仅拆解了 Dave 主打的 <strong>Dave The Rave 形态</strong>（社区中也称 <strong>Golden Goose</strong>，并与 <strong>SBS 摆动突破序列</strong>高度相通），还逐一破解了他在公开群发布的“神秘价格水平位”究竟从何而来，以及如何自己画区而不必依赖他人信号。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 关于 Dave（DTFX）的播放列表与付费群现状</h3>
+<p>作者客观肯定了 Dave 在技术整合上的贡献：他虽然没有发明市场结构或供需关系，但较早以独特方式将两者结合，并启发作者认识到<strong>价格的分形本质（Fractal Nature of Price）</strong>以及 <strong>5 秒、15 秒</strong> 等极低时间框架的运用。然而，作者也指出了其教学与社群中的三大问题：</p>
+<ul>
+<li><strong>视频冗长且分散</strong>：YouTube 播放列表中有长达 4 小时的漫谈视频，干货零散且缺少系统串联；若想高效学习同类内容，作者更推荐 <strong>PacTRADES</strong> 或 <strong>Photon</strong> 的播放列表，讲解更实用、更易消化。</li>
+<li><strong>导师计划刻意藏私（Gatekeeping）</strong>：付费群内氛围压抑，学员提问常遭公开羞辱并被敷衍“去看 11 遍播放列表、自己去回测”；直播中 Dave 只做口头读盘（Reading Price），事后晒出截掉左侧背景的盈利截图（Money Shots），却从不展示亏损单、具体入场规则或 5 秒图进场细节，导致大家戏称他为 <strong>DDTS（Dave Doesn't Teach）</strong>。</li>
+<li><strong>盲目挂单现象</strong>：由于核心规则被隐藏，群里大多数人只能机械地在供需区 <strong>50%</strong> 位置盲目挂单，或者停留在数波段的表层阶段。</li>
+</ul>
+<h3 id="sub-2">2. 四大核心支柱：打造高胜率入场模型</h3>
+<p>要让这一入场模型具备高胜率，必须同时满足以下四个核心条件（在 Dave 公开视频与直播中偶有提及，但从未系统串讲）：</p>
+<ol>
+<li><strong>区间顶部与底部（Top and Bottom of the Range）</strong>：源自 ICT 的<strong>交易区间（Dealing Range）</strong>概念，即离开某一区域的最后一段推动浪（Impulse Leg）。由于价格呈波浪式运行，在<strong>区间底部（折价区）只找做多机会</strong>，在<strong>区间顶部（溢价区）只找做空机会</strong>。处于顶部时不追多，而是预期价格向下回调以重新平衡这一段行情后再延续趋势。</li>
+<li><strong>吸筹（Accumulation）</strong>：当一个重要高点或低点被扫掉后，预期市场不会立刻单边反转，而是先进入<strong>吸筹</strong>阶段。吸筹每次形态各异——可能是横盘震荡区间、区间顶部的紧凑盘整，甚至是持续向上盘旋的小区域——但它本质上都在发挥<strong>诱导（Inducement）</strong>作用，诱捕早早入场的对手盘。</li>
+<li><strong>无区域不交易（No Zone, No Trade）</strong>：在高时间框架下跌趋势中，向下切入低时间框架寻找未成交订单留存的<strong>兴趣点（POI）</strong>，最主要就是<strong>供需区（Supply and Demand Zones）</strong>与<strong>公允价值缺口（FVG）</strong>（例如引发大涨/大跌的行情起点 Move Origin）。没有清晰区域作为依托，绝不开仓。</li>
+<li><strong>CSS（K 线结构转换）或确认入场</strong>：在强信任的区域上，Dave 有时会直接挂限价单；但更稳妥的做法是切入 <strong>5 秒或 15 秒</strong> 等低时间框架，等待<strong>有效高/低点（Valid High/Low）</strong>形成，或出现 <strong>CSS（Candlestick Structure Shift，亦称状态交付转换 Change in State of Delivery / K 线反转 Candlestick Flip）</strong> 后再进场。</li>
+</ol>
+<h3 id="sub-3">3. Dave The Rave 形态（Golden Goose / SBS）完整运行序列</h3>
+<p>将四大支柱串联起来，就是 Dave 最核心的交易模型。以<strong>高时间框架看跌</strong>的做空场景为例（做多场景完全镜像）：</p>
+<ol>
+<li><strong>顺大逆小回调进入溢价区</strong>：高时间框架处于下跌趋势，价格向上回调回到溢价区（低时间框架此时呈现看涨结构）。</li>
+<li><strong>扫掉重要内部高点</strong>：价格刺破一个显著高点或内部高点。</li>
+<li><strong>出现吸筹与“厕纸党”诱空</strong>：第一波冲高后出现初次向下反应，吸引早盘急于摸顶的空头入场——Dave 称这批早早进场的人为<strong>“厕纸党（Toilet Paper People）”</strong>。随后价格横盘或小幅震荡吸筹，把早盘空头的止损聚集在上方。</li>
+<li><strong>最后一次操纵进入 POI</strong>：价格突然向上拉升完成最后一次操纵（Manipulation），打掉吸筹区上沿止损并精准触及左侧未缓解的兴趣点（例如供需区 <strong>50%</strong> 位置，或与 FVG 重合处）。</li>
+<li><strong>确认反转并向下派发</strong>：在 POI 内触发低周期确认信号后做空，第一目标先看打掉整个<strong>吸筹区低点</strong>，随后攻击内部低点，最终看向高时间框架波段低点以延续主趋势。</li>
+</ol>
+<p>作者还在视频中展示了自己录制视频期间在 <strong>15 秒图</strong>上实盘操作的两笔交易（均顺应 15 秒结构在扫低点 + 吸筹 + 扫入 POI 后迅速拿下 <strong>5 点 / 1 比 1 盈亏比</strong>），直观印证了价格的<strong>分形特征（Fractal）</strong>：从周线、15 分钟图到 15 秒图，这一完全相同的结构每天都会反复上演多次。同时作者指出，该模型与社区流传的 <strong>SPS（1-2-3-4-5-6 序列）</strong> 以及 Modest Touch 社区的 <strong>Golden Goose（金鹅）</strong> 本质高度一致。</p>
+<h3 id="sub-4">4. 揭秘 Dave 发布的价格水平位与“精准抓顶”真相</h3>
+<p>针对 Dave 在 9 月 9 日于公开群和 Pep 群发布的四个看似“神奇数字”的价格水平位，作者在 <strong>5 分钟图</strong> 上拉出斐波那契工具逐一进行了还原：</p>
+<ul>
+<li><strong>第 1 个水平位</strong>：精准落在一个精细化 5 分钟供需区的<strong>底部</strong>。</li>
+<li><strong>第 2 个水平位</strong>：精准落在该供需区的<strong>顶部</strong>。</li>
+<li><strong>第 3 个水平位</strong>：精准落在该供需区的 <strong>50%</strong> 位置。</li>
+<li><strong>第 4 个水平位</strong>：位于上方引发下跌的<strong>行情起点（Move Origin）</strong>区域；Dave 刻意不用 50% 以免学员猜出规律，实际拉出斐波那契后发现它分毫不差就是 <strong>61.8%（62%）</strong> 位置。</li>
+</ul>
+<p>由此可见，这些点位并非神秘算法，而是故意在<strong>区域顶部、底部、50% 与 61.8%</strong> 之间随机切换以制造神秘感。作者建议交易者完全可以独立画区并主要锚定 <strong>50% 或更深回测位</strong>（区域通常需要被重新平衡至少 50% 才更有概率产生强反应）。</p>
+<p>此外，作者还拆解了扫掉重要高点后的<strong>两种价格预期</strong>，以及 Dave 晒单时的视觉障眼法：</p>
+<ul>
+<li><strong>扫高点后的两种预期</strong>：除了最常见、Dave 最常使用的<strong>“先吸筹再操纵进 POI”</strong>之外，另一种情况是价格扫掉高点后留下长影线并<strong>立刻向下改变订单流（Order Flow）</strong>与市场结构——此时只需等价格回踩新形成的低周期供需区 <strong>50%</strong> 即可顺势做空。</li>
+<li><strong>“零浮亏 11R 神单”背后的止损美化</strong>：作者对比多张 Dave 在 Twitter 发布的盈利截图指出，实战中为防止价格进入 POI 后再向上扫一次止损，必须把初始止损放在区域外侧留出<strong>呼吸空间（Room to Breathe）</strong>；而 Dave 往往在行情顺利下跌后，把展示图表上的止损线事后上移紧贴入场位，再宣称“看，11R 交易、零浮亏”，实际初始风控下的盈亏比远没有那么夸张。</li>
+</ul>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">交易区间定位</td><td style="text-align:left">离开区域的最后一段推动浪，划分溢价区与折价区</td><td style="text-align:left">区间底部只找多单，区间顶部只找空单，顺应高时间框架主趋势</td></tr><tr><td style="text-align:left">流动性与吸筹前置</td><td style="text-align:left">重要内部高/低点被扫后，观察是否形成盘整/诱导吸筹</td><td style="text-align:left">警惕成为早盘“厕纸党”；若价格无吸筹直接强动能冲向 POI，降级或放弃接飞刀</td></tr><tr><td style="text-align:left">供需区与水平位选择</td><td style="text-align:left">优先选择干净、离开动量强、尚未缓解至 50% 的区域</td><td style="text-align:left">常规锚定 <strong>50%</strong>（深探看 <strong>61.8%</strong>）；若区域此前已回补 <strong>30%</strong>，预期更深回踩或区域已失效</td></tr><tr><td style="text-align:left">入场与止损设置</td><td style="text-align:left">等待最后一次操纵触及 POI 后，切入低周期等 CSS / 有效高低点</td><td style="text-align:left">止损须覆于区域外侧留足呼吸空间，防二次扫损；目标先看吸筹区另一侧，再看波段极值</td></tr><tr><td style="text-align:left">扫高/低点双预期</td><td style="text-align:left">区分“先吸筹后操纵”与“影线刺破后立刻转变订单流”</td><td style="text-align:left">遇后者立刻切换追踪新产生的低周期供需区回踩 <strong>50%</strong> 入场</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>逆高时间框架结构硬接反趋势区域</strong>：逆着大周期结构的供需区往往只是<strong>弱高点或弱低点（Weak Highs / Weak Lows）</strong>，注定要被市场扫穿，不应作为反转依托。</li>
+<li><strong>未等待吸筹形成，在强劲动能中“徒手接飞刀”</strong>：当价格没有经过盘整吸筹与诱导、而是带着极强单边动能直冲你的兴趣点时，直接挂单极易被一波打穿；吸筹才是提供反向流动性目标与高胜率的燃料。</li>
+<li><strong>死盯 50% 而忽略区域历史缓解状态与 FVG 减速带</strong>：已被回测过 30% 的区域可能已被提前消耗，或者需要走更深的 62%–100% 缓解；同时，兴趣点前方的公允价值缺口（FVG）有时会直接触发行情启动让你踏空，有时则只是减速带或诱导，需结合整段推动浪与流动性分布经验权衡。</li>
+<li><strong>止损过窄、不给交易留出呼吸空间</strong>：价格并不总是精准在 50% 停步，往往会二次扫过 62% 甚至区域边缘后才真正启动，过窄的止损极易在主行情启动前被洗出。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>打开常用周期图表，先标出高时间框架结构方向与当前<strong>交易区间（Dealing Range）</strong>，严格限定“顶部只空、底部只多”。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在过去一周的 5 分钟与 15 秒/1 分钟图表中，筛选出 10 组“扫重要内部高低点 → 出现吸筹诱导 → 最后一次操纵进 POI 50%/61.8% → CSS 反转”的完整案例。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>统计其中“价格无吸筹直接冲向 POI”与“先走完吸筹再操纵进 POI”两类情况的成功率差异，戒掉无吸筹接飞刀的习惯。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>检查自己过往被扫损的订单，核对是否是因为误把已经回补 <strong>30%–50%</strong> 的旧区域当成新区域，或是止损未留出足够呼吸空间。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>尝试完全屏蔽他人信号群的价格水平位，自行用斐波那契标出核心未缓解供需区的 <strong>50%</strong> 与 <strong>61.8%</strong> 位置，完成独立的盘前计划。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="28-cyoe-ep2-interpret-data.html">
+          <span class="page-nav-label">← 上一篇 · 第 28 讲</span>
+          <span class="page-nav-title">CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限</span>
+        </a>
+      </div>
+
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

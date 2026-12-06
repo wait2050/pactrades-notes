@@ -103,6 +103,7 @@ summary: "全面贯通 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS
 | 26 | NQ 复盘 | [人不老实，数学不会撒谎](26-people-lie-math-does-not.html) | 重大讲话日的数学容错与标注 | B 级单 **3R** 空间校验；每日 3 笔 **3 胜 1（+1R）** 盈利与标注四要素 |
 | 27 | CYOE | [CYOE 第 1 集：构建统计基准](27-cyoe-ep1-creating-baseline.html) | 脱离主观感觉建立大样本数据库 | 围绕单恒定数据点收集 **500–1000 笔** **FE%/AE%**，定位大于精确 |
 | 28 | CYOE | [CYOE 第 2 集：解读数据与定手数](28-cyoe-ep2-interpret-data.html) | 从 FE/AE 反推止盈止损与合约手数 | 四列表头、**0.1%** 数据桶（0.25% TP / 0.35% SL）与连亏手数公式 |
+| 29 | 完整策略 | [拆解 Dave（DTFX）核心模型](29-dtfx-dave-entry-model.html) | 还原 DTFX 主打模型与水平位来源 | 区间顶底、扫点后吸筹、无区不交易、**50%/61.8%** 水平位与 CSS |
 
 ## 七、推荐学习路径与全流程执行清单
 
