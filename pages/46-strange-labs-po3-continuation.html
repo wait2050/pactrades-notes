@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 46 讲 · 加强版三段论（PO3）高胜率趋势延续模型：多周期协同、过滤条件与实盘案例 — PacTRADES 交易笔记</title>
+  <meta name="description" content="Strange Labs（@fx_Stranger1912）个人日常使用的高胜率加强版三段论（Power of Three）趋势延续模型，融合 DTFX 市场结构与微观规则：直击苦等大周期 POI 反转却错失顺势波段的痛点，系统拆解“未缓解大周期区 + 流动性堆积 + 假结构突破扫损直入 + 反向未缓解区第一止盈”的核心形态、A/B/C 三周期协同背景判别、三大过滤条件与多组实盘案例。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="46-strange-labs-po3-continuation">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
+      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、核心逻辑精讲</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、关键规则对照</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、原片强调的常见误区</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、实操复盘清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 46 讲</p>
+        <h1 class="article-title">加强版三段论（PO3）高胜率趋势延续模型：多周期协同、过滤条件与实盘案例</h1>
+        <p class="article-meta">原片：I Make a Living with this One Simple Strategy (Full Course: Beginner To Advanced) · Strange Labs · 时长 54:02 · <a href="https://www.youtube.com/watch?v=y3yV7-C30UM" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读</h2>
+<p>本集由交易员 Strange Labs（频道 Strange Labs，Twitter 账号 @fx_Stranger1912）主讲，完整公开其每日实盘使用且胜率极高的个人核心模型——<strong>加强版三段论（Enhanced Power of Three / PO3）趋势延续模型</strong>。该模型本质上围绕三段论结构展开，但深度结合了 <strong>DTFX 市场结构与微观规则</strong>进行强化。</p>
+<p>与依赖特定交易时段或复杂指标的策略不同，这套模型完全建立在<strong>纯粹的价格逻辑</strong>之上，变动要素极少：不需要考虑时间窗口，也不与 SMC、DTFX 或其他流派的既有认知冲突，只需要专注于盘面本身的市场结构，即可在任意时间周期上分形复用。全片严格分为两大核心板块与实盘验证：<strong>先识别每天反复出现的核心形态，再为其匹配正确的大周期市场背景与三大过滤条件</strong>，最后通过多笔实盘、资管考核账户（Funded Account）及比特币图表案例完整串讲落地细节。</p>
+<h2 id="sec-2">二、核心逻辑精讲</h2>
+<h3 id="sub-1">1. 交易痛点：苦等大周期 POI 反转，错失整段顺势趋势延续</h3>
+<p>多数交易者在盘中都有一个典型习惯：在大时间周期上标记一个反向<strong>兴趣点（POI）</strong>——无论你把它看作订单块（Order Block）、公允价值缺口（FVG）、破坏块（Breaker）、摆动点（Swing Point）还是供需区（Supply &amp; Demand）——然后枯坐等待价格一路运行到该区域后再去寻找结构转变信号（如 MSS、反转公允价值缺口 IFVG、翻转 Flip、K 线结构转变或交付状态改变 CISD）准备做逆势反转。</p>
+<p>然而，当价格真正到达大周期看跌兴趣点时，通常只会出现三种结果：</p>
+<ol>
+<li><strong>毫无拒绝直接突破</strong>：价格不断走高，根本不给出任何结构转变信号，POI 直接失效。</li>
+<li><strong>顺利反转并回踩延续</strong>：价格在 POI 处出现市场结构转变，回踩后真正由涨转跌。</li>
+<li><strong>假结构转变（Fake MSS）被扫损</strong>：出现看似有效的结构转变，入场做空后虽短暂给出一点浮盈，但远未触及止盈位便掉头继续向上，将逆势空单止损出局。</li>
+</ol>
+<p>作者指出，问题的关键并不在于“等待市场结构转变是错的”，而在于<strong>机会成本过高</strong>：当你苦等大周期看跌兴趣点被触及并试图抓那笔逆势反转时，价格在上涨途中往往已经走出了 <strong>3 至 4 次甚至更多</strong>非常清晰的顺势做多延续机会；同样，即便价格最终成功在 POI 反转转跌、你也吃到了第一段利润并在某处平仓，随后下跌趋势继续创出更低低点与更低高点的过程中，盘面又会连续出现 <strong>3 至 4 次</strong>顺势做空延续机会，而你却再次干等下一个看涨 POI 准备抄底反转。</p>
+<p>为了抓住这些高频率、高确定性的顺势延续波段，作者通过大量复盘历史图表、分析个人交易记录与盘口阅读（Tape Reading），总结出以下让趋势延续成为 <strong>A+ 级别交易机会</strong>的完整模型。</p>
+<h3 id="sub-2">2. 核心形态（Pattern）：加强版三段论与“假突破扫损进未缓解区”</h3>
+<h4>（1）结构前置与回调的三种可能性</h4>
+<p>以多头趋势为例（空头完全镜像）：价格先上涨、回调，随后再次走出一段向上扩张波段，并且<strong>以实体收盘站在前高上方的方式创出新高</strong>，从而在下方确立一个<strong>受保护低点（Protected Low）</strong>，同时在回踩起点处留下一个<strong>未缓解区域（Unmitigated Zone，如摆动点或订单块）</strong>。</p>
+<p>在走出这段扩张波段后，若市场将继续走高，后续回调只有三种可能形态：</p>
+<ul>
+<li><strong>第一种：浅幅回调直接续涨</strong>。仅发生在趋势极度强劲之时，价格几乎不回头便继续向上。此类走势不作为本模型操作对象。</li>
+<li><strong>第二种：一两根 K 线极速直踩摆动点后拉起</strong>。回调过快且中间没有形成盘整停顿，缺乏足够的止损流动性堆积，本模型不直接采用这一种。</li>
+<li><strong>第三种：本模型锁定目标形态（盘整堆积 + 假破扫损进区）</strong>。价格在下方<strong>未缓解区域</strong>上方震荡盘整徘徊（上方甚至可能做出局部结构突破），在未缓解区域上方堆积出大量<strong>卖方止损单（Sell Stops / 流动性）</strong>；紧接着突然走出一波快速下跌（大多数时候很快，少数时候较缓），一口气<strong>扫掉所有盘整低点</strong>，在当前小周期上看起来完全像是一次“空头市场结构突破 / 转变（MSS）”，随后精准刺入下方早已等待的<strong>未缓解区域</strong>（如果此前仅浅浅点过边缘，这一次深入触及约 <strong>50%</strong> 位置同样有效）。</li>
+</ul>
+<h4>（2）入场执行：扫损进区即刻入场，绝不等确认信号</h4>
+<p>当价格扫掉盘整低点并触及前方未缓解区域时，应直接通过<strong>限价挂单（Limit Order）或触区直接入场</strong>，<strong>不要等待小周期再次出现确认信号</strong>（例如等反转突破前高后再等回踩）。原因在于：只要处于正确的市场背景下，扫损触区后的拒绝反应极其猛烈——几乎全部案例都是连续强势阳线（或阴线）瞬间拉起，根本不会在区域内反复横盘消耗，绝大部分合格交易几乎<strong>零浮亏回撤</strong>直奔止盈位。如果执意等待二次确认再回踩，极大概率直接踏空整段行情。</p>
+<h4>（3）双止盈设定与超高胜率的三重底层逻辑</h4>
+<ul>
+<li><strong>第一止盈位（TP1）</strong>：设在本次“假结构突破”下跌过程中，在上方最新留下的<strong>反向未缓解区域</strong>（通常提供约 <strong>1 比 1</strong> 左右的盈亏比）。</li>
+<li><strong>第二止盈位（TP2）</strong>：设在上方前高位置；若大时间周期背景依然强烈看涨，价格往往会进一步远远突破该高点。</li>
+</ul>
+<p>作者本人更偏好在 <strong>TP1（反向未缓解区）</strong> 果断离场或落袋大部分利润，因为以下<strong>三重底层逻辑</strong>几乎保证价格极高概率到达该位置：</p>
+<ol>
+<li><strong>背景顺势驱动</strong>：处于正确的大周期看涨市场背景中，上方本身就存在价格需要去触及的目标区域，推动价格在扫损后立即向上拒绝。</li>
+<li><strong>全新未缓解区的天然拒绝力</strong>：入场依托的下方区域此前从未被触及，或仅浅幅点过边缘、此次才真正深入约 <strong>50%</strong>，买盘订单留存充沛，大概率触发强劲反弹。</li>
+<li><strong>核心防错机制（哪怕看错方向依然盈利）</strong>：这是本模型胜率奇高的真正秘密——退一步讲，即便本次扫低点引起的市场结构突破<strong>并不是假突破</strong>，而是大周期真正要转空、价格接下来会继续大跌，在绝大多数情况下，价格依然会<strong>先回踩一次上方刚刚在破位过程中留下的反向未缓解区域</strong>，再继续向下跌。而你在那个位置早已平仓兑现利润，之后行情爱涨爱跌都与你无关。</li>
+</ol>
+<p>作者强调，不要为了追求 6R、7R 甚至 10R 的高盈亏比而死拿等创新高，那样往往会把胜率拖垮到 <strong>25% 至 30%</strong>，极易摧毁交易心态；应当通过大量回测，找到<strong>高胜率与合理盈亏比（R:R）之间的最佳平衡点</strong>。</p>
+<h3 id="sub-3">3. 多周期嵌套协同（A / B / C 三周期架构）</h3>
+<p>掌握核心形态只是第一步，绝不能切到小周期看到形态就逢单必做；必须引入多周期嵌套为其提供<strong>正确的市场背景（Market Context）</strong>。作者以 <strong>5 秒 / 15 秒 / 1 分钟</strong> 为例演示了该架构，同时明确指出时间周期可以完全按 <strong>A / B / C</strong> 自由替换（例如放大到 <strong>15 分钟或 5 分钟 / 1 分钟 / 15 秒</strong> 等任意比例组合）：</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">周期层级</th><th style="text-align:left">示例周期（可等比放大）</th><th style="text-align:left">核心职责与盘面表现</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">背景大周期 A</td><td style="text-align:left">1 分钟（或 5M / 12M / 15M）</td><td style="text-align:left">判别接下来即将展开向上还是向下扩张（预期 3 至 6 根同向推进 K 线），决定当前只做多延续还是只做空延续</td></tr><tr><td style="text-align:left">结构中周期 B</td><td style="text-align:left">15 秒（或 1 分钟）</td><td style="text-align:left">入场依赖的未缓解区<strong>本质上属于本周期</strong>；小周期看似剧烈的扫损与“市场结构突破”，在本周期仅表现为<strong>两三根 K 线回踩区域的健康回调</strong></td></tr><tr><td style="text-align:left">入场小周期 C</td><td style="text-align:left">5 秒（或 15 秒）</td><td style="text-align:left">显微镜执行层：观察“大区上方盘整堆积卖方/买方止损 → 假破扫损深入大区 → 直接入场 → 反向未缓解区 TP1”</td></tr>
+  </tbody>
+</table>
+</div>
+<p>理解 <strong>C 与 B 的从属关系</strong> 至关重要：正如 1 分钟图上看起来很大的区域其实属于 5 分钟周期一样，5 秒图上那个关键的绿色未缓解区域<strong>并不属于 5 秒周期，而是一个 15 秒周期区域</strong>。因此，5 秒图上的“扫损与市场结构突破”，目的从来不是反转整个大趋势，而只是为了在 15 秒图上完成一次正常的回踩区域动作，以便继续顺势推进。</p>
+<h4>大周期 A 判定下一步方向的两大高频情景</h4>
+<p>只要大周期 A 具备走出 3 至 6 根同向 K 线的动能预期，就足以在 C 周期孕育出 1 至 2 次高胜率延续机会（顺大周期扩张或顺大周期回调皆可）。作者给出了最常用的两种背景确认方式（若你有自己熟悉的大周期判别标准也可替换）：</p>
+<ol>
+<li><strong>情景一：大周期 POI 触及并出现翻转（Flip）</strong>。例如大周期（1 分钟或 5 分钟）此前处于下跌趋势，价格触及下方关键摆动点或供需区后产生了明确拒绝反应并在区内完成<strong>翻转（Flip）</strong>，此时即可预期大周期即将走出一波三到六根阳线向上推进至下一目标区，从而获准切入中/小周期寻找多头延续。</li>
+<li><strong>情景二：旧高/旧低实体突破失败 + K 线结构转变</strong>。假设大周期处于看跌大势中，价格反弹回到一个短期旧高点附近，但<strong>未能以实体收盘站上该高点，仅留下一根上影线</strong>，紧接着收出阴线并出现<strong>K 线结构转变（即实体收盘跌破创出该高点的最后一根 K 线或最后一个低点）</strong>。这说明市场大概率将继续下跌，由此获准在 15 秒维持看跌趋势的基础上，切入 5 秒图专门做空“向上假突破扫高点进空头未缓解区”的延续形态。</li>
+</ol>
+<h3 id="sub-4">4. 三大实战过滤条件（回测亏损总结的防火墙）</h3>
+<p>作者坦言，以下过滤条件全部源自回测阶段经历无数次亏损后的痛苦复盘——在回测中“允许自己亏损”才能暴露模型究竟在什么环境下失效：</p>
+<ol>
+<li><strong>过滤条件一：抵达可能引发回调或反转的大周期 POI 即刻停手</strong>。市场不可能永远单边运行。当价格经过一轮扩张后在大时间周期上触及反向重要 POI 时，原本顺畅的趋势延续形态会突然失效，甚至直接反转且不再给回踩机会。此时必须<strong>立刻停止寻找原方向延续</strong>，转而观望、寻找反向翻转机会，或者耐心等待大周期要么开启新趋势（再做新趋势延续）、要么彻底实体跌破/涨穿该 POI（再续做原方向）。同时切忌在刚突破一个大周期旧高点后，去高位追买 5 秒周期的局部区域——高位买进等于做传统阻力位突破，违背高抛低吸原则。</li>
+<li><strong>过滤条件二：波段计数法则（连续 4 至 6 波后停手）</strong>。当顺势连续走出 <strong>4 到 6 个波段</strong>（例如数出第 1、2、3、4、5 波，或达到 6 至 7 波）之后，随时可能触发大级别回调或反转，此时应主动停止继续寻找同向延续机会。</li>
+<li><strong>过滤条件三：双重候选区域时的“高一级周期有效回调”校验</strong>。实战中常遇到一种棘手情形：价格在小周期形成未缓解区并堆积流动性后，<strong>没有回踩进该区域就直接创出新低（或新高）</strong>，此时图上同时存在“近端新区域”和“远端旧区域”两个候选区。此时必须切到<strong>高一级中周期 B</strong>（例如 5 秒切至 15 秒），检查这两个区域哪一个构成了<strong>有效回调（Valid Pullback）</strong>：<ul>
+<li><strong>有效回调机械定义（以空头为例）</strong>：在连续阴线下跌后，必须出现价格<strong>实体收盘站上创出最低点的最后一根阴线的高点</strong>，随后价格再继续向下跌，该位置才算有效回调与有效区域（多头完全镜像）。</li>
+<li><strong>决策树</strong>：如果远端旧区有效而近端新区无效，<strong>直接放弃近端区</strong>，只等价格回到远端区交易（若不回来则等下一个大周期区域）；如果近端有效而远端无效，则交易近端；如果<strong>两者都有效</strong>，既可以保守只等远端，也可以先在近端入场博取 <strong>1 比 1</strong> 盈亏比——一旦近端被扫损失效，紧接着在远端二次空单入场，看到拒绝反应后顺着向下的扩张波段拿回利润；或者在价格触及区域后，切入内部等待出现 <strong>K 线结构转变</strong> 来确认拒绝。</li>
+</ul></li>
+</ol>
+<h3 id="sub-5">5. 实盘与图表案例精华提炼</h3>
+<p>视频后半段通过多张 Twitter 公开实盘图、资管考核账户（Funded Account）实盘、盘后模拟与比特币图表，逐一印证了上述全部机制：</p>
+<ul>
+<li><strong>标准顺势直入案例</strong>：大周期触区并出现 K 线结构转变后，小周期在未缓解区上方盘整堆积流动性，随后看似“市场结构转变”实则回踩大区扫损低点，入场后立即连续阳线猛烈拒绝拉升，验证“无需等确认、直接挂单或扫损直入”的必要性。</li>
+<li><strong>限价单挂单与 15 秒结构配合</strong>：在 15 秒图走完“扩张—回调—再扩张”确立明确未缓解区后，在 5 秒图上方堆积流动性处提前于未缓解区内部挂限价单，精准接住扫损针并瞬间脱离成本区；资管账户实盘案例同样展示出扫损后零拖泥带水的连续同向 K 线爆发。</li>
+<li><strong>典型过滤案例（第 6–7 波 + 突破大周期旧高点）</strong>：某组 5 秒图表虽然完全具备“未缓解区 + 流动性堆积 + 扫低点进区”形态，但作者果断放弃做多，因为当时已经向上运行了 <strong>6 至 7 个波段</strong>且刚刚突破大周期旧高点，极易引发回调。作者转而在翻转位做空。值得玩味的是，尽管最终行情确实反转下跌，但价格在跌破后依然<strong>先回踩进了上方刚留下的反向未缓解区域</strong>才继续走低——再次验证即使逆背景按形态做了原多单，依然有极大机会在 TP1 拿到 <strong>1 比 1</strong> 全身而退。</li>
+<li><strong>区域内分形内区与提前保盈</strong>：在一处 15 秒与 1 分钟清晰可见的看跌大区内部，真正触发拒绝的是大区内嵌的<strong>分形未缓解小区域</strong>；价格以影线刺破高点深入该内区后立即暴跌，随后尽管大周期很快启动回调转涨，空单仍早已在扫损留下的下方未缓解区以 <strong>1 比 1</strong> 平仓离场。</li>
+<li><strong>被扫损的深度警示案例（为何小周期会被一锅端）</strong>：当图上出现一连串更高的高点和更高的低点，随后突然走出一波急跌，把原本看似标准的未缓解区入场单止损出局时，切回大时间周期就会发现：这一整段走势与急跌合起来，其实只是大周期上<strong>首次回踩进入一个更高级别未缓解区域</strong>的正常回调。价格不可能无限创出微观高低点，总需要把一连串小低点全部跌破去完成大周期回踩。</li>
+<li><strong>失误复盘（踏空最佳入场点）</strong>：最后一例中作者因人不在电脑前未能挂在最佳下方未缓解区，入场偏晚，但仍严格按照“下方未缓解区进、上方反向未缓解区出”完成利润兑现，随后价格果然继续奔向更高一级的未缓解目标区。</li>
+</ul>
+<h2 id="sec-3">三、关键规则对照</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">核心环节</th><th style="text-align:left">机械判定标准</th><th style="text-align:left">执行动作与风控细节</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">核心入场形态</td><td style="text-align:left">实体破位确立受保护高/低点后，价格在未缓解区上方/下方盘整堆积止损，随后出现假突破扫掉盘整极值并深入未缓解区（或触及此前浅触区的约 <strong>50%</strong>）</td><td style="text-align:left">采用限价单或扫损入区时<strong>直接进场</strong>，不等二次结构确认，避免因瞬间强烈拒绝而踏空</td></tr><tr><td style="text-align:left">A / B / C 三周期职责</td><td style="text-align:left">大周期 A 定未来 3–6 根 K 线主方向；中周期 B 承载真正有效的未缓解区；小周期 C 负责捕捉盘整流动性与扫损入场</td><td style="text-align:left">严格确认小周期 C 的入场区在中周期 B 上清晰可见，把 C 周期的“市场结构突破”解读为 B 周期的健康回调</td></tr><tr><td style="text-align:left">大周期背景确认</td><td style="text-align:left">① 触及大周期 POI 并发生区间内翻转（Flip）；或 ② 试探旧高/旧低仅留影线未实体突破，并出现 K 线结构转变</td><td style="text-align:left">仅在与大周期 A 扩张或回调预期方向完全一致时，才切入中/小周期执行延续模型</td></tr><tr><td style="text-align:left">止盈与防错机制</td><td style="text-align:left">扫损破位走势中留下的反向未缓解区域为第一止盈 <strong>TP1</strong>；前极值或大周期目标为 <strong>TP2</strong></td><td style="text-align:left">优先在 <strong>TP1（约 1 比 1）</strong> 落袋保住高胜率，利用“即使真反转也常先回踩反向区”的规律实现结构性容错</td></tr><tr><td style="text-align:left">双重区域有效回调校验</td><td style="text-align:left">切换高一级中周期 B 检查哪一区形成有效回调（空头需 K 线<strong>实体收盘站上</strong>最低点最后一根阴线高点后再跌破，多头镜像）</td><td style="text-align:left">仅做经中周期 B 校验为有效回调的区域；若两区皆有效，可等稳妥远端或近端先试 <strong>1 比 1</strong>、失效再补远端</td></tr><tr><td style="text-align:left">三大停手过滤规则</td><td style="text-align:left">① 大周期价格抵达可能触发回调/反转的反向 POI 或刚突破旧极值高位；② 同向已连续运行 <strong>4 至 6 个波段</strong></td><td style="text-align:left">触发任一条件即刻停止原方向延续交易，转为观望、等待新趋势确认或仅参与高位翻转</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="sec-4">四、原片强调的常见误区</h2>
+<ul>
+<li><strong>死等大周期逆势反转，错失顺势主菜</strong>：一味等待大周期终点 POI 出现结构转变才做逆势单，不仅面临假突破止损与不给信号直接穿区两大风险，还会白白错过顺势途中 <strong>3 至 4 次</strong>高胜率趋势延续机会。</li>
+<li><strong>脱离大周期背景，见形态就无脑进场</strong>：在未核对大周期 A（如 1 分钟/5 分钟/15 分钟）方向许可前，仅凭 5 秒图上的“扫损进区”机械下单，一旦撞上大周期反向推动或刚突破旧高点后的自然回调，胜率会大幅下滑。</li>
+<li><strong>在扫损进区后死等小周期“确认信号”</strong>：本模型在正确背景下往往表现为“插针扫损后立刻连续强势 K 线拉起、几乎零回撤”，执着于等小周期再度突破并回踩确认，几乎必然错失最佳入场价甚至直接踏空。</li>
+<li><strong>忽视波段衰竭与高位追买禁忌</strong>：在趋势已经连续推进 <strong>5 至 7 个波段</strong>之后，或者价格刚刚突破大周期旧高点处于高位时，继续追做小周期顺势延续，本质上等同于在阻力位追突破，极易迎面撞上大级别回调。</li>
+<li><strong>双区域出现时不切回中周期检验有效回调</strong>：当价格未回踩直接破位留下新旧两个区域时，若不切回高一级中周期检查哪个区域真正满足“实体收盘越过极值 K 线”的有效回调定义，极易在无效近端区提前被扫损。</li>
+<li><strong>盲目博弈 6R–10R 高盈亏比而毁掉心态</strong>：一味盯着创新高或远端大目标追求高盈亏比，会把原本稳定的高胜率模型硬生生拉低到 <strong>25%–30%</strong> 胜率，连续止损极易诱发情绪化操作与系统崩溃。</li>
+</ul>
+<h2 id="sec-5">五、实操复盘清单</h2>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>选定适合自己节奏的 <strong>A / B / C 三周期组合</strong>（例如 <strong>1 分钟 / 15 秒 / 5 秒</strong> 或 <strong>15 分钟 / 1 分钟 / 15 秒</strong>），在盘前先标注大周期 A 的关键 POI 与当前是处于翻转启动还是旧极值失败阶段。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在历史复盘中专门筛选 <strong>30 组</strong>“中周期未缓解区 + 上方/下方盘整堆积流动性 + 小周期假结构突破扫损入区”的案例，对比“等小周期确认”与“扫损直接入区”的成交率与盈亏比差异。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>针对每组案例单独统计：<strong>TP1（反向未缓解区约 1 比 1）</strong> 触及率与直接拿向 <strong>TP2（前极值破位）</strong> 的胜率分布，校准最契合自身心理承受力的止盈方案。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>复盘自己过往亏损的趋势延续单，逐一核对是否触犯了<strong>“刚破大周期旧极值/抵达反向 POI”</strong>、<strong>“已走完 4 至 6 个波段”</strong>或<strong>“未在 B 周期验证有效回调”</strong>三大过滤红线。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在回测软件中刻意记录所有符合形态但最终失效的亏损样本，建立个人过滤日志，观察失效前大周期究竟正在完成哪一级未缓解区的回踩。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="45-photon-daily-workflow-risk-management.html">
+          <span class="page-nav-label">← 上一篇 · 第 45 讲</span>
+          <span class="page-nav-title">每日实战全流程与固定 R 风控：空白图表自上而下拆解与两笔实盘复盘</span>
+        </a>
+      </div>
+
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
