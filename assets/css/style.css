@@ -123,7 +123,7 @@ button {
    ========================================================================== */
 
 .index-shell {
-  max-width: 760px;
+  max-width: var(--content-width, 760px);
   margin: 0 auto;
   padding: 3.5rem 1.75rem 5rem;
 }
@@ -136,6 +136,12 @@ button {
   margin-bottom: 2.5rem;
   font-size: 0.875rem;
   color: var(--text-muted);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .index-repo-link {
@@ -383,6 +389,150 @@ button {
   border-bottom: 1px solid var(--border);
 }
 
+.sidebar-action-btns {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sidebar-collapse-btn,
+.sidebar-expand-btn,
+.width-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  line-height: 1.2;
+}
+
+.sidebar-collapse-btn:hover,
+.sidebar-expand-btn:hover,
+.width-toggle:hover,
+.width-toggle[aria-expanded="true"] {
+  color: var(--text);
+  border-color: var(--text-muted);
+  background: var(--row-hover);
+}
+
+.sidebar-collapse-btn svg,
+.sidebar-expand-btn svg,
+.width-toggle svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.sidebar-expand-btn {
+  display: none;
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 45;
+  background-color: var(--bg);
+}
+
+.reader-controls {
+  position: fixed;
+  top: 1rem;
+  right: 1.25rem;
+  z-index: 35;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.reader-controls .theme-toggle,
+.reader-controls .width-toggle {
+  background-color: var(--bg);
+}
+
+.reader-theme-toggle {
+  display: none;
+}
+
+.width-control {
+  position: relative;
+}
+
+.width-popover {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  width: 248px;
+  padding: 0.85rem 0.95rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  z-index: 80;
+}
+
+[data-theme="dark"] .width-popover {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+}
+
+.width-popover[hidden] {
+  display: none;
+}
+
+.width-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.width-value {
+  font-family: var(--font-mono);
+  font-size: 0.78125rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.width-slider {
+  width: 100%;
+  margin: 0.25rem 0 0.75rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.width-presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.35rem;
+}
+
+.width-preset-btn {
+  padding: 0.3rem 0.25rem;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.width-preset-btn:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+  background: var(--row-hover);
+}
+
+.width-preset-btn.is-active {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--toc-active-bg);
+  font-weight: 600;
+}
+
 .back-link {
   font-size: 0.875rem;
   color: var(--text-secondary);
@@ -447,9 +597,35 @@ button {
 }
 
 .article-container {
-  max-width: 740px;
+  max-width: var(--content-width, 740px);
   margin: 0 auto;
   padding: 3.5rem 2.25rem 5.5rem;
+}
+
+@media (min-width: 901px) {
+  html.is-ready .sidebar {
+    transition: transform 0.22s ease;
+  }
+
+  html.is-ready .main-content {
+    transition: margin-left 0.22s ease;
+  }
+
+  [data-sidebar="collapsed"] .sidebar {
+    transform: translateX(-100%);
+  }
+
+  [data-sidebar="collapsed"] .main-content {
+    margin-left: 0;
+  }
+
+  [data-sidebar="collapsed"] .sidebar-expand-btn {
+    display: inline-flex;
+  }
+
+  [data-sidebar="collapsed"] .reader-theme-toggle {
+    display: inline-flex;
+  }
 }
 
 /* Article Header */
@@ -798,6 +974,13 @@ button {
    ========================================================================== */
 
 @media (max-width: 900px) {
+  .reader-controls,
+  .sidebar-collapse-btn,
+  .sidebar-expand-btn,
+  .topbar-actions .width-control {
+    display: none !important;
+  }
+
   .mobile-bar {
     position: sticky;
     top: 0;

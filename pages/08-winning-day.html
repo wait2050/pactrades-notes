@@ -6,7 +6,7 @@
   <title>第 08 讲 · 如何让每一天都成为盈利日：顺势与震荡的每日预期管理 — PacTRADES 交易笔记</title>
   <meta name="description" content="拆解趋势环境与震荡环境下的每日价格预期、止盈目标与暂停交易节点，通过区对区剥头皮与区间边界互做实现稳定累积净胜点。">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <script>(function(){try{var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){try{var d=document.documentElement;var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);if(localStorage.getItem('pactrades-sidebar-collapsed')==='1'){d.setAttribute('data-sidebar','collapsed');}var w=localStorage.getItem('pactrades-width');if(w){d.style.setProperty('--content-width',w);}}catch(e){}})();</script>
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body data-slug="08-winning-day">
@@ -26,7 +26,10 @@
 
     <div class="sidebar-actions">
       <a class="back-link" href="../index.html">← 返回目录</a>
-      <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+      <div class="sidebar-action-btns">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+        <button type="button" class="sidebar-collapse-btn" data-sidebar-toggle aria-label="收起侧边栏" aria-expanded="true" title="收起侧边栏 (快捷键 [)">« 收起</button>
+      </div>
     </div>
 
     <nav class="toc" aria-label="本讲目录">
@@ -40,6 +43,31 @@
       </ul>
     </nav>
   </aside>
+
+  <button type="button" class="sidebar-expand-btn" data-sidebar-toggle aria-label="展开侧边栏" aria-expanded="false" title="展开侧边栏 (快捷键 [)">☰ 目录</button>
+
+  <div class="reader-controls">
+    <div class="width-control">
+        <button type="button" class="width-toggle" data-width-toggle aria-label="调整阅读宽度" aria-expanded="false" title="调整阅读宽度">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M3 12h18"/></svg>
+          <span>宽度</span>
+        </button>
+        <div class="width-popover" hidden>
+          <div class="width-popover-head">
+            <span>阅读宽度</span>
+            <span class="width-value">740px</span>
+          </div>
+          <input type="range" class="width-slider" min="560" max="1400" step="20" value="740" aria-label="阅读宽度滑块">
+          <div class="width-presets">
+            <button type="button" class="width-preset-btn" data-width-preset="640px">窄</button>
+            <button type="button" class="width-preset-btn" data-width-preset="740px">默认</button>
+            <button type="button" class="width-preset-btn" data-width-preset="960px">宽</button>
+            <button type="button" class="width-preset-btn" data-width-preset="100%">铺满</button>
+          </div>
+        </div>
+      </div>
+    <button type="button" class="theme-toggle reader-theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </div>
 
   <main class="main-content">
     <article class="article-container">

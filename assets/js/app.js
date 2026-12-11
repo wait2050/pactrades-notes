@@ -285,12 +285,163 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     Desktop Sidebar Collapse / Expand
+     ------------------------------------------------------------------------ */
+  function initSidebarCollapse() {
+    var SIDEBAR_KEY = "pactrades-sidebar-collapsed";
+    var toggles = document.querySelectorAll("[data-sidebar-toggle]");
+    if (!toggles.length) return;
+
+    function isCollapsed() {
+      return root.getAttribute("data-sidebar") === "collapsed";
+    }
+
+    function applyCollapsed(collapsed) {
+      if (collapsed) {
+        root.setAttribute("data-sidebar", "collapsed");
+      } else {
+        root.removeAttribute("data-sidebar");
+      }
+      try {
+        localStorage.setItem(SIDEBAR_KEY, collapsed ? "1" : "0");
+      } catch (_) {}
+
+      toggles.forEach(function (btn) {
+        btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      });
+    }
+
+    applyCollapsed(isCollapsed());
+
+    toggles.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyCollapsed(!isCollapsed());
+      });
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "[" || e.metaKey || e.ctrlKey || e.altKey) return;
+      var tag = (e.target && e.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (e.target && e.target.isContentEditable)) {
+        return;
+      }
+      if (window.innerWidth > 900) {
+        applyCollapsed(!isCollapsed());
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     Customizable Reading Width
+     ------------------------------------------------------------------------ */
+  function initWidthControl() {
+    var WIDTH_KEY = "pactrades-width";
+    var DEFAULT_WIDTH = document.body.getAttribute("data-slug") ? "740px" : "760px";
+    var control = document.querySelector(".width-control");
+    if (!control) return;
+
+    var toggleBtn = control.querySelector("[data-width-toggle]");
+    var popover = control.querySelector(".width-popover");
+    var slider = control.querySelector(".width-slider");
+    var readout = control.querySelector(".width-value");
+    var presets = control.querySelectorAll("[data-width-preset]");
+    if (!toggleBtn || !popover || !slider || !readout) return;
+
+    function getSavedWidth() {
+      try {
+        return localStorage.getItem(WIDTH_KEY) || "";
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function applyWidth(value, persist) {
+      var val = value || DEFAULT_WIDTH;
+      root.style.setProperty("--content-width", val);
+      if (persist) {
+        try {
+          if (val === DEFAULT_WIDTH && !getSavedWidth()) {
+            localStorage.removeItem(WIDTH_KEY);
+          } else {
+            localStorage.setItem(WIDTH_KEY, val);
+          }
+        } catch (_) {}
+      }
+
+      if (val === "100%") {
+        readout.textContent = "铺满";
+        slider.value = slider.max;
+      } else {
+        var num = parseInt(val, 10);
+        if (!isNaN(num)) {
+          readout.textContent = num + "px";
+          slider.value = String(Math.min(Math.max(num, parseInt(slider.min, 10)), parseInt(slider.max, 10)));
+        } else {
+          readout.textContent = val;
+        }
+      }
+
+      presets.forEach(function (btn) {
+        var presetVal = btn.getAttribute("data-width-preset");
+        btn.classList.toggle("is-active", presetVal === val);
+      });
+    }
+
+    function setPopoverOpen(open) {
+      popover.hidden = !open;
+      toggleBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    applyWidth(getSavedWidth() || DEFAULT_WIDTH, false);
+
+    toggleBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setPopoverOpen(popover.hidden);
+    });
+
+    popover.addEventListener("click", function (e) {
+      e.stopPropagation();
+    });
+
+    slider.addEventListener("input", function () {
+      applyWidth(slider.value + "px", true);
+    });
+
+    presets.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyWidth(btn.getAttribute("data-width-preset"), true);
+      });
+    });
+
+    document.addEventListener("click", function () {
+      if (!popover.hidden) {
+        setPopoverOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !popover.hidden) {
+        setPopoverOpen(false);
+      }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initTheme();
+    initSidebarCollapse();
+    initWidthControl();
     initMobileDrawer();
     initScrollSpy();
     initLightbox();
     initSearch();
     initChecklists();
+    if (window.requestAnimationFrame) {
+      window.requestAnimationFrame(function () {
+        root.classList.add("is-ready");
+      });
+    } else {
+      root.classList.add("is-ready");
+    }
   });
 })();
