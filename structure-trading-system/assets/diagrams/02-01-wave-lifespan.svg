@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="单向推动腿的 4–6 波段寿命：黄金第 2 浪与第 3 浪停手红线">
+<defs><marker id="d0201-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0201-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0201-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0201-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0201-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0201-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0201-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">单向推动腿的 4–6 波段寿命：黄金第 2 浪与第 3 浪停手红线</text>
+<rect x="825" y="15" width="111" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="880.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第一卷 · 图 2-1</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="616" y="66" width="318" height="350" rx="9" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="775.0" y="92.0" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 4–6 波段 · 衰竭与猎杀高危区</text>
+<text x="775.0" y="112.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">走完第 3 浪即关闭机械顺势追单！</text>
+<line x1="616.0" y1="66.0" x2="616.0" y2="416.0" stroke="var(--svg-bear, #B8423E)" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="44.0" y1="314.0" x2="210.0" y2="314.0" stroke="var(--svg-muted, #6E7F91)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="46.0" y="308.0" text-anchor="start" fill="var(--svg-muted, #6E7F91)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">打破左侧旧高点</text>
+<polyline points="68.0,384.0 178.0,286.0 228.0,326.0 366.0,206.0 414.0,248.0 548.0,146.0 590.0,178.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="590.0,178.0 676.0,126.0 712.0,152.0 764.0,118.0" fill="none" stroke="var(--svg-gold, #A66E1F)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="764.0,118.0 816.0,214.0 884.0,294.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0201-arr-bear)"/>
+<rect x="218" y="202" width="162" height="134" rx="8" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="69.3" y="345.0" width="117.4" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.1"/>
+<rect x="69.3" y="345.0" width="117.4" height="22.0" rx="5" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))"/>
+<text x="128.0" y="359.9" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 1 浪 · 起源破位</text>
+<text x="128.0" y="380.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.2" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">易二次回测洗保本</text>
+<rect x="230.0" y="172.8" width="136.0" height="22.5" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="230.0" y="172.8" width="136.0" height="22.5" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="298.0" y="188.0" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 2 浪 · 黄金主攻浪</text>
+<text x="298.0" y="352.0" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">资金意图最纯粹 · 性价比最高</text>
+<rect x="418.6" y="115.0" width="130.9" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="418.6" y="115.0" width="130.9" height="22.0" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="484.0" y="129.8" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 3 浪 · 最后安全窗</text>
+<text x="496.0" y="282.0" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">趋势已人尽皆知，保持警觉</text>
+<circle cx="676.0" cy="126.0" r="4" fill="var(--svg-bear, #B8423E)" stroke="var(--svg-bear, #B8423E)" stroke-width="2"/>
+<circle cx="764.0" cy="118.0" r="4" fill="var(--svg-bear, #B8423E)" stroke="var(--svg-bear, #B8423E)" stroke-width="2"/>
+<text x="722.0" y="178.0" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="10.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">净推进距离明显衰减</text>
+<rect x="746.0" y="315.2" width="167.9" height="21.5" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bear, #B8423E)" stroke-width="1.1"/>
+<rect x="746.0" y="315.2" width="167.9" height="21.5" rx="5" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))"/>
+<text x="830.0" y="329.7" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">后知后觉追多者沦为出货对手盘</text>
+</svg>

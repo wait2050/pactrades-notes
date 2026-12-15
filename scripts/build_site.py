@@ -700,6 +700,21 @@ def render_index_page(notes: list[Note]) -> str:
 
     <main>
       <div id="lesson-groups">
+      <section class="lesson-group">
+        <h2 class="group-heading">独立专著 · 完整结构交易体系</h2>
+        <ol class="lesson-list">
+          <li class="lesson-item" data-search="市场结构的秩序与判断 结构交易体系 客观框架 主观判断 六维读盘术 实盘体检卡 90天跃迁 structure-trading-system">
+            <span class="lesson-num">★</span>
+            <div class="lesson-body">
+              <div class="lesson-head">
+                <a class="lesson-link" href="structure-trading-system/index.html">《市场结构的秩序与判断》完整结构交易知识体系（10 篇专著 + 28 幅矢量图解）</a>
+                <span class="lesson-duration">独立站 · 含全书合订 &amp; 实盘体检卡</span>
+              </div>
+              <p class="lesson-summary">从市场拍卖与订单失衡第一性原理出发，以「客观框架为铁轨 × 六维主观判断为方向盘」构建统一自洽的结构交易体系。<a href="structure-trading-system/pages/00-preface.html">从第 00 篇序言开始 →</a> · <a href="structure-trading-system/full-book.html">全书单页合订本 →</a> · <a href="structure-trading-system/pages/09-live-playbook.html">实盘体检卡 →</a></p>
+            </div>
+          </li>
+        </ol>
+      </section>
 {groups_body}
       </div>
       <p class="empty-search" id="empty-search"{empty_hidden}>未找到匹配的课程笔记。</p>

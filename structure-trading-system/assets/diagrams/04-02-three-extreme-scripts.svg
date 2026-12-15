@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="逼近高周期关键极值的三种高频脚本（预判接下来的两步）">
+<defs><marker id="d0402-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0402-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0402-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0402-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0402-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0402-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0402-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="450" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="426" x2="942" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">逼近高周期关键极值的三种高频脚本（预判接下来的两步）</text>
+<rect x="823" y="15" width="113" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="879.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第二卷 · 图 4-2</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="20" y="66" width="298" height="362" rx="9" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" fill-opacity="0.45" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2"/>
+<text x="34" y="90" fill="var(--svg-accent, #1E4E79)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">脚本一 · 提前深折返（约 70%）</text>
+<line x1="38.0" y1="128.0" x2="300.0" y2="128.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="298.0" y="122.0" text-anchor="end" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">高周期目标前高</text>
+<rect x="38" y="266" width="260" height="42" rx="4" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="38" y="266" width="3.5" height="42" rx="1.5" fill="var(--svg-bull, #1C7C63)"/>
+<text x="290.0" y="291.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">下方新鲜买墙</text>
+<polyline points="48.0,310.0 102.0,128.0 138.0,212.0 174.0,150.0 218.0,282.0 286.0,98.0" fill="none" stroke="var(--svg-ink, #121A24)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="174.0,150.0 218.0,282.0" fill="none" stroke="var(--svg-gold, #A66E1F)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.0,282.0 286.0,98.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0402-arr-bull)"/>
+<circle cx="174.0" cy="150.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<text x="174.0" y="140.0" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">差一点未碰先退!</text>
+<rect x="34" y="332" width="270" height="82" rx="6" fill="var(--svg-panel, #F6F8FB)" stroke="var(--svg-border, #CBD6E2)" stroke-width="1.2"/>
+<text x="169.0" y="356.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">顺势单在极值前提前停手</text>
+<text x="169.0" y="378.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">不追最后一棒；待回踩买墙</text>
+<text x="169.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">再接力博弈真正突破新高</text>
+<rect x="331" y="66" width="298" height="362" rx="9" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" fill-opacity="0.45" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2"/>
+<text x="345" y="90" fill="var(--svg-bear, #B8423E)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">脚本二 · 影线刺破收回（约 15%）</text>
+<line x1="349.0" y1="146.0" x2="611.0" y2="146.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="351.0" y="140.0" text-anchor="start" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">高周期前高</text>
+<polyline points="360.0,296.0 424.0,146.0 464.0,232.0 504.0,156.0" fill="none" stroke="var(--svg-ink, #121A24)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="516.0" y1="114.0" x2="516.0" y2="198.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="510.0" y="156.0" width="12.0" height="32.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<polyline points="524.0,188.0 552.0,246.0 572.0,224.0 602.0,310.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0402-arr-bear)"/>
+<circle cx="516.0" cy="114.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<text x="566.0" y="122.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">仅影线刺破</text>
+<text x="566.0" y="138.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="10.2" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">实体收回下方</text>
+<rect x="345" y="332" width="270" height="82" rx="6" fill="var(--svg-panel, #F6F8FB)" stroke="var(--svg-border, #CBD6E2)" stroke-width="1.2"/>
+<text x="480.0" y="356.0" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">事实上的双顶拒绝</text>
+<text x="480.0" y="378.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">预期直接向下反向折返</text>
+<text x="480.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">目标直指区间内部低点</text>
+<rect x="642" y="66" width="298" height="362" rx="9" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" fill-opacity="0.45" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2"/>
+<text x="656" y="90" fill="var(--svg-bull, #1C7C63)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">脚本三 · 实体突破回补（约 15%）</text>
+<line x1="660.0" y1="168.0" x2="922.0" y2="168.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="662.0" y="162.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">实体强势收破前高</text>
+<rect x="660" y="246" width="260" height="42" rx="4" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="660" y="246" width="3.5" height="42" rx="1.5" fill="var(--svg-bull, #1C7C63)"/>
+<text x="912.0" y="271.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">身后未回补发力区</text>
+<polyline points="670.0,294.0 722.0,168.0 756.0,264.0" fill="none" stroke="var(--svg-ink, #121A24)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="784.0" y1="116.0" x2="784.0" y2="218.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="778.0" y="126.0" width="12.0" height="86.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<polyline points="792.0,126.0 826.0,262.0 898.0,106.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0402-arr-bull)"/>
+<circle cx="826.0" cy="262.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<text x="850.0" y="198.0" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">先回补再走</text>
+<rect x="656" y="332" width="270" height="82" rx="6" fill="var(--svg-panel, #F6F8FB)" stroke="var(--svg-border, #CBD6E2)" stroke-width="1.2"/>
+<text x="791.0" y="356.0" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">三大脚本惊人共性：</text>
+<text x="791.0" y="378.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="10.6" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">抵达极值门口大概率都先折返！</text>
+<text x="791.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">拒绝追破位，等回补再优雅上车</text>
+</svg>

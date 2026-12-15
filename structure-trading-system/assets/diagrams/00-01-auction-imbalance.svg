@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="双向拍卖与订单失衡：大资金如何在图表留下脚印">
+<defs><marker id="d0001-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0001-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0001-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0001-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0001-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0001-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0001-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">双向拍卖与订单失衡：大资金如何在图表留下脚印</text>
+<rect x="837" y="15" width="99" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="886.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">导论 · 图 0-1</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="24" y="66" width="300" height="350" rx="9" fill="var(--svg-panel, #F6F8FB)" fill-opacity="0.72" stroke="var(--svg-border, #CBD6E2)" stroke-width="1.2"/>
+<text x="38" y="90" fill="var(--svg-ink, #121A24)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">① 盘口撮合：主动吃单打破平衡</text>
+<rect x="150" y="114" width="78" height="20" rx="3" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" stroke="var(--svg-bear, #B8423E)" stroke-width="0.9"/>
+<text x="38.0" y="128.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">卖四档  100.40</text>
+<text x="234.0" y="128.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">180 手</text>
+<rect x="150" y="140" width="64" height="20" rx="3" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" stroke="var(--svg-bear, #B8423E)" stroke-width="0.9"/>
+<text x="38.0" y="154.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">卖三档  100.30</text>
+<text x="220.0" y="154.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">120 手</text>
+<rect x="150" y="166" width="54" height="20" rx="3" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" stroke="var(--svg-bear, #B8423E)" stroke-width="0.9"/>
+<text x="38.0" y="180.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">卖二档  100.20</text>
+<text x="210.0" y="180.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">95 手</text>
+<rect x="150" y="192" width="46" height="20" rx="3" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))" stroke="var(--svg-bear, #B8423E)" stroke-width="0.9"/>
+<text x="38.0" y="206.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">卖一档  100.10</text>
+<text x="202.0" y="206.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">80 手</text>
+<line x1="38.0" y1="224.0" x2="308.0" y2="224.0" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<rect x="80.6" y="213.2" width="186.8" height="21.5" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="80.6" y="213.2" width="186.8" height="21.5" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="174.0" y="227.7" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">主动买单 10,000 手一口气扫穿卖档</text>
+<rect x="150" y="246" width="110" height="20" rx="3" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="0.9"/>
+<text x="38.0" y="260.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">买一档  100.00</text>
+<text x="156.0" y="260.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">剩余买单</text>
+<rect x="150" y="272" width="132" height="20" rx="3" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="0.9"/>
+<text x="38.0" y="286.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">买二档   99.90</text>
+<text x="156.0" y="286.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">未成交托单</text>
+<rect x="150" y="298" width="96" height="20" rx="3" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="0.9"/>
+<text x="38.0" y="312.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">买三档   99.80</text>
+<text x="156.0" y="312.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">机构成本带</text>
+<line x1="306.0" y1="212.0" x2="306.0" y2="118.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.8" stroke-linecap="round" marker-end="url(#d0001-arr-bull)"/>
+<text x="174.0" y="344.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">上涨并非买家“人数多”，而是主动单</text>
+<text x="174.0" y="364.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">瞬间吞噬上方薄弱被动挂单引发失衡</text>
+<text x="174.0" y="392.0" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">大单拉升太快 → 成本带残留大量未成交限价单</text>
+<line x1="330.0" y1="240.0" x2="358.0" y2="240.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="2.4" stroke-linecap="round" marker-end="url(#d0001-arr-accent)"/>
+<rect x="366" y="66" width="570" height="350" rx="9" fill="var(--svg-panel, #F6F8FB)" fill-opacity="0.72" stroke="var(--svg-border, #CBD6E2)" stroke-width="1.2"/>
+<text x="380" y="90" fill="var(--svg-ink, #121A24)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">② 投射到 K 线图：永恒重复的四步市场呼吸</text>
+<rect x="390" y="286" width="480" height="56" rx="4" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="390" y="286" width="3.5" height="56" rx="1.5" fill="var(--svg-bull, #1C7C63)"/>
+<text x="862.0" y="318.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">未成交订单成本带（后续防守墙）</text>
+<line x1="410.0" y1="296.0" x2="410.0" y2="330.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="404.5" y="304.0" width="11.0" height="10.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="428.0" y1="298.0" x2="428.0" y2="326.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="422.5" y="304.0" width="11.0" height="16.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="446.0" y1="302.0" x2="446.0" y2="334.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="440.5" y="308.0" width="11.0" height="12.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="464.0" y1="300.0" x2="464.0" y2="328.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="458.5" y="308.0" width="11.0" height="14.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="488.0" y1="248.0" x2="488.0" y2="326.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="482.0" y="256.0" width="12.0" height="64.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="510.0" y1="176.0" x2="510.0" y2="262.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="504.0" y="184.0" width="12.0" height="72.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="532.0" y1="146.0" x2="532.0" y2="194.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="526.0" y="154.0" width="12.0" height="30.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="560.0" y1="150.0" x2="560.0" y2="196.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="554.5" y="156.0" width="11.0" height="32.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="582.0" y1="176.0" x2="582.0" y2="224.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="576.5" y="188.0" width="11.0" height="26.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="604.0" y1="206.0" x2="604.0" y2="252.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="598.5" y="214.0" width="11.0" height="28.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="626.0" y1="232.0" x2="626.0" y2="276.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="620.5" y="242.0" width="11.0" height="24.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="648.0" y1="258.0" x2="648.0" y2="308.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="642.5" y="266.0" width="11.0" height="30.0" rx="1.6" fill="var(--svg-bear, #B8423E)" fill-opacity="0.88" stroke="var(--svg-bear, #B8423E)" stroke-width="1"/>
+<line x1="670.0" y1="276.0" x2="670.0" y2="314.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="664.5" y="280.0" width="11.0" height="16.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="696.0" y1="226.0" x2="696.0" y2="288.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="690.0" y="234.0" width="12.0" height="46.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="718.0" y1="182.0" x2="718.0" y2="242.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="712.0" y="190.0" width="12.0" height="44.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="740.0" y1="134.0" x2="740.0" y2="196.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="734.0" y="142.0" width="12.0" height="48.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<line x1="762.0" y1="108.0" x2="762.0" y2="150.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="756.0" y="118.0" width="12.0" height="24.0" rx="1.6" fill="var(--svg-bull, #1C7C63)" fill-opacity="0.88" stroke="var(--svg-bull, #1C7C63)" stroke-width="1"/>
+<rect x="399.3" y="357.0" width="75.4" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.1"/>
+<rect x="399.3" y="357.0" width="75.4" height="22.0" rx="5" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))"/>
+<text x="437.0" y="371.9" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">1. 平衡蓄力</text>
+<rect x="445.1" y="107.0" width="133.7" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="445.1" y="107.0" width="133.7" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="512.0" y="121.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">2. 失衡爆发（别追高）</text>
+<rect x="568.3" y="357.0" width="167.4" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="568.3" y="357.0" width="167.4" height="22.0" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="652.0" y="371.9" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">3. 回踩消化余单（黄金介入）</text>
+<rect x="791.6" y="119.0" width="88.8" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="791.6" y="119.0" width="88.8" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="836.0" y="133.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">4. 顺势再扩张</text>
+<line x1="772.0" y1="132.0" x2="816.0" y2="112.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.2" stroke-linecap="round" marker-end="url(#d0001-arr-bull)"/>
+<text x="650.0" y="400.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">散户在步骤 2 情绪追涨，成熟交易者耐心在步骤 3 站在大资金同侧搭便车</text>
+</svg>

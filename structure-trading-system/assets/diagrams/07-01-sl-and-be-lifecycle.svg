@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="持仓生命周期：拒绝“秒推保本”陷阱，突破压制前高后方移至保本">
+<defs><marker id="d0701-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0701-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0701-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0701-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0701-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0701-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0701-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">持仓生命周期：拒绝“秒推保本”陷阱，突破压制前高后方移至保本</text>
+<rect x="825" y="15" width="111" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="880.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 7-1</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="48" y="286" width="864" height="58" rx="4" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="48" y="286" width="3.5" height="58" rx="1.5" fill="var(--svg-bull, #1C7C63)"/>
+<text x="904.0" y="319.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">高周期新鲜买墙（通常需 2–3 根大 K 线完成换手脱离）</text>
+<line x1="48.0" y1="366.0" x2="912.0" y2="366.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="50.0" y="382.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">原始硬止损（逻辑失效位外侧 · 固定 1R 风险）</text>
+<polyline points="74.0,152.0 146.0,250.0 206.0,332.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.0,332.0 256.0,276.0 308.0,316.0 366.0,224.0 414.0,260.0 542.0,134.0 610.0,172.0 788.0,86.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0701-arr-bull)"/>
+<line x1="200.0" y1="304.0" x2="520.0" y2="304.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="518.0" y="299.0" text-anchor="end" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">开仓成本线（入场价）</text>
+<circle cx="224.0" cy="304.0" r="5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="308.0" cy="316.0" r="6" fill="var(--svg-bear, #B8423E)" stroke="var(--svg-bear, #B8423E)" stroke-width="2"/>
+<rect x="203.3" y="385.1" width="209.4" height="21.8" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bear, #B8423E)" stroke-width="1.1"/>
+<rect x="203.3" y="385.1" width="209.4" height="21.8" rx="5" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))"/>
+<text x="308.0" y="399.8" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="10.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✘ 刚浮盈秒推保本者在此被精准洗掉！</text>
+<line x1="308.0" y1="382.0" x2="308.0" y2="324.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.5" stroke-linecap="round" marker-end="url(#d0701-arr-bear)"/>
+<line x1="136.0" y1="250.0" x2="468.0" y2="250.0" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="138.0" y="243.0" text-anchor="start" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">“制造出入场低点”的压制前高</text>
+<circle cx="354.0" cy="250.0" r="5.5" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<rect x="343.8" y="183.0" width="232.5" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="343.8" y="183.0" width="232.5" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="460.0" y="197.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 正式突破此高 → 此刻方可安全推保本！</text>
+<line x1="412.0" y1="206.0" x2="362.0" y2="244.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.5" stroke-linecap="round" marker-end="url(#d0701-arr-bull)"/>
+<rect x="782.0" y="87.0" width="108.0" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="782.0" y="87.0" width="108.0" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="836.0" y="101.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">稳稳拿到 3R 主升</text>
+</svg>

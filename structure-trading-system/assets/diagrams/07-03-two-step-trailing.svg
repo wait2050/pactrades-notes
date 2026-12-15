@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="两种零歧义动态移损：21 EMA 两步实体确认与滞后一区追踪">
+<defs><marker id="d0703-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0703-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0703-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0703-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0703-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0703-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0703-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="450" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="426" x2="942" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">两种零歧义动态移损：21 EMA 两步实体确认与滞后一区追踪</text>
+<rect x="823" y="15" width="113" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="879.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 7-3</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="24" y="66" width="514" height="362" rx="9" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" fill-opacity="0.45" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2"/>
+<text x="38" y="90" fill="var(--svg-accent, #1E4E79)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方法 A · 21 EMA 两步实体确认移损（绝非碰线即移）</text>
+<path d="M 48 334 C 150 296, 250 250, 344 196 C 414 156, 466 130, 520 112" fill="none" stroke="var(--svg-accent, #1E4E79)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512.0" y="102.0" text-anchor="end" fill="var(--svg-accent, #1E4E79)" font-size="10.8" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">21 EMA</text>
+<polyline points="56.0,344.0 132.0,232.0 182.0,294.0 274.0,174.0 318.0,226.0 404.0,128.0 434.0,146.0 468.0,98.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="468.0,98.0 492.0,134.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="182.0" cy="294.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<rect x="122.3" y="325.4" width="119.4" height="21.2" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="122.3" y="325.4" width="119.4" height="21.2" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="182.0" y="339.6" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">步骤 ① 实体收破均线</text>
+<line x1="124.0" y1="232.0" x2="286.0" y2="232.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="284.0" y="227.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">步骤 ② 回归破前高</text>
+<circle cx="246.0" cy="232.0" r="4.8" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<line x1="176.0" y1="306.0" x2="386.0" y2="306.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="384.0" y="320.0" text-anchor="end" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">→ 此时才将止损移至此处外侧</text>
+<rect x="418" y="90" width="96" height="74" rx="6" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="466.0" y="184.0" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 3–4 浪切逐根 K 线</text>
+<text x="466.0" y="200.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">贴身收割高位利润</text>
+<text x="281.0" y="404.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.6" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">定位边界：21 EMA 只管入场后的持仓移动，绝不拿来找方向或开仓</text>
+<rect x="556" y="66" width="380" height="362" rx="9" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" fill-opacity="0.45" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2"/>
+<text x="570" y="90" fill="var(--svg-bull, #1C7C63)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方法 B · 滞后一道结构防线追踪</text>
+<polyline points="582.0,344.0 648.0,250.0 676.0,284.0 744.0,184.0 774.0,218.0 842.0,124.0 870.0,162.0 916.0,100.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0703-arr-bull)"/>
+<circle cx="676.0" cy="284.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="774.0" cy="218.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="870.0" cy="162.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<line x1="664.0" y1="294.0" x2="916.0" y2="294.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="914.0" y="308.0" text-anchor="end" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">当前止损藏在【前一道】防线外</text>
+<text x="774.0" y="236.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="10" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">最新防线 2（暂不贴靠）</text>
+<text x="676.0" y="266.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="10" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">防线 1</text>
+<rect x="657.3" y="345.2" width="177.4" height="21.6" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="657.3" y="345.2" width="177.4" height="21.6" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="746.0" y="359.7" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.6" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">永远滞后一区 · 给主浪留足呼吸</text>
+<text x="746.0" y="396.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">避免在正常深回调里被提前扫下车</text>
+</svg>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>07 · 持仓管理、出场哲学与风险数学 — 市场结构的秩序与判断</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script>try{var t=localStorage.getItem('sts-theme-v1');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+</head>
+<body data-slug="07-management-and-math">
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" class="icon-btn nav-toggle-btn" id="navToggle" aria-label="切换目录">☰ 目录</button>
+      <a class="brand-link" href="../index.html">
+        <img class="brand-mark" src="../assets/favicon.svg" alt="">
+        <span>市场结构的秩序与判断</span>
+      </a>
+      <span class="topbar-crumb">第三卷 · 临盘执行与系统修炼 · 第 07 篇</span>
+    </div>
+    <div class="topbar-actions">
+      <a class="icon-btn" href="../full-book.html">全书合订</a>
+      <button type="button" class="icon-btn" id="wideToggle">宽屏阅读</button>
+      <button type="button" class="icon-btn" id="themeToggle">☾ 深色夜读</button>
+    </div>
+  </header>
+
+  <div class="book-shell">
+    <aside class="sidebar" aria-label="全书章节导航">
+      <div class="sidebar-group"><div class="sidebar-group-title">导论</div><ul class="sidebar-nav"><li><a href="00-preface.html"><span class="sidebar-num">00</span><span>回到起点：双引擎总纲</span></a></li></ul></div>
+<div class="sidebar-group"><div class="sidebar-group-title">第一卷 · 客观骨架</div><ul class="sidebar-nav"><li><a href="01-structure-and-hierarchy.html"><span class="sidebar-num">01</span><span>市场结构与时空秩序</span></a></li><li><a href="02-wave-lifespan-and-exhaustion.html"><span class="sidebar-num">02</span><span>波段寿命与趋势衰竭</span></a></li><li><a href="03-zones-and-liquidity.html"><span class="sidebar-num">03</span><span>关键位置与流动性力学</span></a></li></ul></div>
+<div class="sidebar-group"><div class="sidebar-group-title">第二卷 · 动态演进与主观判断</div><ul class="sidebar-nav"><li><a href="04-market-states-and-ranges.html"><span class="sidebar-num">04</span><span>动态演进与区间识别</span></a></li><li><a href="05-narrative-and-discretion.html"><span class="sidebar-num">05</span><span>盘面叙事与六维主观判断</span></a></li></ul></div>
+<div class="sidebar-group"><div class="sidebar-group-title">第三卷 · 临盘执行与系统修炼</div><ul class="sidebar-nav"><li><a href="06-entry-mechanics.html"><span class="sidebar-num">06</span><span>出手之道：入场归一脉</span></a></li><li><a href="07-management-and-math.html" class="active"><span class="sidebar-num">07</span><span>持仓管理、出场与数学</span></a></li><li><a href="08-mindset-and-mastery-path.html"><span class="sidebar-num">08</span><span>心智修炼与 90 天跃迁</span></a></li></ul></div>
+<div class="sidebar-group"><div class="sidebar-group-title">附录 · 实战落地</div><ul class="sidebar-nav"><li><a href="09-live-playbook.html"><span class="sidebar-num">09</span><span>一页式实盘决策卡</span></a></li></ul></div>
+    </aside>
+
+    <main class="article-wrap">
+      <article class="article-inner">
+        <header class="chapter-header">
+          <div class="chapter-eyebrow">
+            <span class="chapter-badge">第三卷 · 临盘执行与系统修炼 · 07</span>
+            <span>阅读约 14 分钟 · 配图 3 幅</span>
+          </div>
+          <h1 class="chapter-title">持仓管理、出场哲学与风险数学</h1>
+          <p class="chapter-subtitle">建立以逻辑失效位为核心的止损观，破除“刚浮盈就秒推保本”的胜率杀手，在三套出场哲学中按阶段锁定方案，并用大样本概率数学彻底守住账户底线。</p>
+          <div class="thesis-box">
+            <div class="thesis-label">本章核心命题</div>
+            <p class="thesis-text">选对方向只能决定你能不能活下来，真正拉开账户长期复利差距的是持仓管理与风险数学。把单笔风险锁死在恒定的 1R，管住手不乱推保本，用清晰的出场规则和统计红线把概率稳稳兑现。</p>
+          </div>
+        </header>
+
+        <div class="prose">
+          <h2 id="一-止损的底层真相-逻辑失效位-而不是-我愿意亏多少钱">一、止损的底层真相：逻辑失效位，而不是“我愿意亏多少钱”</h2>
+<p>先纠正一个极其普遍的坏习惯：很多交易者进场后，按照“我这笔单最多只想亏 20 个点”或者“止损窄一点盈亏比看起来高”去拍脑袋放止损。结果大方向完全看对，价格只是正常回踩一下清扫影线，刚好把你那条紧巴巴的止损点掉，随即一路绝尘飞向目标。</p>
+<p><strong>市场根本不在乎你愿意亏多少钱，市场只在乎哪一个价位被打破后，你的开仓逻辑彻底不成立了。</strong></p>
+<ul><li><strong>硬止损的唯一正确位置</strong>：放在本次入场依托的<strong>受保护防线</strong>或<strong>扫荡极值</strong>外侧，再额外留出覆盖点差与轻微毛刺的呼吸空间。价格打到这里，证明你读错了这面墙的防守力量，你<strong>本来就应该爽快认输离场</strong>。</li><li><strong>仓位倒推公式</strong>：永远不要因为止损宽就硬缩小止损，而是<strong>保持每笔交易的总风险金额恒定为 <code>1R</code></strong>（例如账户净值的 0.5%–1%），用公式自动调节手数：</li></ul>
+<pre><code>标准仓位手数 = 单笔固定风险金额 (1R) ÷ (逻辑失效止损距离 × 每点价值)</code></pre>
+<p>止损宽，手数自动变轻；止损窄，手数自动匹配。无论这笔单子止损是 10 点还是 30 点，一旦错了，账户受到的伤害永远是平静的 <code>-1R</code>。</p>
+<hr>
+<h2 id="二-最隐蔽的胜率杀手-刚有浮盈就手痒-秒推保本">二、最隐蔽的胜率杀手：刚有浮盈就手痒“秒推保本”</h2>
+<p>这是无数有基础的交易者最常掉进去、却误以为自己“风控很谨慎”的陷阱。</p>
+<p>刚进场走出 10 个点浮盈，心跳加速，生怕利润飞走，立刻把止损拉到开仓成本价——美其名曰“零风险持仓”。五分钟后，价格轻轻回踩一下关键墙内部测试余单，精准打掉你的保本止损，然后一口气暴涨 4R。一连三次之后，你情绪崩溃，开始报复性追高。</p>
+<p>为什么会这样？回到第 3 章和第 5 章的底层力学：<strong>高周期关键墙的大资金换手，通常需要 2 到 3 根该周期 K 线才能完成真正脱离</strong>（比如 15 分钟买墙，往往要来回测试 30–45 分钟才会彻底远离）。价格在脱离之前，二次回踩甚至轻探 50%–70% 是再正常不过的呼吸动作！</p>
+<div class="callout callout-objective"><div class="callout-title">安全推保本的唯一客观触发线</div><p><strong>在价格真正以有效结构打破“制造出你入场低点的那个前高”（做空则跌破“制造出你入场高点的那个前低”）之前，严禁手痒推保本！</strong></p>
+<p>只有当那个压制你的最近前极值被真正打穿，证明买方/卖方已经正式脱离成本纠缠区、占据主动权，才具备把止损推至保本（或缩窄风险）的资格。在此之前，要么信任你的原始止损，要么干脆别开这笔单。</p></div>
+<figure class="diagram-plate"><div class="diagram-stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="持仓生命周期：拒绝“秒推保本”陷阱，突破压制前高后方移至保本">
+<defs><marker id="d0701-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0701-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0701-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0701-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0701-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0701-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0701-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">持仓生命周期：拒绝“秒推保本”陷阱，突破压制前高后方移至保本</text>
+<rect x="825" y="15" width="111" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="880.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 7-1</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="48" y="286" width="864" height="58" rx="4" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="48" y="286" width="3.5" height="58" rx="1.5" fill="var(--svg-bull, #1C7C63)"/>
+<text x="904.0" y="319.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">高周期新鲜买墙（通常需 2–3 根大 K 线完成换手脱离）</text>
+<line x1="48.0" y1="366.0" x2="912.0" y2="366.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="50.0" y="382.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">原始硬止损（逻辑失效位外侧 · 固定 1R 风险）</text>
+<polyline points="74.0,152.0 146.0,250.0 206.0,332.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="206.0,332.0 256.0,276.0 308.0,316.0 366.0,224.0 414.0,260.0 542.0,134.0 610.0,172.0 788.0,86.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0701-arr-bull)"/>
+<line x1="200.0" y1="304.0" x2="520.0" y2="304.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="518.0" y="299.0" text-anchor="end" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">开仓成本线（入场价）</text>
+<circle cx="224.0" cy="304.0" r="5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="308.0" cy="316.0" r="6" fill="var(--svg-bear, #B8423E)" stroke="var(--svg-bear, #B8423E)" stroke-width="2"/>
+<rect x="203.3" y="385.1" width="209.4" height="21.8" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bear, #B8423E)" stroke-width="1.1"/>
+<rect x="203.3" y="385.1" width="209.4" height="21.8" rx="5" fill="var(--svg-bear-fill, rgba(184,66,62,0.13))"/>
+<text x="308.0" y="399.8" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="10.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✘ 刚浮盈秒推保本者在此被精准洗掉！</text>
+<line x1="308.0" y1="382.0" x2="308.0" y2="324.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.5" stroke-linecap="round" marker-end="url(#d0701-arr-bear)"/>
+<line x1="136.0" y1="250.0" x2="468.0" y2="250.0" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="138.0" y="243.0" text-anchor="start" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">“制造出入场低点”的压制前高</text>
+<circle cx="354.0" cy="250.0" r="5.5" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<rect x="343.8" y="183.0" width="232.5" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="343.8" y="183.0" width="232.5" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="460.0" y="197.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 正式突破此高 → 此刻方可安全推保本！</text>
+<line x1="412.0" y1="206.0" x2="362.0" y2="244.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.5" stroke-linecap="round" marker-end="url(#d0701-arr-bull)"/>
+<rect x="782.0" y="87.0" width="108.0" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="782.0" y="87.0" width="108.0" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="836.0" y="101.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">稳稳拿到 3R 主升</text>
+</svg></div><figcaption class="diagram-footer"><span class="diagram-caption">图 7-1：持仓生命周期——硬止损锁于逻辑失效位外侧、忍耐关键墙 2–3 根 K 线换手呼吸，待突破压制前极值后再安全推保本</span><button type="button" class="diagram-zoom-btn">放大查看</button></figcaption></figure>
+<hr>
+<h2 id="三-三种出场哲学-在下单前锁死-持仓中途绝不混用">三、三种出场哲学：在下单前锁死，持仓中途绝不混用</h2>
+<p>实盘最消耗心力的瞬间，往往不是开仓前，而是<strong>持仓浮盈时</strong>：一会儿怕利润回吐想赶紧平掉，一会儿又怕卖飞想拿个大波段，左右拉扯几回，最后总是平在最差的位置。</p>
+<p>所有成熟的出场方式可以归结为下面<strong>三套互不冲突的哲学</strong>。核心铁律只有一条：<strong>在按下下单键之前，从三套里锁死唯一一套，持仓中途绝不临场改规矩。</strong></p>
+<div class="table-wrap"><table><thead><tr><th>出场方案</th><th>核心执行规则</th><th>最大优势与最适配的阶段/盘面</th></tr></thead><tbody><tr><td><strong>方案一 · 固定盈亏比设好即忘</strong></td><td>例如统一锁定 <strong>固定 1:3</strong>（或起步筑基期用 <strong>固定 1:1 / 1:2</strong>）；挂好止损与止盈后直接离屏，不中途微操，到点自动全平</td><td><strong>摆脱盘中犹豫与“卖飞焦虑”的最强解药</strong>。数学期望极其透明：固定 1:3 配合每日最多 3 单，一天哪怕输两单赢一单（<code>+3R - 2R = +1R</code>）照样日内净赚。<strong>强烈推荐处于模糊期与筑基期的交易者作为唯一默认方案。</strong></td></tr><tr><td><strong>方案二 · 分批落袋 + 保本尾仓</strong></td><td>价格抵达第一安全目标（如 <code>1:1</code>、震荡区间 <code>50%</code> 中轴，或前方第一道未消耗反向墙）时，<strong>先平掉 60%–80% 仓位把利润装进兜里</strong>，剩余小仓位推保本作为“奔跑尾仓”博取远端弱靶点</td><td><strong>兼顾高胜率心理舒适度与大行情弹性</strong>。彻底戒掉“为了等全垒打把丰厚浮盈熬成亏损”的毛病，尤其适合震荡与趋势频繁切换的日内盘面。</td></tr><tr><td><strong>方案三 · 动态追踪止损（吃大波段）</strong></td><td>不设固定天花板，用<strong>滞后一道结构防线</strong>或<strong>21 期收盘指数均线（21 EMA）两步实体确认</strong>一路跟着主浪向上/向下移损，直至趋势衰竭被自然带出</td><td><strong>单笔捕获 5R–10R+ 趋势主升大肉的利器</strong>。但要求极强耐心，必须能平静扛过单边途中的正常回调回吐；适合已用方案一稳定跑通 50 笔以上的进阶者，在单边流畅趋势日启用。</td></tr></tbody></table></div>
+<figure class="diagram-plate"><div class="diagram-stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="三种出场哲学对照：下单前锁死一套，持仓中途严禁来回摇摆">
+<defs><marker id="d0702-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0702-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0702-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0702-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0702-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0702-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0702-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">三种出场哲学对照：下单前锁死一套，持仓中途严禁来回摇摆</text>
+<rect x="823" y="15" width="113" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="879.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 7-2</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="20" y="66" width="298" height="354" rx="9" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" fill-opacity="0.45" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2"/>
+<text x="34" y="90" fill="var(--svg-accent, #1E4E79)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方案一 · 固定盈亏比（如 1:3）</text>
+<line x1="38.0" y1="148.0" x2="300.0" y2="148.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="298.0" y="143.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">固定 3R 自动全平</text>
+<line x1="38.0" y1="296.0" x2="300.0" y2="296.0" stroke="var(--svg-muted, #6E7F91)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="40.0" y="291.0" text-anchor="start" fill="var(--svg-muted, #6E7F91)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">入场成本</text>
+<line x1="38.0" y1="326.0" x2="300.0" y2="326.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="40.0" y="340.0" text-anchor="start" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">硬止损 (-1R)</text>
+<polyline points="54.0,296.0 110.0,216.0 132.0,246.0 190.0,166.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="190.0,166.0 214.0,200.0 272.0,114.0 298.0,158.0" fill="none" stroke="var(--svg-muted, #6E7F91)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="190.0" cy="166.0" r="5.5" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<rect x="78.5" y="357.3" width="181.1" height="21.4" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.1"/>
+<rect x="78.5" y="357.3" width="181.1" height="21.4" rx="5" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))"/>
+<text x="169.0" y="371.6" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="10.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 筑基期首选：彻底消灭盘中内耗</text>
+<text x="169.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.4" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">每日限 3 单，3 胜 1 即净赚 +1R</text>
+<rect x="331" y="66" width="298" height="354" rx="9" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))" fill-opacity="0.45" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2"/>
+<text x="345" y="90" fill="var(--svg-gold, #A66E1F)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方案二 · 分批落袋 + 保本尾仓</text>
+<line x1="349.0" y1="214.0" x2="611.0" y2="214.0" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="351.0" y="209.0" text-anchor="start" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">目标一 (1:1 / 中轴) 平 70%</text>
+<line x1="349.0" y1="118.0" x2="611.0" y2="118.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="351.0" y="113.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">目标二 远端弱靶点平 30%</text>
+<line x1="349.0" y1="296.0" x2="611.0" y2="296.0" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="351.0" y="310.0" text-anchor="start" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">目标一后尾仓推保本</text>
+<polyline points="365.0,296.0 421.0,216.0 443.0,246.0 501.0,166.0 525.0,200.0 583.0,114.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="421.0" cy="216.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<circle cx="583.0" cy="114.0" r="5.5" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<rect x="391.8" y="357.3" width="176.5" height="21.4" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="391.8" y="357.3" width="176.5" height="21.4" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="480.0" y="371.6" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 震荡/日内极佳：落袋兼顾弹性</text>
+<text x="480.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.4" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">绝不让丰厚浮盈倒亏回去</text>
+<rect x="642" y="66" width="298" height="354" rx="9" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" fill-opacity="0.45" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2"/>
+<text x="656" y="90" fill="var(--svg-bull, #1C7C63)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方案三 · 动态追踪（吃大波段）</text>
+<polyline points="676.0,296.0 732.0,216.0 754.0,246.0 812.0,166.0 836.0,200.0 894.0,114.0 920.0,158.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="676.0,326.0 754.0,326.0 754.0,256.0 836.0,256.0 836.0,208.0 920.0,208.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="850.0" y="224.0" text-anchor="middle" fill="var(--svg-bear, #B8423E)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">阶梯上移止损</text>
+<circle cx="920.0" cy="158.0" r="5" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<rect x="693.9" y="357.3" width="194.2" height="21.4" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="693.9" y="357.3" width="194.2" height="21.4" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="791.0" y="371.6" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 趋势进阶：单笔拿 5R–10R+ 大肉</text>
+<text x="791.0" y="398.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.4" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">需能平静扛过中途正常回调回吐</text>
+</svg></div><figcaption class="diagram-footer"><span class="diagram-caption">图 7-2：三种出场哲学在同一段主升浪中的收益落袋节奏与心态波动对比</span><button type="button" class="diagram-zoom-btn">放大查看</button></figcaption></figure>
+<h3 id="方案三的两种零歧义动态移损细则-绝不凭感觉拖止损">方案三的两种零歧义动态移损细则（绝不凭感觉拖止损）</h3>
+<p>如果你进入进阶阶段决定用追踪止损吃趋势主浪，请严格二选一，杜绝“看回调吓得手动乱平”：</p>
+<ol><li><strong>滞后一道结构防线追踪</strong>：多头持仓时，每当价格走出新的实体破位创出新高、确立了一个新的受保护低点后，不要把止损紧贴在最新低点上（极易被洗），而是把止损稳妥移到<strong>上一道已确认受保护低点（滞后一区）</strong>外侧，给主浪留出充足的回踩空间。</li><li><strong>21 期收盘指数均线（21 EMA）两步实体确认移损</strong>：先明确它的定位——<strong>21 EMA 不参与找方向、不参与找入场，只负责入场后的持仓管理</strong>。移损绝不是“K 线一碰到均线就移”，而是必须完成两步确认：</li></ol>
+<ul><li><strong>第一步（穿线确认）</strong>：回调中出现 K 线<strong>实体收盘</strong>跌破 21 EMA（空单则实体收上 21 EMA）；</li><li><strong>第二步（回归破极值）</strong>：价格重新顺原趋势发力，并以<strong>实体收盘再次打破前高/前低</strong>——此时才正式把止损移至刚才那波回踩穿线形成的极值外侧；</li><li><strong>末浪收紧切换</strong>：第 1–2 波段严格按两步法稳稳持有；一旦数清行情已进入第 3–4 波段衰竭期，切换为<strong>逐根 K 线高低点</strong>贴身追踪，把主升利润高效率收割落袋。</li></ul>
+<figure class="diagram-plate"><div class="diagram-stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img" aria-label="两种零歧义动态移损：21 EMA 两步实体确认与滞后一区追踪">
+<defs><marker id="d0703-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0703-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0703-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0703-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0703-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0703-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0703-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="450" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="436" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="426" x2="942" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">两种零歧义动态移损：21 EMA 两步实体确认与滞后一区追踪</text>
+<rect x="823" y="15" width="113" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="879.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 7-3</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="24" y="66" width="514" height="362" rx="9" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" fill-opacity="0.45" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2"/>
+<text x="38" y="90" fill="var(--svg-accent, #1E4E79)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方法 A · 21 EMA 两步实体确认移损（绝非碰线即移）</text>
+<path d="M 48 334 C 150 296, 250 250, 344 196 C 414 156, 466 130, 520 112" fill="none" stroke="var(--svg-accent, #1E4E79)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512.0" y="102.0" text-anchor="end" fill="var(--svg-accent, #1E4E79)" font-size="10.8" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">21 EMA</text>
+<polyline points="56.0,344.0 132.0,232.0 182.0,294.0 274.0,174.0 318.0,226.0 404.0,128.0 434.0,146.0 468.0,98.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="468.0,98.0 492.0,134.0" fill="none" stroke="var(--svg-bear, #B8423E)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="182.0" cy="294.0" r="5" fill="var(--svg-gold, #A66E1F)" stroke="var(--svg-gold, #A66E1F)" stroke-width="2"/>
+<rect x="122.3" y="325.4" width="119.4" height="21.2" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="122.3" y="325.4" width="119.4" height="21.2" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="182.0" y="339.6" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">步骤 ① 实体收破均线</text>
+<line x1="124.0" y1="232.0" x2="286.0" y2="232.0" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="284.0" y="227.0" text-anchor="end" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">步骤 ② 回归破前高</text>
+<circle cx="246.0" cy="232.0" r="4.8" fill="var(--svg-bull, #1C7C63)" stroke="var(--svg-bull, #1C7C63)" stroke-width="2"/>
+<line x1="176.0" y1="306.0" x2="386.0" y2="306.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="384.0" y="320.0" text-anchor="end" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">→ 此时才将止损移至此处外侧</text>
+<rect x="418" y="90" width="96" height="74" rx="6" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="466.0" y="184.0" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="10.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第 3–4 浪切逐根 K 线</text>
+<text x="466.0" y="200.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">贴身收割高位利润</text>
+<text x="281.0" y="404.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.6" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">定位边界：21 EMA 只管入场后的持仓移动，绝不拿来找方向或开仓</text>
+<rect x="556" y="66" width="380" height="362" rx="9" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" fill-opacity="0.45" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2"/>
+<text x="570" y="90" fill="var(--svg-bull, #1C7C63)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">方法 B · 滞后一道结构防线追踪</text>
+<polyline points="582.0,344.0 648.0,250.0 676.0,284.0 744.0,184.0 774.0,218.0 842.0,124.0 870.0,162.0 916.0,100.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0703-arr-bull)"/>
+<circle cx="676.0" cy="284.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="774.0" cy="218.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<circle cx="870.0" cy="162.0" r="4.5" fill="var(--svg-accent, #1E4E79)" stroke="var(--svg-accent, #1E4E79)" stroke-width="2"/>
+<line x1="664.0" y1="294.0" x2="916.0" y2="294.0" stroke="var(--svg-bear, #B8423E)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="914.0" y="308.0" text-anchor="end" fill="var(--svg-bear, #B8423E)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">当前止损藏在【前一道】防线外</text>
+<text x="774.0" y="236.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="10" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">最新防线 2（暂不贴靠）</text>
+<text x="676.0" y="266.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="10" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">防线 1</text>
+<rect x="657.3" y="345.2" width="177.4" height="21.6" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="657.3" y="345.2" width="177.4" height="21.6" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="746.0" y="359.7" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="10.6" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">永远滞后一区 · 给主浪留足呼吸</text>
+<text x="746.0" y="396.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="10.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">避免在正常深回调里被提前扫下车</text>
+</svg></div><figcaption class="diagram-footer"><span class="diagram-caption">图 7-3：两种零歧义动态追踪示范——21 EMA 两步实体确认移损（含第 3–4 浪切逐根 K 线收紧）与滞后一道防线追踪</span><button type="button" class="diagram-zoom-btn">放大查看</button></figcaption></figure>
+<hr>
+<h2 id="四-用数学取代感觉-期望值-最大连亏与个人统计壁垒">四、用数学取代感觉：期望值、最大连亏与个人统计壁垒</h2>
+<p>绝大多数交易者亏钱，是因为他们凭“这一单能不能赢”的情绪做交易，而不是站在<strong>大样本数学期望</strong>的视角经营一门概率生意。</p>
+<h3 id="1-看穿胜率迷思-真正决定赚钱的是数学期望">1. 看穿胜率迷思：真正决定赚钱的是数学期望</h3>
+<pre><code>单笔数学期望 (R) = 胜率 × 平均盈利R − (1 − 胜率) × 1R</code></pre>
+<p>算一笔极其清醒的账：</p>
+<ul><li><strong>40% 胜率 × 固定 1:3 盈亏比</strong>：每做 10 笔，赢 4 笔赚 <code>+12R</code>，亏 6 笔亏 <code>-6R</code>，净赚 <strong><code>+6R</code></strong>（每笔期望 <code>+0.6R</code>）——你哪怕错得比对的还多，照样赚得盆满钵满；</li><li><strong>80% 胜率 × 扛单小赚大亏（赚 0.5R、一扛亏 5R）</strong>：每做 10 笔，赢 8 笔赚 <code>+4R</code>，只要爆 2 笔就亏 <code>-10R</code>，净亏 <strong><code>-6R</code></strong>。</li></ul>
+<p>所以，<strong>永远不要为了提高表面胜率去撤掉硬止损，也不要因为连输两笔就怀疑一套正期望系统失效。</strong> 即便是一套胜率高达 50% 的优秀系统，在 100 笔交易里出现<strong>连续 5 到 6 笔亏损</strong>也是完全正常的数学必然！</p>
+<h3 id="2-用个人样本数据定出-绝不爆仓-的安全手数">2. 用个人样本数据定出“绝不爆仓”的安全手数</h3>
+<p>当你有余力建立自己的统计护城河时，可以针对你最常做的唯一品种、唯一主力时段，围绕一个每天恒定出现的锚点（例如当日开盘价或主力时段开盘价），用极简表格采集 <strong>100 至 500 笔</strong>历史样本的<strong>最大顺向偏移百分比</strong>与<strong>最大逆向偏移百分比</strong>：</p>
+<ul><li>按固定步长（例如每 0.1% 为一档）统计频率分布，你一眼就能看出这个品种每天最常给出的“低垂果实幅度”是多少，彻底告别拍脑袋定止盈；</li><li>把你选定的规则代回历史样本，测出它客观存在的<strong>历史最大连续止损次数</strong>（比如 4 连亏），然后死守这条保命公式：</li></ul>
+<pre><code>单笔固定风险金额 (1R) × 历史最大连续止损次数 ≤ 你的单日（或单阶段）最大可承受亏损红线</code></pre>
+<p>举个例子：如果你的单日/单阶段容忍红线是 4%，系统历史最大连亏测出是 4 次，那么你的单笔风险 <code>1R</code> 就绝对不能超过 <strong>0.5%–0.8%</strong>（给点差和极端连亏留出安全垫）。只要守住这条算术底线，市场永远没有机会把你踢出牌桌。</p>
+<h3 id="3-周度-双标尺-复盘法-一眼照出利润漏在了哪">3. 周度“双标尺”复盘法：一眼照出利润漏在了哪</h3>
+<p>每周收盘后，做一次只需要 20 分钟、却最能让人飞速进步的对比统计：</p>
+<ol><li><strong>标尺 A（系统理论期望）</strong>：遮住情绪，严格按照你的客观框架和规则，把上一周图表纯机械复盘一遍，算出如果零违规执行，上周理论上能赚多少 R（例如 <code>+14R</code>）；</li><li><strong>标尺 B（你的实盘成绩）</strong>：拿出交易软件记录，算出你实际上赚了多少 R（例如 <code>+3R</code> 或 <code>-2R</code>）。</li></ol>
+<p><strong>两者之间的差值（比如 <code>11R</code>），就是你本周付给情绪和坏习惯的“学费”。</strong> 把这笔差值逐笔拆开：几 R 亏在盘中无聊做的 C 级杂牌单？几 R 亏在吃损后上头报复？几 R 亏在早推保本被洗？下周<strong>不改策略、不学新东西，只专心堵住那一个最大的漏水洞！</strong></p>
+<hr>
+<h2 id="五-持仓中的主观判断-何时该动-何时必须把双手绑在背后">五、持仓中的主观判断：何时该动，何时必须把双手绑在背后？</h2>
+<p>持仓阶段是最容易“把情绪伪装成主观判断”的危险地带。这里划出清晰的允许区与禁区：</p>
+<div class="callout callout-subjective"><div class="callout-title">持仓管理中“合法的主观判断” vs “伪装的情绪微操”</div><ul><li><strong>绝对禁止的伪主观</strong>：浮亏时外移止损（“它肯定会弹回来”）、没破前极值就吓得提前平仓（“先落袋这 0.4R 吧”）、刚开仓 3 分钟看一根反色小 K 线就手痒秒推保本。</li><li><strong>真正高级的主观判断</strong>：</li></ul>
+<ol><li><strong>剧本证伪早觉察</strong>：按“扫后底牌一（立刻急转）”进场后，价格不仅迟迟打不出应有的大实体位移，反而连续五六根 K 线死死贴在你的买墙下沿横磨、不断压低反弹高点——这是市场在告诉你“原急转剧本落空，大概率要深扫洗盘”，此时主动提前减损离场或缩窄风险，是保护本金的清醒反应；</li><li><strong>根据市况选配出场方案</strong>：清淡震荡日开盘前就决定用方案二（到区间中轴 50% 先落袋大半），强扩张突破日则果断给方案一（完整 3R）或方案三（动态追踪）留出奔跑空间——<strong>选择在开仓前完成，开仓后交给纪律</strong>。</li></ol></div>
+<section class="dual-lens"><div class="lens-card lens-obj"><div class="lens-header"><span class="lens-title">本章客观框架底线</span><span class="lens-tag">铁轨 · 不可妥协</span></div><ul><li>硬止损必须放在<strong>结构逻辑失效位外侧</strong>，绝不向亏损方向外移；单笔风险锁死为恒定 <code>1R</code>，仓位随止损宽度自动缩放。</li><li>突破“制造出入场极值的前高/前低”之前，<strong>严禁提前推保本</strong>。</li><li>下单前从三套出场方案（固定盈亏比 / 分批加尾仓 / 21 EMA 两步实体确认或滞后一区追踪）中锁死一套；死守 <code>单笔风险 × 历史最大连亏 ≤ 账户红线</code>。</li></ul></div><div class="lens-card lens-sub"><div class="lens-header"><span class="lens-title">本章主观判断切入点</span><span class="lens-tag">方向盘 · 临场读盘</span></div><ul><li>开仓前依据当天市况（震荡日 vs 强扩张日）理性匹配最合适的出场方案，而不是拿同一把尺子硬套所有行情。</li><li>进场后若市场迟迟不走预期位移、反而在关键墙边缘横向粘连压迫（原“立刻急转”底牌证伪），清醒识别风险并果断减损退出。</li><li>每周用“理论期望 R vs 实盘 R”双标尺诚实解剖自己的执行缺口，每次只集中修补一个最大习惯漏洞。</li></ul></div></section>
+        </div>
+
+        <nav class="chapter-pager" aria-label="章节翻页">
+          <a class="pager-link pager-prev" href="06-entry-mechanics.html"><span class="pager-dir">← 上一篇 · 06</span><span class="pager-title">出手之道：入场归一脉</span></a>
+          <a class="pager-link pager-next" href="08-mindset-and-mastery-path.html"><span class="pager-dir">下一篇 · 08 →</span><span class="pager-title">心智修炼与 90 天跃迁</span></a>
+        </nav>
+      </article>
+    </main>
+
+    <aside class="page-toc" aria-label="本页目录">
+      <div class="page-toc-title">本页脉络</div>
+      <ul class="page-toc-list"><li class="toc-h2"><a href="#一-止损的底层真相-逻辑失效位-而不是-我愿意亏多少钱">一、止损的底层真相：逻辑失效位，而不是“我愿意亏多少钱”</a></li><li class="toc-h2"><a href="#二-最隐蔽的胜率杀手-刚有浮盈就手痒-秒推保本">二、最隐蔽的胜率杀手：刚有浮盈就手痒“秒推保本”</a></li><li class="toc-h2"><a href="#三-三种出场哲学-在下单前锁死-持仓中途绝不混用">三、三种出场哲学：在下单前锁死，持仓中途绝不混用</a></li><li class="toc-h3"><a href="#方案三的两种零歧义动态移损细则-绝不凭感觉拖止损">方案三的两种零歧义动态移损细则（绝不凭感觉拖止损）</a></li><li class="toc-h2"><a href="#四-用数学取代感觉-期望值-最大连亏与个人统计壁垒">四、用数学取代感觉：期望值、最大连亏与个人统计壁垒</a></li><li class="toc-h3"><a href="#1-看穿胜率迷思-真正决定赚钱的是数学期望">1. 看穿胜率迷思：真正决定赚钱的是数学期望</a></li><li class="toc-h3"><a href="#2-用个人样本数据定出-绝不爆仓-的安全手数">2. 用个人样本数据定出“绝不爆仓”的安全手数</a></li><li class="toc-h3"><a href="#3-周度-双标尺-复盘法-一眼照出利润漏在了哪">3. 周度“双标尺”复盘法：一眼照出利润漏在了哪</a></li><li class="toc-h2"><a href="#五-持仓中的主观判断-何时该动-何时必须把双手绑在背后">五、持仓中的主观判断：何时该动，何时必须把双手绑在背后？</a></li></ul>
+    </aside>
+  </div>
+
+  <div class="lightbox" id="diagramLightbox" role="dialog" aria-modal="true" aria-label="图解放大视图">
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <span class="lightbox-title" id="lightboxTitle">矢量图解</span>
+        <button type="button" class="lightbox-close" id="lightboxClose">关闭 (Esc)</button>
+      </div>
+      <div class="lightbox-body" id="lightboxBody"></div>
+    </div>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

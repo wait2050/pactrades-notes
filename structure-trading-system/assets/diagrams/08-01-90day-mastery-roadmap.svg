@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="90 天三阶段跃迁路径：从“客观铁轨筑基”平滑走向“主观融合”">
+<defs><marker id="d0801-arr-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-ink, #121A24)"/></marker><marker id="d0801-arr-soft" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-soft, #475569)"/></marker><marker id="d0801-arr-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-muted, #6E7F91)"/></marker><marker id="d0801-arr-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-accent, #1E4E79)"/></marker><marker id="d0801-arr-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bull, #1C7C63)"/></marker><marker id="d0801-arr-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-bear, #B8423E)"/></marker><marker id="d0801-arr-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5z" fill="var(--svg-gold, #A66E1F)"/></marker></defs>
+<rect x="0" y="0" width="960" height="440" rx="10" fill="var(--svg-bg, #FFFFFF)"/>
+<line x1="48" y1="54" x2="48" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="96" y1="54" x2="96" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="144" y1="54" x2="144" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="192" y1="54" x2="192" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="240" y1="54" x2="240" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="288" y1="54" x2="288" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="336" y1="54" x2="336" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="384" y1="54" x2="384" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="432" y1="54" x2="432" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="480" y1="54" x2="480" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="528" y1="54" x2="528" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="576" y1="54" x2="576" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="624" y1="54" x2="624" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="672" y1="54" x2="672" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="720" y1="54" x2="720" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="768" y1="54" x2="768" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="816" y1="54" x2="816" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="864" y1="54" x2="864" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="912" y1="54" x2="912" y2="426" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="74" x2="942" y2="74" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="118" x2="942" y2="118" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="162" x2="942" y2="162" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="206" x2="942" y2="206" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="250" x2="942" y2="250" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="294" x2="942" y2="294" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="338" x2="942" y2="338" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<line x1="18" y1="382" x2="942" y2="382" stroke="var(--svg-grid, #E4EBF2)" stroke-width="1"/>
+<text x="24" y="33" fill="var(--svg-ink, #121A24)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">90 天三阶段跃迁路径：从“客观铁轨筑基”平滑走向“主观融合”</text>
+<rect x="825" y="15" width="111" height="24" rx="6" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<text x="880.5" y="31" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三卷 · 图 8-1</text>
+<line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #CBD6E2)" stroke-width="1"/>
+<rect x="28" y="178" width="282" height="234" rx="9" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))" fill-opacity="0.45" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.2"/>
+<rect x="98.3" y="191.0" width="141.4" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-accent, #1E4E79)" stroke-width="1.1"/>
+<rect x="98.3" y="191.0" width="141.4" height="22.0" rx="5" fill="var(--svg-accent-fill, rgba(30,78,121,0.11))"/>
+<text x="169.0" y="205.8" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第一阶段 · 第 1–30 天</text>
+<text x="169.0" y="232.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="13.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">立铁轨：纯客观筑基</text>
+<line x1="44.0" y1="244.0" x2="294.0" y2="244.0" stroke="var(--svg-border, #CBD6E2)" stroke-width="1" stroke-linecap="round"/>
+<text x="44.0" y="268.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 策略冻结：锁死唯一周期与主动作</text>
+<text x="44.0" y="298.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 固定盈亏比出场 + 每日上限 3 单</text>
+<text x="44.0" y="328.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 暂时封存临盘主观裁量权</text>
+<text x="44.0" y="358.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 每日 10 分钟裸图“价格发现”</text>
+<text x="44.0" y="388.0" text-anchor="start" fill="var(--svg-accent, #1E4E79)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 过关：30 笔合规率 ≥ 90%</text>
+<rect x="339" y="128" width="282" height="284" rx="9" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))" fill-opacity="0.45" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.2"/>
+<rect x="406.1" y="141.0" width="147.8" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-gold, #A66E1F)" stroke-width="1.1"/>
+<rect x="406.1" y="141.0" width="147.8" height="22.0" rx="5" fill="var(--svg-gold-fill, rgba(166,110,31,0.14))"/>
+<text x="480.0" y="155.8" text-anchor="middle" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第二阶段 · 第 31–60 天</text>
+<text x="480.0" y="182.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="13.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">养盘感：影子主观打分</text>
+<line x1="355.0" y1="194.0" x2="605.0" y2="194.0" stroke="var(--svg-border, #CBD6E2)" stroke-width="1" stroke-linecap="round"/>
+<text x="355.0" y="218.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 实盘仍严格按客观铁轨进出</text>
+<text x="355.0" y="248.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 每笔下单前强制打 0–6 分主观分</text>
+<text x="355.0" y="278.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 记录一句当下抵达力道/诱饵观察</text>
+<text x="355.0" y="308.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 完成 150 笔“何时绝不做”回测</text>
+<text x="355.0" y="338.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 统计 5–6 分 vs 0–2 分胜率落差</text>
+<text x="355.0" y="368.0" text-anchor="start" fill="var(--svg-gold, #A66E1F)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 过关：个人数据亲证标尺有效</text>
+<rect x="650" y="76" width="282" height="336" rx="9" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))" fill-opacity="0.45" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.2"/>
+<rect x="717.1" y="89.0" width="147.8" height="22.0" rx="5" fill="var(--svg-bg, #FFFFFF)" stroke="var(--svg-bull, #1C7C63)" stroke-width="1.1"/>
+<rect x="717.1" y="89.0" width="147.8" height="22.0" rx="5" fill="var(--svg-bull-fill, rgba(28,124,99,0.14))"/>
+<text x="791.0" y="103.8" text-anchor="middle" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">第三阶段 · 第 61–90 天</text>
+<text x="791.0" y="130.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="13.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">融一体：框架 × 主观放权</text>
+<line x1="666.0" y1="142.0" x2="916.0" y2="142.0" stroke="var(--svg-border, #CBD6E2)" stroke-width="1" stroke-linecap="round"/>
+<text x="666.0" y="166.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 客观铁轨与红线继续 100% 锁死</text>
+<text x="666.0" y="196.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 主观正式获得“C 级局否决权”</text>
+<text x="666.0" y="226.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 主动过滤弱势浅区与首次假毛刺</text>
+<text x="666.0" y="256.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• B 级局强制等二次确认或降目标</text>
+<text x="666.0" y="286.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• A+ 一眼清晰局搭配分批或动态追踪</text>
+<text x="666.0" y="316.0" text-anchor="start" fill="var(--svg-soft, #475569)" font-size="11" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 每周双标尺校准持续堵漏</text>
+<text x="666.0" y="346.0" text-anchor="start" fill="var(--svg-bull, #1C7C63)" font-size="11" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">✔ 境界：有轨可循，游刃有余</text>
+<polyline points="312.0,236.0 336.0,210.0" fill="none" stroke="var(--svg-gold, #A66E1F)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0801-arr-gold)"/>
+<polyline points="623.0,186.0 647.0,160.0" fill="none" stroke="var(--svg-bull, #1C7C63)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#d0801-arr-bull)"/>
+<text x="170.0" y="104.0" text-anchor="middle" fill="var(--svg-ink, #121A24)" font-size="13" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">先打分、后放权：</text>
+<text x="170.0" y="126.0" text-anchor="middle" fill="var(--svg-soft, #475569)" font-size="11.5" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">让自己的真实统计结果</text>
+<text x="170.0" y="146.0" text-anchor="middle" fill="var(--svg-accent, #1E4E79)" font-size="11.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">给主观判断签发上岗证</text>
+</svg>
