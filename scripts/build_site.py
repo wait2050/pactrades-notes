@@ -26,8 +26,9 @@ SITE_SUBTITLE = "市场结构 · 供需区域 · 叙事与执行"
 SITE_INTRO = (
     "系统化整理 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 模型、DTFX 核心模型拆解、"
     "15 集 NQ 盘中实战复盘（含 NFP、FOMC、Seek & Destroy 等场景）、2 集 CYOE 数据与系统构建教程、"
-    "HigherLowsTrader 配套基础课（8 集）、Photon Trading 配套基础课（8 集）以及 Strange Labs 加强版三段论趋势延续模型，"
-    "共收录 46 部视频精讲与 1 篇全系列串通总览（全站 47 页）。每讲均按原片逻辑提炼机械规则、常见误区与实操复盘清单。"
+    "HigherLowsTrader 配套基础课（8 集）、Photon Trading 配套基础课（8 集）、Strange Labs 加强版三段论趋势延续模型，"
+    "以及 Thomas Wade 价格行为新手系统课核心精讲（14 集，配 125 张 1080p 原片图表截图），"
+    "共收录 60 部视频精讲与 1 篇全系列串通总览（全站 61 页）。每讲均按原片逻辑提炼机械规则、常见误区与实操复盘清单。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {
@@ -39,6 +40,11 @@ GROUP_DISPLAY_MAP: dict[str, str] = {
     "HigherLowsTrader 配套基础课": "HigherLowsTrader 配套基础课（8 集）",
     "Photon Trading 配套基础课": "Photon Trading 配套基础课（8 集）",
     "Strange Labs 拓展模型": "Strange Labs · DTFX 衍生策略",
+    "Thomas Wade 第一阶段：核心框架与底层规则": "Thomas Wade 第一阶段 · 核心框架与底层规则（3 讲）",
+    "Thomas Wade 第二阶段：“数腿”与核心入场模型": "Thomas Wade 第二阶段 · “数腿”与核心入场模型（3 讲）",
+    "Thomas Wade 第三阶段：市场结构专项": "Thomas Wade 第三阶段 · 市场结构专项：趋势线、震荡与反转（4 讲）",
+    "Thomas Wade 第四阶段：陷阱、资金管理与全套串联": "Thomas Wade 第四阶段 · 陷阱识别、资金管理与全套规则串联（3 讲）",
+    "Thomas Wade 补充：图表与周期选择": "Thomas Wade 补充 · 图表与周期选择（1 讲）",
 }
 
 THEME_INIT_SCRIPT = (
@@ -690,7 +696,7 @@ def render_index_page(notes: list[Note]) -> str:
           type="search"
           id="lesson-search"
           class="search-input"
-          placeholder="搜索课程编号、标题或关键词（例如：市场结构、供需区、SBS、NFP、CYOE）…"
+          placeholder="搜索课程编号、标题或关键词（例如：市场结构、供需区、SBS、两段式回调、21 EMA、Thomas Wade）…"
           aria-label="搜索课程"
           autocomplete="off"
         >

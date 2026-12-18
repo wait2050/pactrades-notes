@@ -3,16 +3,16 @@ num: "00"
 slug: "00-overview"
 group: "体系总览"
 title: "全系列串通总览：从九讲核心骨架、SBS 模型到 NQ 实战演进与 CYOE 数据系统"
-en_title: "Series Roadmap & System Synthesis (Episodes 01–46)"
-channel: "PacTRADES, Stoic Trader, HigherLowsTrader, Photon Trading & Strange Labs"
+en_title: "Series Roadmap & System Synthesis (Episodes 01–60)"
+channel: "PacTRADES, Stoic Trader, HigherLowsTrader, Photon Trading, Strange Labs & Thomas Wade"
 video_id: ""
-duration: "共 46 集 · 约 19 小时 46 分+"
-summary: "全面贯通 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 六步模型、DTFX 入场模型拆解、15 集 NQ 实盘复盘、CYOE 数据统计工程、HigherLowsTrader 配套基础课（8 集）、Photon Trading 配套基础课（8 集）与 Strange Labs 加强版三段论（PO3）趋势延续模型，构建从多周期机械结构到定量风控与实盘执行心智的完整交易闭环。"
+duration: "共 60 集 · 约 25 小时 03 分+"
+summary: "全面贯通 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 六步模型、DTFX 入场模型拆解、15 集 NQ 实盘复盘、CYOE 数据统计工程、HigherLowsTrader 配套基础课（8 集）、Photon Trading 配套基础课（8 集）、Strange Labs 加强版三段论（PO3）趋势延续模型，以及 Thomas Wade 裸 K 价格行为核心系统课（14 集、逾 20 万字超详尽图解），构建从多周期结构到单图两段式回调与定量风控的完整交易闭环。"
 ---
 
 ## 一、体系总览与核心思想
 
-整套学习笔记共收录 **46 集系统课程与实战复盘**（其中标注时长的 45 集总计约 **19 小时 46 分**），完整呈现了一条从“纯价格行为机械规则”走向“实盘框架减法升级”、再辅以“双频道底层机制补强”与“大样本统计学风控系统”的进阶路径：
+整套学习笔记共收录 **60 集系统课程与实战复盘**（总计约 **25 小时 03 分+**），完整呈现了一条从“纯价格行为机械规则”走向“实盘框架减法升级”、再辅以“多频道底层机制补强”、“大样本统计学风控”与“PATs 单图两段式回调完整体系”的进阶路径：
 
 1. **PacTRADES 核心九讲（第 01 至 09 讲）**：奠定全部底层语言——严格依赖 K 线实体收盘确认结构、嵌套区域定位、**50%** 回补准则、三大价格模型预期、震荡识别、三大入场模型与滞后一区交易管理。
 2. **Stoic Trader 完整策略、SBS 与 DTFX 模型（第 10 至 11 讲、第 29 讲）**：补充盘整/扩张二分法、Dexter 标准差投影、**摆动突破序列（SBS）六步模型**，以及前学员拆解的 Dave（DTFX）区间顶底、扫点吸筹与 **50%/61.8%** 供需区入场逻辑。
@@ -21,10 +21,11 @@ summary: "全面贯通 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS
 5. **HigherLowsTrader 配套基础课（第 30 至 37 讲）**：由 Paul（HigherLowsTrader）系统补全 PacTRADES 同源社区的底层交易哲学——从订单簿（DOM）撮合机制、多周期保护高低点与盘面叙事推导出发，拆解“切勿嫁给叙事”的条件反应心法、扫流动性后的三大价格预期、趋势奔跑单追踪止损，以及 **500 笔回测 + 恶魔探测器（Demon Finder）** 复盘日志体系。
 6. **Photon Trading 配套基础课（第 38 至 45 讲）**：由 Matt Donlevey 讲授全机械化 SMC 框架，也是 PacTRADES 第 24 课直接引用的核心参考体系——覆盖单周期双轨结构、三周期嵌套、**摆动—内部—分形三层结构与 iBOS 法则**、**四象限机械速查表（Phase A/B/C/D）**、溢折价 50% 均衡点定价、机构供需区八大过滤标准、诱导与高低阻力流动性（HRL/LRL），以及从空白日线图到固定 **5R** 止盈的每日工作流。
 7. **Strange Labs 加强版三段论趋势延续模型（第 46 讲）**：由 Strange Labs（@fx_Stranger1912）讲授的个人高频高胜率趋势延续策略，将三段论（PO3）与 **DTFX** 市场结构及微观规则相融合——专门收割苦等大周期反转期间错失的顺势延续波段，依靠**大周期 POI 翻转/旧极值失败确认背景 + 中周期未缓解区 + 小周期盘整堆积与假结构突破扫损直入 + 反向未缓解区 TP1 保盈**，辅以大周期停手、**4 至 6 波**计数与高一级周期有效回调三大过滤条件，在任意时间周期组合上实现高胜率稳定复制。
+8. **Thomas Wade 价格行为系统课核心精讲（第 47 至 60 讲）**：精选 Thomas Wade 官方 56 期新手系统课中最核心的 **14 期主干课程**（约 **5 小时 17 分**），专为“不看视频、仅靠文字与 **125 张 1080p 原片图表截图**即可完整掌握”而按教科书级深度编写（累计逾 **20.7 万汉字**）。以单张 **2000-Tick 图 + 21 EMA** 为核心武器，系统覆盖 6 步看盘法、5 条价格行为铁律、K 线四级信号评分（Tier I–IV）、零歧义机械“数腿/数入场”（1E/2E/F2E）、两段式回调王牌模型、趋势线与通道过冲、震荡区间假突破、三大反转铁律、机构陷阱猎杀、剥头皮 **1:1** + Runner 资金管理、双交易日全盘串联复盘以及跨品种 Tick 图五步校准法。
 
-如果把整套方法论看作一台逐步进化的决策引擎，七大模块彼此咬合、相互印证：
+如果把整套方法论看作一台逐步进化的决策引擎，八大模块彼此咬合、相互印证：
 
-> 核心九讲建立结构与区域标尺（01–09） → Stoic / DTFX 对齐分形反转与固定三单纪律（10–11、29） → NQ 15 集复盘完成三周期与 1 比 3 减法升级（12–26） → CYOE 用大样本数据桶定量校准参数（27–28） → HigherLowsTrader 补齐叙事推演、三大预期与执行心智（30–37） → Photon 深化三层结构、四象限过滤、溢折价与流动性机械闭环（38–45） → Strange Labs 加强版 PO3 强化顺势延续收割与三重过滤（46）。
+> 核心九讲建立结构与区域标尺（01–09） → Stoic / DTFX 对齐分形反转与固定三单纪律（10–11、29） → NQ 15 集复盘完成三周期与 1 比 3 减法升级（12–26） → CYOE 用大样本数据桶定量校准参数（27–28） → HigherLowsTrader 补齐叙事推演、三大预期与执行心智（30–37） → Photon 深化三层结构、四象限过滤、溢折价与流动性机械闭环（38–45） → Strange Labs 加强版 PO3 强化顺势延续收割（46） → Thomas Wade PATs 单图价格行为体系打通 K 线微操、两段式回调、通道动能与受困散户陷阱猎杀（47–60）。
 
 ## 二、PacTRADES 核心九讲：自上而下机械交易流水线（第 01–09 讲）
 
@@ -90,7 +91,17 @@ Photon Trading（Matt Donlevey）的 8 集核心基础课（总时长约 **4 小
 - **四象限评级与跨周期溢折价过滤（[第 41 讲](41-photon-four-phase-cheatsheet.html)、[第 42 讲](42-photon-premium-vs-discount.html)）**：以中周期 **顺/逆摆动 × 顺/逆内部** 将市场机械划分为 **Phase A / B / C / D** 四阶段，明确各阶段顺逆势确认门槛并直接剔除双逆摸顶抄底的 Phase D；再叠加 **0 / 0.5 / 1** 斐波那契 50% 均衡点（EQ）跨周期定价，只在折价区买、溢价区卖，精准剔除低性价比 POI。
 - **机构供需、流动性机械模型与固定 R 每日实战（[第 43 讲](43-photon-institutional-supply-demand.html)、[第 44 讲](44-photon-master-liquidity-concepts.html)、[第 45 讲](45-photon-daily-workflow-risk-management.html)）**：提炼四步供需循环与筛选真正机构供需区的 **八大硬核标准**；将流动性机械拆解为 **过去看扫荡区（Sweep Zones）+ 未来看 POI 前诱导（左/右诱导与无诱导陷阱）+ 三类入场模型 + 高低阻力流动性（HRL/LRL）**；最终在空白日线图出发的 **Daily → 4H → M15 → M5/M1** 实战课中，用同一时段 **-1R 零干预止损后翻偏拿下 +4.9R（净赚 +3.9R）** 印证客观翻偏与固定 **5R** 风控哲学。
 
-## 八、全系列 46 集索引总表（第 01–46 讲）
+## 八、Thomas Wade 价格行为系统课：单图两段式回调与裸 K 精讲（第 47–60 讲）
+
+Thomas Wade 传承并精炼了经典的 **PATs（Price Action Trading System / Al Brooks 一脉）** 单图裸 K 交易体系。这 14 期核心主干课（分为四大阶段与图表周期补充课，配 **125 张 1080p 原片图表与幻灯片截图**）既可独立作为完整的日内剥头皮与波段系统使用，又能与前面 PacTRADES / SMC 体系的供需区、流动性扫荡逻辑完美互证：
+
+- **第一阶段：核心框架与底层规则（[第 47 讲](47-tw-beginners-guide.html)、[第 48 讲](48-tw-five-price-action-rules.html)、[第 49 讲](49-tw-master-candlestick-patterns.html)）**：建立 6 步盘面过滤流与 100 笔模拟交易计划；吃透五大底层铁律（趋势线破后测极值、两段式回调、21 EMA 磁吸、震荡边缘高抛低吸、支撑阻力转换）；精通单 K 线 **Tier I–IV 四级评分体系**与双 K 匹配高低点/反转组合。
+- **第二阶段：“数腿”与核心入场模型（[第 50 讲](50-tw-how-to-count-entries.html)、[第 51 讲](51-tw-only-price-action-setup.html)、[第 52 讲](52-tw-two-legged-pullback-master.html)）**：掌握零歧义机械“数入场”算法（新高/新低清零重置、**1EL/2EL** 与 **1ES/2ES** 精确计数），透视两段式回调洗盘与机构推力的心理逻辑，并通过 10 组真实图表案例拆解顺势二次入场与关键入场点（KEP）共振规则。
+- **第三阶段：市场结构专项：趋势线、震荡与反转（[第 53 讲](53-tw-how-to-find-trendlines.html)、[第 54 讲](54-tw-trendline-momentum-change.html)、[第 55 讲](55-tw-trading-ranges-step-by-step.html)、[第 56 讲](56-tw-how-to-trade-reversals.html)）**：掌握 2 点假设 + 3 点确认与对侧平行通道复制、**通道过冲（Overshoot）**引发的动能衰竭预警、震荡区间“禁中轴、狙击假突破反向”分步指南，以及用“破线测极值 + 二次失败尝试（F2E）+ 21 EMA 垫脚石”彻底告别盲目摸顶抄底的三大反转铁律。
+- **第四阶段：陷阱识别、资金管理与全套串联（[第 57 讲](57-tw-spot-traps.html)、[第 58 讲](58-tw-scalping-money-management.html)、[第 59 讲](59-tw-market-rules-full-review.html)）**：拆解震荡市规则优先级与 **A+ 级 F2EL 陷阱猎杀**；量化单日熔断、**1:1 剥头皮盈亏比跃迁**、ATR 动态目标、Runner 留仓推保本与限价单进阶执行；最后在 36 分钟总纲与**两个完整真实交易日全盘复盘**中将全部规则与三大刚性订单铁律融会贯通。
+- **补充：图表与周期选择（[第 60 讲](60-tw-best-chart-for-trading.html)）**：深度剖析 Tick 图相对时间图的降噪优势，给出适用于 ES、MES、NQ、MNQ、原油 CL、黄金 GC 及股汇加密全品种的 **五步 Tick 周期校准法**。
+
+## 九、全系列 60 集索引总表（第 01–60 讲）
 
 | 集数 | 所属分组 | 课程主题与链接 | 核心解决的问题 | 关键机械规则与阈值 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -140,8 +151,22 @@ Photon Trading（Matt Donlevey）的 8 集核心基础课（总时长约 **4 小
 | 44 | Photon | [流动性机械战法全解析](44-photon-master-liquidity-concepts.html) | 用诱导与扫荡区取代玄学画线 | 扫荡区、POI 前左/右诱导陷阱、三类入场模型与 **HRL/LRL** |
 | 45 | Photon | [每日实战全流程与固定 R 风控](45-photon-daily-workflow-risk-management.html) | 串联 Daily 至 M1 的每日机械工作流 | 空白图自上而下拆解、-1R 后客观翻偏拿下 **+4.9R**、**5R** 上限 |
 | 46 | Strange Labs | [加强版三段论（PO3）趋势延续模型](46-strange-labs-po3-continuation.html) | 抓顺势趋势延续波段并兼顾高胜率 | 未缓解大区 + 流动性扫损直入、A/B/C 三周期、反向区 **1:1** 止盈与三大过滤 |
+| 47 | Thomas Wade 一 | [价格行为交易终极入门指南](47-tw-beginners-guide.html) | 摆脱指标陷阱，建立 6 步看盘与交易计划 | 裸 K 四大优势、6 步决策流、跨周期推演与 **100 笔** 模拟验证 |
+| 48 | Thomas Wade 一 | [每位交易者必懂的 5 条价格行为铁律](48-tw-five-price-action-rules.html) | 建立趋势线、两段回调、均线与震荡底层规律 | 破线测新极值、两段式回调、**21 EMA** 磁吸、震荡边缘与 S/R 铁律 |
+| 49 | Thomas Wade 一 | [精通 K 线形态与信号 K 线评级](49-tw-master-candlestick-patterns.html) | 精准区分优质与劣质信号 K 线及双 K 组合 | **Tier I–IV** 四级评分、内外包线、十字星过滤与双 K 匹配反转 |
+| 50 | Thomas Wade 二 | [市场规则精讲：如何精准“数入场”](50-tw-how-to-count-entries.html) | 零歧义掌握 PATs 机械数腿与重置计数 | 新高/新低清零重置、**1EL/2EL** 与 **1ES/2ES** 计数算法与边缘特例 |
+| 51 | Thomas Wade 二 | [交易者唯一需要掌握的核心价格行为模型](51-tw-only-price-action-setup.html) | 吃透两段式回调背后机构与散户博弈逻辑 | 顺势方向 + **关键入场点（KEP）** 双重过滤下的高胜率二次入场 |
+| 52 | Thomas Wade 二 | [两段式回调王牌入场模型精讲](52-tw-two-legged-pullback-master.html) | 10 组实盘图表拆解 2E 与 F2E 出手与跳过 | 21 EMA / 趋势线共振 **2EL/2ES**、陷阱转换 **F2E** 与拥挤区避险 |
+| 53 | Thomas Wade 三 | [如何精准寻找并动态调整趋势线与通道](53-tw-how-to-find-trendlines.html) | 告别主观画线，掌握盘中动态通道修正 | 2 点假设 + 3 点确认、对侧平行复制、紧窄切宽幅与强趋势 **21 EMA** 法则 |
+| 54 | Thomas Wade 三 | [趋势线精通与动能转换识别](54-tw-trendline-momentum-change.html) | 借通道过冲与斜率变化提前预警趋势衰竭 | **通道过冲（Overshoot）**、加速/走平识别与 12 处实盘动能拐点 |
+| 55 | Thomas Wade 三 | [简单却极其高效的震荡区间交易分步指南](55-tw-trading-ranges-step-by-step.html) | 早期识别震荡，精准狙击区间边界假突破 | **21 EMA** 走平识别、死禁中轴、高低边界 **假突破反向（FBO）** |
+| 56 | Thomas Wade 三 | [如何精准交易趋势反转](56-tw-how-to-trade-reversals.html) | 杜绝过早摸顶抄底，机械捕捉趋势真反转 | 破线测极值 + **F2E** 二次失败尝试 + **21 EMA 垫脚石** 三层分区 |
+| 57 | Thomas Wade 四 | [用价格行为规则识别与猎杀市场陷阱](57-tw-spot-traps.html) | 识破机构陷阱并借受困散户止损顺势获利 | 震荡规则优先、A+ 级 **F2EL** 限价入场、低 ATR 8 Tick 剥头皮 |
+| 58 | Thomas Wade 四 | [剥头皮资金管理铁律](58-tw-scalping-money-management.html) | 量化仓位、止损熔断与 1:1 / Runner 盈亏比 | 微型合约起步、日亏熔断、**1:1** 跃迁、Runner 推保本与限价单进阶 |
+| 59 | Thomas Wade 四 | [市场运行铁律总纲与双交易日全盘串联复盘](59-tw-market-rules-full-review.html) | 将全套规则与订单铁律落地到真实全天盘面 | 三大刚性订单铁律 + 两个完整交易日逐 K 线全盘复盘与心理升华 |
+| 60 | Thomas Wade 补 | [如何为任何品种找到最佳交易图表](60-tw-best-chart-for-trading.html) | 为期货、股汇、加密货币校准最佳 Tick 周期 | Tick vs 时间图对比、五步校准法与 ES/MES/NQ/CL/GC 标杆参数 |
 
-## 九、推荐学习路径与全流程执行清单
+## 十、推荐学习路径与全流程执行清单
 
 建议按 **七周六阶段** 循序推进，切忌尚未打牢结构与区域基础就直接盲目追求高频或套用公式：
 
@@ -157,6 +182,8 @@ Photon Trading（Matt Donlevey）的 8 集核心基础课（总时长约 **4 小
   选定唯一恒定数据点（如午夜开盘价）与固定纽约时段，建立四列 Excel 表格完成 **500 笔** 历史 FE%/AE% 采集，绘制分布数据桶并算出自身系统的历史最大连亏与绝对安全合约手数。
 - **第六阶段（第 7 周及拓展）：双配套体系精修与全机械闭环（第 29 至 46 讲）**
   结合 **HigherLowsTrader（第 30–37 讲）** 强化订单簿供需、如果—那么条件叙事、扫点三类预期与 **500 笔 + 恶魔探测器** 心智日志；系统修完 **Photon Trading（第 38–45 讲）** 的三层 iBOS 结构、四象限 Phase A–D 分级、50% 均衡点溢折价定价、八大机构 POI 标准与固定 R 日内工作流；再辅以 **Strange Labs（第 46 讲）** 的加强版 PO3 趋势延续模型，用 A/B/C 三周期与三大过滤条件高效捕捉大周期背景下的顺势波段，打通跨频道通用框架。
+- **第七阶段（单图裸 K 专题精修）：Thomas Wade PATs 价格行为全套体系（第 47 至 60 讲）**
+  作为可独立执行的单图剥头皮/波段框架，先按 **第 60 讲** 校准好单一主攻品种的 Tick 图并叠加 **21 EMA**，依次攻克五大铁律与 Tier I–IV 信号 K 线（第 47–49 讲）、零歧义机械“数入场”与两段式回调（第 50–52 讲）、趋势线通道过冲与三大反转铁律（第 53–56 讲），最终结合机构陷阱猎杀、**1:1 + Runner** 资金管理与双交易日全盘复盘（第 57–59 讲）完成 **100 笔** 模拟盘实证闭环。
 
 ### 全流程盘前与盘中执行检查清单
 
