@@ -1,8 +1,15 @@
-# PacTRADES 交易笔记
+# Price Action
 
-系统化整理 [PacTRADES](https://www.youtube.com/@PacTRADES)、[Stoic Trader](https://www.youtube.com/@StoicTrader)、[HigherLowsTrader](https://www.youtube.com/@HigherLowsTrader)、[Photon Trading](https://www.youtube.com/@PhotonTrading)、[Strange Labs](https://www.youtube.com/@strangestoic) 与 [Thomas Wade](https://www.youtube.com/@ThomasWade) 共 60 部视频精讲及 1 篇全系列串通总览（全站共 61 页）的中文静态知识库：
+以**第一性原理个人交易系统（置顶）**为核心，系统化融合与整理多套经典裸 K 价格行为与市场结构体系（含完整结构交易独立专著，以及 [PacTRADES](https://www.youtube.com/@PacTRADES)、[Stoic Trader](https://www.youtube.com/@StoicTrader)、[HigherLowsTrader](https://www.youtube.com/@HigherLowsTrader)、[Photon Trading](https://www.youtube.com/@PhotonTrading)、[Strange Labs](https://www.youtube.com/@strangestoic) 与 [Thomas Wade](https://www.youtube.com/@ThomasWade) 共 60 部视频精讲、1 篇全系列总览与 1 份实战执行手册，全站共 62 页 + 独立专著）的中文静态知识库：
 
-- **体系总览（`00`）**：全系列 60 部视频路线图与系统串联
+## 置顶核心：交易系统
+
+- **个人交易系统 · 唯一执行手册（`SOP` · [pages/trading-system-sop.html](pages/trading-system-sop.html)）**：基于第一性原理共创的 **XAUUSD × Maven 2-Step OMO** 纯日内三周期闭环手册（v1.0）——涵盖 0.5% 单笔风控与双向日内熔断、东八区 13:00–17:00 与 19:00–21:00 纯日内作战窗口、4H 叙事硬墙 + 15M 顺势与 Pac 50%/70% 区域生死淘汰、四大动能衰竭预警 + Dave 双顶双底 + 3 浪老化停手、2M Thomas Wade 入场接口槽、70% 固定 1.7R–1.8R 落袋 + 30% DTFX 21 EMA 实体追踪止损，并附 **5 幅深浅色自适应 SVG 矢量示意图**、可勾选盘前自检清单与 50 笔盲测验证计分表。
+- **独立专著 · 完整结构交易体系（`★` · [structure-trading-system/index.html](structure-trading-system/index.html)）**：《市场结构的秩序与判断》10 篇专著 + 28 幅矢量图解，提供全书单页合订本与实盘体检卡。
+
+## 配套体系与课程精讲（共 61 页）
+
+- **体系总览（`00`）**：全系列 60 部视频路线图与跨体系概念串联
 - **PacTRADES 核心九讲（`01`–`09`）**：市场结构、嵌套供需区、50% 回补法则、价格叙事、区间识别、入场模型与交易管理
 - **Stoic Trader 完整策略与 SBS 模型（`10`–`11`、`29`）**：市场本质到分形执行完整策略串联、Swing Breakout Sequence（SBS）交易模型深度拆解，以及 DTFX 核心入场模型还原
 - **PacTRADES NQ 实战复盘（`12`–`26`）**：15 集 NQ 期货日内复盘，涵盖 NFP、FOMC、Seek & Destroy、假 MSS 识别与历史新高日处理
@@ -17,22 +24,27 @@
 ## 目录结构
 
 ```text
-pactrades-notes/
-├── index.html          # 分组目录首页（支持实时关键词检索、空分组自动隐藏与深浅色主题切换）
-├── pages/              # 各讲独立阅读页（由 scripts/build_site.py 编译生成，共 61 页）
-├── notes/              # Markdown 课程笔记源文件（00-overview + 01..60，共 61 篇）
+Price Action (repo)/
+├── index.html                  # 分组目录首页（交易系统置顶，支持实时检索、宽度调节与深浅色主题切换）
+├── pages/                      # 各篇独立阅读页（由 scripts/build_site.py 编译生成，共 62 页）
+│   └── trading-system-sop.html # 置顶：个人交易系统执行手册（v1.0，含内联自适应矢量示意图）
+├── notes/                      # Markdown 源文件（trading-system-sop + 00-overview + 01..60，共 62 篇）
+├── structure-trading-system/   # 独立专著《市场结构的秩序与判断》（10 篇 + 28 幅矢量图）
 ├── assets/
-│   ├── css/style.css   # 书卷式双栏排版样式
-│   ├── js/app.js       # 主题切换、目录滚动高亮、分组检索过滤与图片灯箱
-│   ├── frames/         # 原片高清图表关键帧截图
+│   ├── css/style.css           # 书卷式双栏排版样式 + 深浅色自适应 SVG 配色变量
+│   ├── js/app.js               # 主题切换、侧栏收起、阅读宽度、滚动目录高亮、检索与图文/SVG 灯箱
+│   ├── diagrams/               # 交易系统矢量 SVG 示意图（共 5 幅）
+│   ├── frames/                 # 原片高清图表关键帧截图
 │   └── favicon.svg
 └── scripts/
-    └── build_site.py   # 零第三方依赖的 Python 静态站点构建脚本
+    ├── draw_sop_diagrams.py    # 生成交易系统 5 幅矢量 SVG 示意图
+    └── build_site.py           # 零第三方依赖的 Python 静态站点构建脚本
 ```
 
 ## 本地构建与预览
 
 ```bash
+python3 scripts/draw_sop_diagrams.py
 python3 scripts/build_site.py
 python3 -m http.server 8000
 ```

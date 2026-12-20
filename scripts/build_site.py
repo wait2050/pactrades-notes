@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Static site generator for PacTRADES 交易笔记.
+Static site generator for Price Action 交易系统与知识库.
 
 Compiles `notes/*.md` into `index.html` and `pages/*.html` using only Python
 standard library modules. Enforces the editorial design spec:
-- No SVG diagram blocks
-- No pill/badge/card-grid clutter
+- Clean warm-paper light/dark typography with theme-adaptive inline SVG diagrams
+- No pill/badge/card-grid clutter on index reading list
 - No inline <code> elements inside prose (<p>, <li>, <td>)
 - Three-line academic tables, clean blockquotes, full-width figures with lightbox hooks
 """
@@ -21,17 +21,16 @@ ROOT = Path(__file__).resolve().parent.parent
 NOTES_DIR = ROOT / "notes"
 PAGES_DIR = ROOT / "pages"
 REPO_URL = "https://github.com/wait2050/pactrades-notes"
-SITE_TITLE = "PacTRADES 交易笔记"
-SITE_SUBTITLE = "市场结构 · 供需区域 · 叙事与执行"
+SITE_TITLE = "Price Action"
+SITE_SUBTITLE = "个人交易系统 · 市场结构 · 供需区域 · 价格行为"
 SITE_INTRO = (
-    "系统化整理 PacTRADES 核心九讲、Stoic Trader 完整策略与 SBS 模型、DTFX 核心模型拆解、"
-    "15 集 NQ 盘中实战复盘（含 NFP、FOMC、Seek & Destroy 等场景）、2 集 CYOE 数据与系统构建教程、"
-    "HigherLowsTrader 配套基础课（8 集）、Photon Trading 配套基础课（8 集）、Strange Labs 加强版三段论趋势延续模型，"
-    "以及 Thomas Wade 价格行为新手系统课核心精讲（14 集，配 125 张 1080p 原片图表截图），"
-    "共收录 60 部视频精讲与 1 篇全系列串通总览（全站 61 页）。每讲均按原片逻辑提炼机械规则、常见误区与实操复盘清单。"
+    "以个人第一性原理实战交易系统（XAUUSD × Maven 2-Step OMO 三周期执行手册，含 5 幅矢量示意图与 50 笔盲测表）为核心置顶，"
+    "向下系统化沉淀完整结构交易专著及 PacTRADES、Stoic Trader、DTFX、HigherLowsTrader、Photon Trading、Strange Labs 与 "
+    "Thomas Wade 共 60 部价格行为与市场结构课程精讲（全站 62 页 + 独立专著），构建从底层原理到机械执行的统一知识库。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {
+    "个人交易系统": "个人交易系统 · 唯一执行手册",
     "体系总览": "体系总览",
     "PacTRADES 核心课": "PacTRADES 核心九讲",
     "完整策略串联": "Stoic Trader 完整策略与 SBS 模型",
@@ -247,6 +246,21 @@ def render_figure(alt_raw: str, src: str, video_id: str) -> str:
         )
     else:
         figcaption_html = safe_caption
+
+    # Inline local SVG diagrams so they automatically adapt to light/dark CSS themes
+    if src.strip().lower().endswith(".svg") and not src.strip().startswith(("http://", "https://")):
+        svg_path = (PAGES_DIR / src.strip()).resolve()
+        if svg_path.exists():
+            svg_markup = svg_path.read_text(encoding="utf-8").strip()
+            return (
+                f'<figure class="article-figure article-figure--svg">\n'
+                f'  <div class="svg-stage" role="button" tabindex="0" '
+                f'aria-label="放大查看示意图：{safe_caption}"{data_attrs}>\n'
+                f"{svg_markup}\n"
+                f"  </div>\n"
+                f"  <figcaption>{figcaption_html}（点击图解可全屏放大）</figcaption>\n"
+                f"</figure>"
+            )
 
     return (
         f'<figure class="article-figure">\n'
@@ -484,15 +498,26 @@ def render_lesson_page(
     """Render a complete standalone HTML lesson page."""
     body_html, toc_items = render_markdown(note.body_md, note.video_id)
 
-    kicker = "总览" if note.num == "00" else f"第 {note.num} 讲"
+    if note.num == "SOP":
+        kicker = "个人交易系统 · SOP"
+    elif note.num == "00":
+        kicker = "总览"
+    else:
+        kicker = f"第 {note.num} 讲"
 
     meta_parts: list[str] = []
     if note.en_title:
-        meta_parts.append(f"原片：{html.escape(note.en_title)}")
+        if note.num == "SOP":
+            meta_parts.append(html.escape(note.en_title))
+        else:
+            meta_parts.append(f"原片：{html.escape(note.en_title)}")
     if note.channel:
         meta_parts.append(html.escape(note.channel))
     if note.duration:
-        meta_parts.append(f"时长 {html.escape(note.duration)}")
+        if note.num == "SOP":
+            meta_parts.append(html.escape(note.duration))
+        else:
+            meta_parts.append(f"时长 {html.escape(note.duration)}")
     if note.video_id:
         yt_url = f"https://www.youtube.com/watch?v={html.escape(note.video_id, quote=True)}"
         meta_parts.append(
@@ -506,9 +531,16 @@ def render_lesson_page(
         for hid, label in toc_items
     )
 
+    def _nav_label(n: Note) -> str:
+        if n.num == "SOP":
+            return "交易系统 SOP"
+        if n.num == "00":
+            return "总览"
+        return f"第 {n.num} 讲"
+
     prev_html = ""
     if prev_note is not None:
-        p_label = "总览" if prev_note.num == "00" else f"第 {prev_note.num} 讲"
+        p_label = _nav_label(prev_note)
         prev_html = (
             f'      <div class="page-nav-item page-nav-item--prev">\n'
             f'        <a href="{html.escape(prev_note.slug, quote=True)}.html">\n'
@@ -520,7 +552,7 @@ def render_lesson_page(
 
     next_html = ""
     if next_note is not None:
-        n_label = "总览" if next_note.num == "00" else f"第 {next_note.num} 讲"
+        n_label = _nav_label(next_note)
         next_html = (
             f'      <div class="page-nav-item page-nav-item--next">\n'
             f'        <a href="{html.escape(next_note.slug, quote=True)}.html">\n'
@@ -603,6 +635,7 @@ def render_lesson_page(
   <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
     <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
     <img class="lightbox-img" src="" alt="">
+    <div class="lightbox-svg" hidden></div>
     <p class="lightbox-caption"></p>
   </div>
 
@@ -643,28 +676,34 @@ def render_lesson_item(note: Note) -> str:
 
 
 def render_index_page(notes: list[Note]) -> str:
-    """Render the clean editorial index.html page with typographic section groups."""
-    groups: list[tuple[str, list[Note]]] = []
-    for note in notes:
-        label = GROUP_DISPLAY_MAP.get(note.group, note.group or "其他")
-        if not groups or groups[-1][0] != label:
-            groups.append((label, [note]))
-        else:
-            groups[-1][1].append(note)
+    """Render the clean editorial index.html page with Personal Trading System first."""
+    system_notes = [n for n in notes if n.group == "个人交易系统"]
+    other_notes = [n for n in notes if n.group != "个人交易系统"]
 
-    groups_html: list[str] = []
-    for label, group_notes in groups:
-        items_str = "\n".join(render_lesson_item(n) for n in group_notes)
-        groups_html.append(
-            f'      <section class="lesson-group">\n'
-            f'        <h2 class="group-heading">{html.escape(label)}</h2>\n'
-            f'        <ol class="lesson-list">\n'
-            f"{items_str}\n"
-            f"        </ol>\n"
-            f"      </section>"
-        )
+    def _build_groups_html(items: list[Note]) -> str:
+        groups: list[tuple[str, list[Note]]] = []
+        for note in items:
+            label = GROUP_DISPLAY_MAP.get(note.group, note.group or "其他")
+            if not groups or groups[-1][0] != label:
+                groups.append((label, [note]))
+            else:
+                groups[-1][1].append(note)
 
-    groups_body = "\n".join(groups_html)
+        parts: list[str] = []
+        for label, group_notes in groups:
+            items_str = "\n".join(render_lesson_item(n) for n in group_notes)
+            parts.append(
+                f'      <section class="lesson-group">\n'
+                f'        <h2 class="group-heading">{html.escape(label)}</h2>\n'
+                f'        <ol class="lesson-list">\n'
+                f"{items_str}\n"
+                f"        </ol>\n"
+                f"      </section>"
+            )
+        return "\n".join(parts)
+
+    system_body = _build_groups_html(system_notes)
+    groups_body = _build_groups_html(other_notes)
     empty_hidden = " hidden" if notes else ""
 
     return f"""<!DOCTYPE html>
@@ -696,8 +735,8 @@ def render_index_page(notes: list[Note]) -> str:
           type="search"
           id="lesson-search"
           class="search-input"
-          placeholder="搜索课程编号、标题或关键词（例如：市场结构、供需区、SBS、两段式回调、21 EMA、Thomas Wade）…"
-          aria-label="搜索课程"
+          placeholder="搜索交易系统、课程编号、标题或关键词（例如：SOP、黄金、Maven、市场结构、供需区、SBS、两段式回调、21 EMA）…"
+          aria-label="搜索课程与交易系统"
           autocomplete="off"
         >
       </div>
@@ -706,6 +745,7 @@ def render_index_page(notes: list[Note]) -> str:
 
     <main>
       <div id="lesson-groups">
+{system_body}
       <section class="lesson-group">
         <h2 class="group-heading">独立专著 · 完整结构交易体系</h2>
         <ol class="lesson-list">
@@ -728,7 +768,7 @@ def render_index_page(notes: list[Note]) -> str:
 
     <footer class="site-footer">
       <span>{html.escape(SITE_TITLE)} · MIT License © 2026 wait2050</span>
-      <a href="{REPO_URL}" target="_blank" rel="noopener noreferrer">wait2050/pactrades-notes</a>
+      <a href="{REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
     </footer>
   </div>
 
@@ -739,7 +779,9 @@ def render_index_page(notes: list[Note]) -> str:
 
 
 def sort_key(note: Note) -> tuple[int, str]:
-    """Order 00-overview first, then 01..28."""
+    """Order SOP first, then 00-overview, then 01..60."""
+    if note.num == "SOP":
+        return (-1, note.slug)
     try:
         return (int(note.num), note.slug)
     except ValueError:

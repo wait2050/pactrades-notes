@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>第 28 讲 · CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限 — PacTRADES 交易笔记</title>
+  <title>第 28 讲 · CYOE 第 2 集：如何解读统计数据并反推止盈、止损与仓位上限 — Price Action</title>
   <meta name="description" content="承接 CYOE 第 1 集，展示极简四列 Excel 采集表与 IFVG 百分比实测范例，详解如何通过“数据桶（Buckets）”与正态分布曲线确定 0.25% 止盈与 0.35% 止损初测基准，并演示从单日最大亏损（800 美元）与历史最大 3 连亏倒推安全合约手数的完整风控公式。">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <script>(function(){try{var d=document.documentElement;var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);if(localStorage.getItem('pactrades-sidebar-collapsed')==='1'){d.setAttribute('data-sidebar','collapsed');}var w=localStorage.getItem('pactrades-width');if(w){d.style.setProperty('--content-width',w);}}catch(e){}})();</script>
@@ -12,7 +12,7 @@
 <body data-slug="28-cyoe-ep2-interpret-data">
   <header class="mobile-bar">
     <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
-    <a class="mobile-bar-title" href="../index.html">PacTRADES 交易笔记</a>
+    <a class="mobile-bar-title" href="../index.html">Price Action</a>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
   </header>
 
@@ -20,8 +20,8 @@
 
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-brand">
-      <a class="sidebar-title" href="../index.html">PacTRADES 交易笔记</a>
-      <p class="sidebar-subtitle">市场结构 · 供需区域 · 叙事与执行</p>
+      <a class="sidebar-title" href="../index.html">Price Action</a>
+      <p class="sidebar-subtitle">个人交易系统 · 市场结构 · 供需区域 · 价格行为</p>
     </div>
 
     <div class="sidebar-actions">
@@ -175,6 +175,7 @@
   <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
     <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
     <img class="lightbox-img" src="" alt="">
+    <div class="lightbox-svg" hidden></div>
     <p class="lightbox-caption"></p>
   </div>
 

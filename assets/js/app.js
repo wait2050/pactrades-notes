@@ -141,25 +141,20 @@
   }
 
   /* ------------------------------------------------------------------------
-     Image Lightbox (Click to open, ESC or click to close)
+     Image & Inline SVG Lightbox (Click to open, ESC or click to close)
      ------------------------------------------------------------------------ */
   function initLightbox() {
     var figures = document.querySelectorAll(".article-figure img");
+    var svgStages = document.querySelectorAll(".article-figure--svg .svg-stage");
     var lightbox = document.getElementById("lightbox");
-    if (!figures.length || !lightbox) return;
+    if ((!figures.length && !svgStages.length) || !lightbox) return;
 
     var lbImg = lightbox.querySelector(".lightbox-img");
+    var lbSvg = lightbox.querySelector(".lightbox-svg");
     var lbCaption = lightbox.querySelector(".lightbox-caption");
     var lbClose = lightbox.querySelector(".lightbox-close");
 
-    function openLightbox(img) {
-      lbImg.src = img.currentSrc || img.src;
-      lbImg.alt = img.alt || "";
-
-      var captionText = img.getAttribute("data-caption") || img.alt || "";
-      var videoUrl = img.getAttribute("data-video-url");
-      var mmss = img.getAttribute("data-mmss");
-
+    function setCaption(captionText, videoUrl, mmss) {
       lbCaption.textContent = "";
       if (captionText) {
         lbCaption.appendChild(document.createTextNode(captionText));
@@ -173,6 +168,39 @@
         a.textContent = "▶ 跳转原片 " + mmss;
         lbCaption.appendChild(a);
       }
+    }
+
+    function openLightbox(img) {
+      if (lbSvg) {
+        lbSvg.hidden = true;
+        lbSvg.innerHTML = "";
+      }
+      lbImg.hidden = false;
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt || "";
+
+      var captionText = img.getAttribute("data-caption") || img.alt || "";
+      var videoUrl = img.getAttribute("data-video-url");
+      var mmss = img.getAttribute("data-mmss");
+      setCaption(captionText, videoUrl, mmss);
+
+      lightbox.hidden = false;
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function openSvgLightbox(stage) {
+      var origSvg = stage.querySelector("svg");
+      if (!origSvg || !lbSvg) return;
+
+      lbImg.hidden = true;
+      lbImg.src = "";
+      lbSvg.innerHTML = "";
+      lbSvg.appendChild(origSvg.cloneNode(true));
+      lbSvg.hidden = false;
+
+      var captionText = stage.getAttribute("data-caption") || "";
+      setCaption(captionText, null, null);
 
       lightbox.hidden = false;
       lightbox.setAttribute("aria-hidden", "false");
@@ -184,12 +212,28 @@
       lightbox.hidden = true;
       lightbox.setAttribute("aria-hidden", "true");
       lbImg.src = "";
+      if (lbSvg) {
+        lbSvg.innerHTML = "";
+        lbSvg.hidden = true;
+      }
       document.body.style.overflow = "";
     }
 
     figures.forEach(function (img) {
       img.addEventListener("click", function () {
         openLightbox(img);
+      });
+    });
+
+    svgStages.forEach(function (stage) {
+      stage.addEventListener("click", function () {
+        openSvgLightbox(stage);
+      });
+      stage.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openSvgLightbox(stage);
+        }
       });
     });
 
