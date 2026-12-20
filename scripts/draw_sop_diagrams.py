@@ -643,77 +643,213 @@ def draw_03_exhaustion_and_filters() -> str:
 
 
 def draw_04_2m_interface_contract() -> str:
-    """Diagram 4: Module 5 (2M Plug-in Interface) — F2E reversal vs 2E continuation & 150s/1.8R room check."""
+    """Diagram 4: Module 5 (2M Trigger wired to TW Pure-Trend) — Scenario A 3-step reversal F2ES vs Scenario B 2EL & 150s/1.8R check."""
+    import re
+
     d = Canvas(
         "sop04",
-        "图 4 · 模块 5（2M 入场接口槽）：拐点 F2E vs 中继 2E 与三条兼容契约",
-        "模块 5 · 待接入接口",
+        "图 4 · 模块 5（2M 入场扳机 · 接入 TW 纯趋势）：场景 A 拐点反转 vs 场景 B 顺势中继",
+        "模块 5 · 已接入 TW",
         width=960,
-        height=465,
+        height=475,
         grid=True,
     )
 
-    # Left panel: Turning Point inside 15M Demand Zone -> F2ES + 21 EMA
-    d.panel(22, 66, 448, 378, "契约①-A · 刚入 15M 区抓拐点（只做 F2ES 反转）", kind="blue")
-    d.zone(38, 268, 416, 72, kind="bull", label="")
-    d.text(446, 330, "15M 未缓解需求区（大背景允许做多）", size=10.5, weight=600, color="bull", anchor="end")
-    # 2M downtrend falling into zone
-    d.polyline([(50, 126), (92, 198), (118, 174), (168, 266), (192, 242), (228, 318)], color="bear", width=2.2)
-    # Downtrend line broken
-    d.line(66, 124, 232, 260, color="muted", width=1.4, dashed="4 3")
-    d.text(106, 144, "2M 回调趋势线", size=10, color="muted")
-    # Forbidden knife-catch 2EL (clean pill clearly above lines)
-    d.cross_x(192, 242, r=7, color="bear")
-    d.pill(260, 152, "禁在 EMA 下方接 2EL 飞刀", kind="bear", center=True, size=10)
-    d.line(232, 164, 196, 230, color="bear", width=1.2, dashed="3 2")
-    # 21 EMA curve smoothly curving under price
-    d.path("M 48 110 C 120 154, 188 232, 266 254 C 324 270, 386 244, 444 188", color="accent", width=2.2, dashed="6 3")
-    d.text(446, 176, "21 EMA 垫脚石", size=10.5, weight=700, color="accent", anchor="end")
-    # Reversal path: pierce EMA -> 1ES fails -> 2ES fails at EMA (F2ES) -> breakout up!
-    d.polyline([(228, 318), (274, 246), (292, 268), (324, 214), (344, 244)], color="bull", width=2.3)
-    d.text(292, 286, "1ES 败", size=9.8, weight=600, color="muted", anchor="middle")
-    # Signal bar at F2ES
-    d.candle(352, 224, 258, 250, 228, w=11, bull=True)
-    d.line(342, 222, 396, 222, color="bull", width=1.6)
-    d.text(398, 226, "突破单 (F2ES)", size=10.5, weight=700, color="bull")
-    d.line(342, 260, 392, 260, color="bear", width=1.4, dashed="3 2")
-    d.text(396, 264, "止损放信号K外", size=10, color="bear")
-    d.polyline([(360, 224), (424, 134)], color="bull", width=2.5, arrow="bull")
-    d.text(38, 368, "• 2M 必须先破回调趋势线 + 有效站上 21 EMA", size=11, color="soft")
-    d.text(38, 390, "• 等空头两次尝试失败（F2ES）+ 饱满阳线信号 K 线", size=11, weight=600, color="ink")
-    d.text(38, 412, "• 跳过 3+ 根横向重叠的拥挤区（Congestion）与十字星", size=11, color="muted")
+    # Track sop04 text boxes for zero-overlap & zero-clipping verification
+    sop04_boxes: list[tuple[float, float, float, float, str]] = []
 
-    # Right panel: Continuation 2EL + Room Check + 150s Protection
-    d.panel(490, 66, 448, 378, "契约①-B & ②③ · 2M 已翻多中继 + 空间/150s 硬检", kind="gold")
-    # Next 15M/4H opposing wall at top
-    d.zone(506, 102, 416, 30, kind="bear", label="前方最近 15M / 4H 未缓解对侧墙")
-    # 21 EMA rising cleanly
-    d.path("M 508 320 C 596 296, 692 266, 796 232 C 848 214, 888 196, 922 178", color="accent", width=2.2, dashed="6 3")
-    d.text(536, 336, "21 EMA 支撑", size=10.5, weight=700, color="accent")
-    # Bullish trend -> Leg 1 down -> 1EL -> Leg 2 down to EMA -> 2EL
-    d.polyline([(518, 294), (586, 206), (620, 248), (642, 224), (676, 268)], color="ink", width=2.2)
-    d.text(642, 214, "1EL(跳过)", size=9.8, color="muted", anchor="middle")
-    # Inside/small signal bar vs Swing stop illustration
-    d.candle(686, 248, 278, 272, 250, w=11, bull=True)
-    d.line(676, 246, 774, 246, color="bull", width=1.6)
-    d.text(778, 250, "2EL 突破单入场", size=10.5, weight=700, color="bull")
-    # Stop line
-    d.line(676, 286, 774, 286, color="bear", width=1.5, dashed="3 2")
-    d.text(778, 290, "止损 (1R = 0.5%)", size=10.5, weight=600, color="bear")
-    # Measure 1R vs >= 1.8R vertical ruler!
-    d.line(748, 246, 748, 286, color="bear", width=2.0)
-    d.text(738, 270, "1R", size=10.5, weight=700, color="bear", anchor="end", mono=True)
-    d.line(748, 246, 748, 134, color="bull", width=2.0, arrow="bull")
-    d.pill(834, 186, "空间硬检 ≥ 1.8R", kind="bull", center=True, size=10.5)
-    # Continuation arrow
-    d.polyline([(694, 246), (766, 152)], color="bull", width=2.4, dashed="5 3", arrow="bull")
-    # Bottom contract notes
-    d.text(506, 358, "• 契约② 避开 150 秒坑：遇极小信号 K 线/内包线，止损外扩至", size=11, weight=600, color="ink")
-    d.text(516, 378, "整个 2M 回调波段外侧（或跳过），防黄金毛刺秒扫与过快打盈", size=11, color="soft")
-    d.text(506, 402, "• 契约③ 3 秒空间硬检：入场价到前方未缓解墙必须 ≥ 1.7R–1.8R", size=11, weight=600, color="bear")
-    d.text(516, 422, "空间不够哪怕形态再标准也坚决放弃", size=11, color="muted")
+    def track_box(x: float, y: float, s: str, size: float, anchor: str = "start") -> None:
+        tw = est_w(s, size)
+        if anchor == "middle":
+            x1, x2 = x - tw / 2.0, x + tw / 2.0
+        elif anchor == "end":
+            x1, x2 = x - tw, x
+        else:
+            x1, x2 = x, x + tw
+        sop04_boxes.append((x1 - 1.5, y - size * 0.82 - 0.8, x2 + 1.5, y + size * 0.22 + 0.8, s))
 
-    return d.render()
+    def s_text(
+        x: float,
+        y: float,
+        s: str,
+        size: float = 11,
+        weight: int = 500,
+        color: str = "ink",
+        anchor: str = "start",
+        mono: bool = False,
+    ) -> None:
+        d.text(x, y, s, size=size, weight=weight, color=color, anchor=anchor, mono=mono)
+        track_box(x, y, s, size, anchor=anchor)
+
+    def s_pill(x: float, y: float, s: str, kind: str = "accent", center: bool = False, size: float = 10.0) -> None:
+        d.pill(x, y, s, kind=kind, center=center, size=size)
+        pw = max(46, int(est_w(s, size) + 16))
+        ph = int(size + 10)
+        rx = x - pw / 2.0 if center else x
+        ry = y - ph / 2.0 if center else y
+        sop04_boxes.append((rx - 1.0, ry - 1.0, rx + pw + 1.0, ry + ph + 1.0, f"[pill:{s}]"))
+
+    def y_tl(x: float, x1: float, y1: float, x2: float, y2: float) -> float:
+        return y1 + (y2 - y1) * (x - x1) / (x2 - x1)
+
+    def eval_ema(pts: list[tuple[float, float]], x: float) -> float:
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            if ax - 1e-6 <= x <= bx + 1e-6:
+                return y_tl(x, ax, ay, bx, by)
+        return pts[-1][1]
+
+    def ema_d(pts: list[tuple[float, float]]) -> str:
+        parts = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
+        for i in range(1, len(pts) - 1):
+            mx = (pts[i][0] + pts[i + 1][0]) / 2.0
+            my = (pts[i][1] + pts[i + 1][1]) / 2.0
+            parts.append(f"Q {pts[i][0]:.1f} {pts[i][1]:.1f}, {mx:.1f} {my:.1f}")
+        parts.append(f"L {pts[-1][0]:.1f} {pts[-1][1]:.1f}")
+        return " ".join(parts)
+
+    # Register chrome title & badge
+    track_box(24, 34, "图 4 · 模块 5（2M 入场扳机 · 接入 TW 纯趋势）：场景 A 拐点反转 vs 场景 B 顺势中继", 15.5)
+
+    # ------------------------------------------------------------------
+    # Left panel: Scenario A — Turning Point inside 15M Zone (3-Step Reversal -> F2ES)
+    # ------------------------------------------------------------------
+    d.panel(22, 66, 448, 388, "契约①-A · 场景 A 刚入 15M 区（3 步反转确认）", kind="blue")
+    track_box(36, 89, "契约①-A · 场景 A 刚入 15M 区（3 步反转确认）", 13.0)
+
+    d.zone(38, 286, 416, 62, kind="bull", label="")
+    s_text(446, 338, "15M 未缓解需求区（大背景允许做多）", size=10.2, weight=600, color="bull", anchor="end")
+
+    # 2M descending counter-trend TL with geometrically verified BREAK + NEW LOW
+    tl_x1, tl_y1, tl_x2, tl_y2 = 54.0, 122.0, 214.0, 232.0  # slope = 110 / 160 = 0.6875
+    d.line(tl_x1, tl_y1, tl_x2, tl_y2, color="bear", width=1.5, dashed="4 3")
+    s_text(88, 118, "2M 回调趋势线", size=9.8, weight=600, color="bear")
+
+    # Prior swings strictly BELOW TL -> TRUE BREAK candle -> TRUE NEW LOW inside 15M demand zone
+    # Swings: (54,126), (90,196), (112,168) [y_tl(112)=161.9], prior_low=(144,256)
+    # Break candle at cx=176: y_tl(176)=205.9 -> bull candle closes at y=182 (23.9px ABOVE TL!)
+    # New Low LL=(214,322) inside 15M zone (322 > 256 by 66px!)
+    brk_cx, brk_op, brk_cl = 176.0, 212.0, 182.0
+    prior_low = (144.0, 256.0)
+    ll_a = (214.0, 322.0)
+    assert brk_cl < y_tl(brk_cx, tl_x1, tl_y1, tl_x2, tl_y2) - 10.0, "sop04 Scenario A: TL break close must cross ABOVE TL"
+    assert ll_a[1] > prior_low[1] + 20.0, "sop04 Scenario A: New Low must strictly exceed prior low"
+
+    d.polyline([(54, 126), (90, 196), (112, 168), prior_low, (168, 212)], color="bear", width=2.0)
+    d.candle(brk_cx, 176, 218, brk_op, brk_cl, w=9, bull=True)
+    d.polyline([(180, 186), ll_a], color="bear", width=2.0)
+    d.dot(brk_cx, brk_cl, r=3.5, color="gold")
+    s_text(176, 166, "① 破线", size=9.6, weight=700, color="gold", anchor="middle")
+    d.dot(ll_a[0], ll_a[1], r=4.0, color="bear")
+    s_text(214, 338, "① 新低 LL", size=9.6, weight=700, color="bear", anchor="middle")
+
+    # Forbidden early knife-catch warning cleanly above channel
+    d.cross_x(112, 168, r=5.5, color="bear")
+    s_pill(256, 122, "禁在 EMA 下方接 2EL 飞刀", kind="bear", center=True, size=9.6)
+    d.line(208, 134, 120, 164, color="bear", width=1.1, dashed="3 2")
+
+    # Smooth 21 EMA curving underneath F2ES as stepping stone
+    ema_a = [(44, 108), (124, 158), (196, 232), (258, 266), (316, 258), (374, 232), (446, 184)]
+    d.path(ema_d(ema_a), color="accent", width=2.1, dashed="6 3")
+    s_text(448, 240, "21 EMA 垫脚石", size=9.8, weight=700, color="accent", anchor="end")
+
+    # Geometrically verified F2ES starting from LL=(214,322):
+    # Push 1 UP above EMA -> H1(264,218) -> 1ES dip L1(284,248) -> Higher High H2(314,196)
+    # -> 2ES triggers shorts at L2(338,240) [Higher Low: LL=322 > L1=248 > L2=240!]
+    # -> Bullish signal bar cx=346: hi=214, lo=246, op=240, cl=218 [strictly ABOVE EMA(346)=244.6!]
+    h1_a, l1_a, h2_a, l2_a = (264.0, 218.0), (284.0, 248.0), (314.0, 196.0), (338.0, 240.0)
+    f2es_cx, f2es_cl = 346.0, 218.0
+    assert ll_a[1] > l1_a[1] > l2_a[1], "sop04 Scenario A: F2ES lows must strictly ascend (no short count reset)"
+    assert h2_a[1] < h1_a[1] - 4.0, "sop04 Scenario A: F2ES Bounce 2 must make HH over Bounce 1"
+    assert f2es_cl < eval_ema(ema_a, f2es_cx) - 4.0, "sop04 Scenario A: F2ES signal bar must close strictly ABOVE 21 EMA"
+
+    d.polyline([ll_a, h1_a, l1_a, h2_a, l2_a], color="bull", width=2.1)
+    d.candle(f2es_cx, 214, 246, 240, f2es_cl, w=10, bull=True)
+    d.dot(l1_a[0], l1_a[1], r=3.2, color="muted")
+    s_text(284, 276, "1ES 败", size=9.4, weight=600, color="muted", anchor="middle")
+    s_text(314, 186, "HH", size=9.2, weight=600, color="bull", anchor="middle", mono=True)
+    d.line(338, 212, 386, 212, color="bull", width=1.6)
+    s_pill(372, 142, "③ F2ES 入场", kind="bull", center=True, size=9.8)
+    d.line(362, 154, 349, 208, color="bull", width=1.2, dashed="3 2")
+    d.polyline([(356, 214), (438, 134)], color="bull", width=2.3, dashed="5 3", arrow="bull")
+    s_text(264, 204, "② 穿 EMA", size=9.4, weight=700, color="blue", anchor="middle")
+
+    s_text(38, 372, "• 2M 逆向通道须先破线 + 创出新极值，再强势站上 21 EMA", size=10.6, color="ink")
+    s_text(38, 394, "• 等空头两次失败（F2ES）+ 饱满阳线收于 EMA 上方【TW 原片·L56】", size=10.6, weight=600, color="blue")
+    s_text(38, 416, "• 跳过 EMA 走平穿棒拥挤区、3+ 根横向重叠（SOP）与十字星", size=10.5, color="soft")
+    s_text(38, 438, "• 错失首波 F2ES 后可待拉宽通道的 HL / LH 二次确认补位", size=10.2, color="muted")
+
+    # ------------------------------------------------------------------
+    # Right panel: Scenario B — 2M Bullish Continuation 2EL + Exact 1.8R / 150s Check
+    # ------------------------------------------------------------------
+    d.panel(490, 66, 448, 388, "契约①-B & ②③ · 场景 B 顺势中继 + 150s / 1.8R 硬检", kind="gold")
+    track_box(504, 89, "契约①-B & ②③ · 场景 B 顺势中继 + 150s / 1.8R 硬检", 13.0)
+
+    # Next 15M/4H opposing wall at top (bottom y=132)
+    d.zone(506, 102, 416, 30, kind="bear", label="")
+    s_text(916, 121, "前方最近 15M / 4H 未缓解对侧墙", size=10.2, weight=600, color="bear", anchor="end")
+
+    # Rising 21 EMA supporting 2EL
+    ema_b = [(508, 330), (596, 308), (678, 286), (790, 272), (920, 256)]
+    d.path(ema_d(ema_b), color="accent", width=2.1, dashed="6 3")
+    s_text(534, 344, "21 EMA 支撑", size=10.0, weight=700, color="accent")
+
+    # Geometrically verified EXACT 2-legged pullback -> 2EL at 21 EMA
+    hh_b, l1_b, one_el_b, l2_b = (582.0, 204.0), (614.0, 252.0), (636.0, 228.0), (668.0, 280.0)
+    c2_cx, c2_hi, c2_lo, c2_op, c2_cl = 678.0, 250.0, 284.0, 276.0, 252.0
+    assert hh_b[1] < l1_b[1] and one_el_b[1] < l1_b[1] and one_el_b[1] > hh_b[1] + 6.0
+    assert l2_b[1] > l1_b[1] + 10.0, "sop04 Scenario B: Leg 2 low must strictly exceed Leg 1 low"
+    assert c2_cl < eval_ema(ema_b, c2_cx) - 4.0, "sop04 Scenario B: 2EL close must be strictly ABOVE 21 EMA"
+
+    d.polyline([(518, 298), hh_b, l1_b, one_el_b, l2_b], color="ink", width=2.1)
+    d.candle(c2_cx, c2_hi, c2_lo, c2_op, c2_cl, w=10, bull=True)
+    s_text(582, 194, "HH", size=9.4, weight=600, color="soft", anchor="middle", mono=True)
+    s_text(636, 216, "1EL(跳过)", size=9.4, color="muted", anchor="middle")
+
+    # Exact 1.8R geometric scale: Entry=248, SL=290 (1R=42px), TP=248-76=172 (76/42=1.810R!), Wall=132 (2.76R >= 1.8R!)
+    entry_b, sl_b, tp_b, wall_bot = 248.0, 290.0, 172.0, 132.0
+    ratio_b = (entry_b - tp_b) / (sl_b - entry_b)
+    room_b = (entry_b - wall_bot) / (sl_b - entry_b)
+    assert 1.75 <= ratio_b <= 1.85, f"sop04 Scenario B: 1.8R scale invalid ({ratio_b:.3f}R)"
+    assert room_b >= 1.80, f"sop04 Scenario B: wall clearance {room_b:.2f}R < 1.8R"
+
+    d.line(668, entry_b, 774, entry_b, color="bull", width=1.6)
+    s_text(780, 246, "2EL 突破单入场", size=10.2, weight=700, color="bull")
+    d.line(668, sl_b, 774, sl_b, color="bear", width=1.5, dashed="3 2")
+    s_text(780, 296, "止损 (1R = 0.5%)", size=10.2, weight=600, color="bear")
+    d.line(718, tp_b, 774, tp_b, color="bull", width=1.3, dashed="4 2")
+    s_text(780, 176, "70% 主仓 1.8R", size=10.0, weight=700, color="bull")
+
+    # Exact vertical R ruler at x=752
+    d.line(752, entry_b, 752, sl_b, color="bear", width=2.0)
+    s_text(744, 266, "1R", size=10.0, weight=700, color="bear", anchor="end", mono=True)
+    d.line(752, entry_b, 752, tp_b, color="bull", width=2.0, arrow="bull")
+    s_text(744, 212, "1.8R", size=10.0, weight=700, color="bull", anchor="end", mono=True)
+    # Clean room continuation indicator to opposing wall
+    d.line(752, tp_b, 752, wall_bot + 4, color="gold", width=1.5, dashed="3 2", arrow="gold")
+    s_pill(846, 206, "净空 ≥ 1.8R · 放行", kind="bull", center=True, size=9.8)
+
+    d.polyline([(686, 248), (722, 186)], color="bull", width=2.2, dashed="5 3", arrow="bull")
+
+    # Bottom contract notes (100% aligned with tw-trend-entries-guide.md & SOP v1.0, ZERO invented constants!)
+    s_text(506, 370, "• 契约② 150 秒防呆：遇极小信号 K / 内包线（默认跳过），若采用须将", size=10.5, weight=600, color="ink")
+    s_text(516, 390, "止损外扩至整个 2M 回调波段外侧，防点差秒扫与 <150s 过快打盈", size=10.5, color="soft")
+    s_text(506, 414, "• 契约③ 3 秒空间硬检：入场价至前方未缓解墙必须 ≥ 1.7R–1.8R", size=10.5, weight=600, color="bear")
+    s_text(516, 434, "主战标准 2E / F2E（盲测禁用 Hidden 2E），空间不足坚决放弃", size=10.3, color="muted")
+
+    # Self-verify zero canvas clipping, zero text overlap, and zero hallucination blacklist terms
+    svg_out = d.render()
+    for x1, y1, x2, y2, lbl in sop04_boxes:
+        assert 4 <= x1 and x2 <= d.w - 4 and 4 <= y1 and y2 <= d.h - 4, f"sop04 clipping on {lbl}"
+    for i in range(len(sop04_boxes)):
+        a = sop04_boxes[i]
+        for j in range(i + 1, len(sop04_boxes)):
+            b = sop04_boxes[j]
+            if a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]:
+                raise AssertionError(f"sop04 TEXT OVERLAP: {a[4]} vs {b[4]}")
+    for banned in ("80–90%", "80-90%", "五条铁栅栏", "60% ATR", "25–40%", "1.0R–1.5R", "$1.5", "$0.30", "$0.50", "15s/30s", "五大模型"):
+        assert banned not in svg_out, f"sop04 blacklist hit: {banned}"
+
+    return svg_out
 
 
 def draw_05_exit_ema_trailing() -> str:

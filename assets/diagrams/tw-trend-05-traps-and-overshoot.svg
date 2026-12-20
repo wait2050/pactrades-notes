@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" role="img">
+  <defs>
+    <marker id="tw05-ar-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-ink, #1c1b18)"/></marker>
+    <marker id="tw05-ar-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-accent, #8f4622)"/></marker>
+    <marker id="tw05-ar-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-bull, #1d6f57)"/></marker>
+    <marker id="tw05-ar-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-bear, #b23b32)"/></marker>
+    <marker id="tw05-ar-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-gold, #a56c19)"/></marker>
+    <marker id="tw05-ar-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-blue, #2b5c8a)"/></marker>
+    <marker id="tw05-ar-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-muted, #767168)"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="589" rx="10" fill="var(--svg-bg, #ffffff)" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <line x1="48" y1="54" x2="48" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="96" y1="54" x2="96" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="144" y1="54" x2="144" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="192" y1="54" x2="192" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="240" y1="54" x2="240" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="288" y1="54" x2="288" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="336" y1="54" x2="336" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="384" y1="54" x2="384" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="432" y1="54" x2="432" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="480" y1="54" x2="480" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="528" y1="54" x2="528" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="576" y1="54" x2="576" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="624" y1="54" x2="624" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="672" y1="54" x2="672" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="720" y1="54" x2="720" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="768" y1="54" x2="768" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="816" y1="54" x2="816" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="864" y1="54" x2="864" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="912" y1="54" x2="912" y2="576" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="78" x2="942" y2="78" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="122" x2="942" y2="122" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="166" x2="942" y2="166" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="210" x2="942" y2="210" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="254" x2="942" y2="254" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="298" x2="942" y2="298" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="342" x2="942" y2="342" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="386" x2="942" y2="386" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="430" x2="942" y2="430" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="474" x2="942" y2="474" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="518" x2="942" y2="518" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="562" x2="942" y2="562" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <text x="24" y="34" fill="var(--svg-ink, #1c1b18)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">图 5 · 纯趋势高频陷阱对照与 1.7R–1.8R 硬墙空间检</text>
+  <rect x="798" y="15" width="138" height="24" rx="5" fill="var(--svg-accent-fill, rgba(143, 70, 34, 0.11))" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <text x="867.0" y="31" text-anchor="middle" fill="var(--svg-accent, #8f4622)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">避坑红线 · 实盘教训</text>
+  <line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <rect x="24" y="64" width="448" height="246" rx="8" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" fill-opacity="0.46" stroke="var(--svg-bear, #b23b32)" stroke-width="1.2"/>
+  <text x="36" y="86" fill="var(--svg-bear, #b23b32)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">陷阱① · 过冲后裸 2E / 趋势走完追单</text>
+  <text x="460" y="85" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">【V07 自曝/V12 警示】</text>
+  <line x1="42.0" y1="102.0" x2="292.0" y2="192.0" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+  <line x1="42.0" y1="146.0" x2="240.0" y2="217.3" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+  <path d="M 40.0 100.0 Q 154.0 146.0, 205.0 164.0 Q 256.0 182.0, 302.0 176.0 Q 348.0 170.0, 401.0 148.0 L 454.0 126.0" fill="none" stroke="var(--svg-accent, #8f4622)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+  <text x="460.0" y="152.0" text-anchor="end" fill="var(--svg-accent, #8f4622)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">21 EMA</text>
+  <polyline points="52.0,106.0 86.0,160.0 114.0,128.0 150.0,182.0 174.0,150.0 212.0,238.0" fill="none" stroke="var(--svg-bear, #b23b32)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="212.0" cy="238.0" r="3.8" fill="var(--svg-bear, #b23b32)" stroke="var(--svg-bg, #ffffff)" stroke-width="1.4"/>
+  <text x="146.0" y="240.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">顺势过冲</text>
+  <polyline points="212.0,238.0 244.0,194.0 264.0,210.0 290.0,174.0" fill="none" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="300.0" y1="168.0" x2="300.0" y2="198.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4"/>
+  <rect x="295.5" y="176.0" width="9.0" height="16.0" rx="1.2" fill="var(--svg-bear, #b23b32)" fill-opacity="0.88" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="294.0" y1="206.0" x2="306.0" y2="218.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="306.0" y1="206.0" x2="294.0" y2="218.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="302.0" y="232.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">双 KEP 裸 2ES 陷阱</text>
+  <polyline points="308.0,178.0 368.0,138.0 444.0,114.0" fill="none" stroke="var(--svg-bull, #1d6f57)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#tw05-ar-bull)"/>
+  <rect x="322.5" y="97.0" width="71" height="18" rx="4" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <text x="358.0" y="109.2" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">直接反杀扫损</text>
+  <text x="38.0" y="276.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="10.1" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 过冲后或 4 触大趋势已破线新低，双 KEP 裸 2E 亦是陷阱</text>
+  <text x="38.0" y="296.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="10.0" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 对策：立即停止顺旧趋势追单，至少等次级确认或空仓观望</text>
+  <rect x="488" y="64" width="448" height="246" rx="8" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" fill-opacity="0.46" stroke="var(--svg-bear, #b23b32)" stroke-width="1.2"/>
+  <text x="500" y="86" fill="var(--svg-bear, #b23b32)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">陷阱② · EMA 错侧伪 F2ES 强抄底</text>
+  <text x="924" y="85" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">【V02 自曝/V12 警示】</text>
+  <path d="M 504.0 114.0 Q 616.0 136.0, 676.0 147.0 Q 736.0 158.0, 791.0 169.0 Q 846.0 180.0, 883.0 189.0 L 920.0 198.0" fill="none" stroke="var(--svg-accent, #8f4622)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 3"/>
+  <text x="918.0" y="176.0" text-anchor="end" fill="var(--svg-accent, #8f4622)" font-size="9.6" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">21 EMA 压顶</text>
+  <polyline points="508.0,128.0 544.0,180.0 560.0,162.0 584.0,218.0 620.0,174.0 642.0,196.0 672.0,168.0 694.0,192.0" fill="none" stroke="var(--svg-ink, #1c1b18)" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="704.0" y1="170.0" x2="704.0" y2="198.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="699.0" y="176.0" width="10.0" height="16.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <text x="642.0" y="214.0" text-anchor="middle" fill="var(--svg-muted, #767168)" font-size="9.0" font-weight="500" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1ES</text>
+  <line x1="698.0" y1="154.0" x2="710.0" y2="166.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="710.0" y1="154.0" x2="698.0" y2="166.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <rect x="679.5" y="111.0" width="137" height="18" rx="4" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <text x="748.0" y="123.3" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.4" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">收于 EMA 下方 · 伪 F2ES</text>
+  <line x1="734.0" y1="132.0" x2="708.0" y2="154.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <polyline points="712.0,178.0 756.0,206.0 836.0,250.0" fill="none" stroke="var(--svg-bear, #b23b32)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#tw05-ar-bear)"/>
+  <text x="846.0" y="248.0" text-anchor="start" fill="var(--svg-bear, #b23b32)" font-size="9.4" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">继续创出新低</text>
+  <text x="502.0" y="276.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="10.1" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 标准多头反转必先站上 21 EMA 并获托底；错侧强买易成多头陷阱</text>
+  <text x="502.0" y="296.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="10.0" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 诚实注记：TW 称极清晰背景进阶可酌情破例【V12】，新手严守</text>
+  <rect x="24" y="328" width="448" height="246" rx="8" fill="var(--svg-gold-fill, rgba(165, 108, 25, 0.14))" fill-opacity="0.46" stroke="var(--svg-gold, #a56c19)" stroke-width="1.2"/>
+  <text x="36" y="350" fill="var(--svg-gold, #a56c19)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">陷阱③ · 回调未完接飞刀 &amp; 追首破</text>
+  <text x="460" y="349" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">【V01/V05/V12】</text>
+  <text x="136.0" y="366.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">A. 回调通道未破 · 抢接 1EL 飞刀</text>
+  <line x1="58.0" y1="384.0" x2="176.0" y2="456.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <line x1="58.0" y1="422.0" x2="176.0" y2="494.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <polyline points="42.0,434.0 60.0,388.0 98.0,444.0" fill="none" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="116.0" y1="424.0" x2="116.0" y2="448.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="111.5" y="428.0" width="9.0" height="16.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="110.5" y1="406.5" x2="121.5" y2="417.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="121.5" y1="406.5" x2="110.5" y2="417.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="130.0" y="412.0" text-anchor="start" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">抢 1EL</text>
+  <polyline points="122.0,430.0 158.0,484.0" fill="none" stroke="var(--svg-bear, #b23b32)" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#tw05-ar-bear)"/>
+  <text x="172.0" y="498.0" text-anchor="start" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">腿2 扫损</text>
+  <line x1="242.0" y1="362.0" x2="242.0" y2="514.0" stroke="var(--svg-border, #d9d3c7)" stroke-width="1" stroke-linecap="round"/>
+  <text x="356.0" y="366.0" text-anchor="middle" fill="var(--svg-gold, #a56c19)" font-size="9.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">B. 下跌首次破线 · 见大阳抢抄底</text>
+  <line x1="262.0" y1="382.0" x2="382.0" y2="454.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <polyline points="262.0,386.0 286.0,434.0 296.0,408.0 314.0,466.0" fill="none" stroke="var(--svg-bear, #b23b32)" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="330.0" y1="436.0" x2="330.0" y2="462.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="326.0" y="440.0" width="8.0" height="18.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="344.0" y1="412.0" x2="344.0" y2="442.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="340.0" y="416.0" width="8.0" height="22.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="358.0" y1="390.0" x2="358.0" y2="418.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="354.0" y="394.0" width="8.0" height="20.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="362.5" y1="378.5" x2="373.5" y2="389.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="373.5" y1="378.5" x2="362.5" y2="389.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="380.0" y="386.0" text-anchor="start" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">禁追首破</text>
+  <polyline points="364.0,396.0 424.0,502.0" fill="none" stroke="var(--svg-bear, #b23b32)" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#tw05-ar-bear)"/>
+  <text x="422.0" y="514.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">回测新低套牢</text>
+  <text x="38.0" y="538.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="10.1" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• A：逆势回调通道未破线/未走两腿前，严禁提前顺势接飞刀</text>
+  <text x="38.0" y="558.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="10.0" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• B：下跌通道首次被大阳破线后仍大概率回测新低【V04/V12】</text>
+  <rect x="488" y="328" width="448" height="246" rx="8" fill="var(--svg-accent-fill, rgba(143, 70, 34, 0.11))" fill-opacity="0.46" stroke="var(--svg-accent, #8f4622)" stroke-width="1.2"/>
+  <text x="500" y="350" fill="var(--svg-accent, #8f4622)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">陷阱④ · EMA 穿棒拥挤 &amp; 1.8R 空间检</text>
+  <text x="924" y="349" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">【TW + SOP 契约③】</text>
+  <text x="590.0" y="366.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">EMA 走平穿棒 = 禁区</text>
+  <line x1="508.0" y1="434.0" x2="674.0" y2="434.0" stroke="var(--svg-accent, #8f4622)" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="5 3"/>
+  <line x1="526.0" y1="412.0" x2="526.0" y2="456.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4"/>
+  <rect x="521.5" y="422.0" width="9.0" height="24.0" rx="1.2" fill="var(--svg-bear, #b23b32)" fill-opacity="0.88" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="548.0" y1="416.0" x2="548.0" y2="454.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="543.5" y="424.0" width="9.0" height="20.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="570.0" y1="410.0" x2="570.0" y2="458.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4"/>
+  <rect x="565.5" y="433.0" width="9.0" height="2.0" rx="1.2" fill="var(--svg-bear, #b23b32)" fill-opacity="0.88" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="592.0" y1="414.0" x2="592.0" y2="456.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4"/>
+  <rect x="587.5" y="424.0" width="9.0" height="20.0" rx="1.2" fill="var(--svg-bear, #b23b32)" fill-opacity="0.88" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="614.0" y1="412.0" x2="614.0" y2="458.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.4"/>
+  <rect x="609.5" y="422.0" width="9.0" height="24.0" rx="1.2" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.84" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="639.0" y1="427.0" x2="653.0" y2="441.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="653.0" y1="427.0" x2="639.0" y2="441.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="590.0" y="478.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.4" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">双向拉锯绞杀 · 必须空仓</text>
+  <text x="590.0" y="496.0" text-anchor="middle" fill="var(--svg-muted, #767168)" font-size="9.0" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">仅整体居 EMA 上且不穿棒较轻</text>
+  <text x="590.0" y="511.0" text-anchor="middle" fill="var(--svg-muted, #767168)" font-size="8.8" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">【TW V14 05:26 细则】</text>
+  <line x1="686.0" y1="360.0" x2="686.0" y2="518.0" stroke="var(--svg-border, #d9d3c7)" stroke-width="1" stroke-linecap="round"/>
+  <text x="810.0" y="366.0" text-anchor="middle" fill="var(--svg-ink, #1c1b18)" font-size="9.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">契约③ · 3 秒空间硬检（等比例 1R）</text>
+  <rect x="700.0" y="410.0" width="102.0" height="20.0" rx="3" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" stroke="var(--svg-bear, #b23b32)" stroke-width="1.1"/>
+  <text x="751.0" y="424.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.8" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">15M 墙</text>
+  <line x1="714.0" y1="472.0" x2="784.0" y2="472.0" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="714.0" y1="508.0" x2="784.0" y2="508.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <line x1="748.0" y1="472.0" x2="748.0" y2="508.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="748.0" y1="472.0" x2="748.0" y2="430.0" stroke="var(--svg-gold, #a56c19)" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="742.0" y="494.0" text-anchor="end" fill="var(--svg-bear, #b23b32)" font-size="9.0" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1R</text>
+  <text x="742.0" y="455.0" text-anchor="end" fill="var(--svg-bear, #b23b32)" font-size="9.0" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1.17R</text>
+  <line x1="780.5" y1="446.5" x2="791.5" y2="457.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="791.5" y1="446.5" x2="780.5" y2="457.5" stroke="var(--svg-bear, #b23b32)" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="750.0" y="524.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">空间不足 · 放弃</text>
+  <rect x="818.0" y="376.0" width="104.0" height="20.0" rx="3" fill="var(--svg-bear-fill, rgba(178, 59, 50, 0.12))" stroke="var(--svg-bear, #b23b32)" stroke-width="1.1"/>
+  <text x="870.0" y="390.0" text-anchor="middle" fill="var(--svg-bear, #b23b32)" font-size="9.8" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">对侧墙</text>
+  <line x1="832.0" y1="407.0" x2="908.0" y2="407.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 2"/>
+  <line x1="832.0" y1="472.0" x2="908.0" y2="472.0" stroke="var(--svg-ink, #1c1b18)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="832.0" y1="508.0" x2="908.0" y2="508.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <line x1="866.0" y1="472.0" x2="866.0" y2="508.0" stroke="var(--svg-bear, #b23b32)" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="866.0" y1="472.0" x2="866.0" y2="407.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="2.2" stroke-linecap="round" marker-end="url(#tw05-ar-bull)"/>
+  <text x="860.0" y="494.0" text-anchor="end" fill="var(--svg-bear, #b23b32)" font-size="9.0" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1R</text>
+  <text x="860.0" y="442.0" text-anchor="end" fill="var(--svg-bull, #1d6f57)" font-size="9.0" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1.8R</text>
+  <polyline points="900.0,440.0 904.5,444.2 912.0,435.5" fill="none" stroke="var(--svg-bull, #1d6f57)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="870.0" y="524.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">净空 2.1R · 放行</text>
+  <text x="502.0" y="544.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="10.1" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 下单前必测入场价至最近未缓解 15M/4H 墙净空 ≥ 1.7R–1.8R</text>
+  <text x="502.0" y="562.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="9.8" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 撞墙无空间哪怕形态再完美亦坚决跳过【SOP v1.0 契约③】</text>
+</svg>

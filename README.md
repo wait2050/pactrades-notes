@@ -1,10 +1,11 @@
 # Price Action
 
-以**第一性原理个人交易系统（置顶）**为核心，系统化融合与整理多套经典裸 K 价格行为与市场结构体系（含完整结构交易独立专著，以及 [PacTRADES](https://www.youtube.com/@PacTRADES)、[Stoic Trader](https://www.youtube.com/@StoicTrader)、[HigherLowsTrader](https://www.youtube.com/@HigherLowsTrader)、[Photon Trading](https://www.youtube.com/@PhotonTrading)、[Strange Labs](https://www.youtube.com/@strangestoic) 与 [Thomas Wade](https://www.youtube.com/@ThomasWade) 共 60 部视频精讲、1 篇全系列总览与 1 份实战执行手册，全站共 62 页 + 独立专著）的中文静态知识库：
+以**第一性原理个人交易系统（置顶）**为核心，系统化融合与整理多套经典裸 K 价格行为与市场结构体系（含完整结构交易独立专著，以及 [PacTRADES](https://www.youtube.com/@PacTRADES)、[Stoic Trader](https://www.youtube.com/@StoicTrader)、[HigherLowsTrader](https://www.youtube.com/@HigherLowsTrader)、[Photon Trading](https://www.youtube.com/@PhotonTrading)、[Strange Labs](https://www.youtube.com/@strangestoic) 与 [Thomas Wade](https://www.youtube.com/@ThomasWade) 共 60 部视频精讲、1 篇全系列总览与 2 份实战执行手册，全站共 63 页 + 独立专著）的中文静态知识库：
 
 ## 置顶核心：交易系统
 
-- **个人交易系统 · 唯一执行手册（`SOP` · [pages/trading-system-sop.html](pages/trading-system-sop.html)）**：基于第一性原理共创的 **XAUUSD × Maven 2-Step OMO** 纯日内三周期闭环手册（v1.0）——涵盖 0.5% 单笔风控与双向日内熔断、东八区 13:00–17:00 与 19:00–21:00 纯日内作战窗口、4H 叙事硬墙 + 15M 顺势与 Pac 50%/70% 区域生死淘汰、四大动能衰竭预警 + Dave 双顶双底 + 3 浪老化停手、2M Thomas Wade 入场接口槽、70% 固定 1.7R–1.8R 落袋 + 30% DTFX 21 EMA 实体追踪止损，并附 **5 幅深浅色自适应 SVG 矢量示意图**、可勾选盘前自检清单与 50 笔盲测验证计分表。
+- **个人交易系统 · 执行总手册（`SOP` · [pages/trading-system-sop.html](pages/trading-system-sop.html)）**：基于第一性原理构建的 **XAUUSD × Maven 2-Step OMO** 纯日内三周期闭环手册（v1.1 溯源重构版）——100% 沿用 v1.0 锁定的 0.5% 单笔风控与双向日内熔断、东八区 13:00–17:00 与 19:00–21:00 纯日内作战窗口、4H 叙事硬墙 + 15M 顺势与 Pac 50%/70% 区域生死淘汰、四大动能衰竭预警 + Dave 双顶双底 + 3 浪老化停手、70% 固定 1.7R–1.8R 落袋 + 30% DTFX 21 EMA 实体追踪止损，并按三层溯源标准接入模块 5 Thomas Wade 纯趋势 2M 入场规则，附 **5 幅深浅色自适应 SVG 矢量示意图**、可勾选盘前自检清单与 50 笔盲测验证计分表。
+- **个人交易系统 · 2M 入场专册（`2M` · [pages/tw-trend-entries-guide.html](pages/tw-trend-entries-guide.html)）**：**Thomas Wade 纯趋势 2M 入场执行手册**（模块 5 专属专册）——基于 28 期 Thomas Wade 原始逐字稿（站内 L47–L60 + 14 期纯趋势实战新片 V01–V14）零幻觉提炼，严格执行三层溯源标定（TW 原片实证 / SOP v1.0 既有锁定 / 跨市场适配·待盲测验证），剔除震荡区间逆势战术，涵盖三要素过滤、21 EMA 四态与短趋势线、机械数腿、纯趋势入场结构图谱、信号 K 线与内包线跨课边界、高频陷阱对照、9 组正反面真实案例、8 项 2M 开仓自检与 50 笔盲测校准参数表，并附 **7 幅深浅色自适应 SVG 矢量示意图**。
 - **独立专著 · 完整结构交易体系（`★` · [structure-trading-system/index.html](structure-trading-system/index.html)）**：《市场结构的秩序与判断》10 篇专著 + 28 幅矢量图解，提供全书单页合订本与实盘体检卡。
 
 ## 配套体系与课程精讲（共 61 页）
@@ -26,25 +27,28 @@
 ```text
 Price Action (repo)/
 ├── index.html                  # 分组目录首页（交易系统置顶，支持实时检索、宽度调节与深浅色主题切换）
-├── pages/                      # 各篇独立阅读页（由 scripts/build_site.py 编译生成，共 62 页）
-│   └── trading-system-sop.html # 置顶：个人交易系统执行手册（v1.0，含内联自适应矢量示意图）
-├── notes/                      # Markdown 源文件（trading-system-sop + 00-overview + 01..60，共 62 篇）
+├── pages/                      # 各篇独立阅读页（由 scripts/build_site.py 编译生成，共 63 页）
+│   ├── trading-system-sop.html     # 置顶：个人交易系统执行手册（v1.1 溯源重构版，含 5 幅内联矢量图）
+│   └── tw-trend-entries-guide.html # 置顶：Thomas Wade 纯趋势 2M 入场执行手册（含 7 幅内联矢量图）
+├── notes/                      # Markdown 源文件（trading-system-sop + tw-trend-entries-guide + 00-overview + 01..60，共 63 篇）
 ├── structure-trading-system/   # 独立专著《市场结构的秩序与判断》（10 篇 + 28 幅矢量图）
 ├── assets/
 │   ├── css/style.css           # 书卷式双栏排版样式 + 深浅色自适应 SVG 配色变量
 │   ├── js/app.js               # 主题切换、侧栏收起、阅读宽度、滚动目录高亮、检索与图文/SVG 灯箱
-│   ├── diagrams/               # 交易系统矢量 SVG 示意图（共 5 幅）
+│   ├── diagrams/               # 交易系统与 2M 专册矢量 SVG 示意图（共 12 幅）
 │   ├── frames/                 # 原片高清图表关键帧截图
 │   └── favicon.svg
 └── scripts/
-    ├── draw_sop_diagrams.py    # 生成交易系统 5 幅矢量 SVG 示意图
-    └── build_site.py           # 零第三方依赖的 Python 静态站点构建脚本
+    ├── draw_sop_diagrams.py      # 生成交易系统 SOP 5 幅矢量 SVG 示意图
+    ├── draw_tw_trend_diagrams.py # 生成 Thomas Wade 纯趋势 2M 专册 7 幅矢量 SVG 示意图
+    └── build_site.py             # 零第三方依赖的 Python 静态站点构建脚本
 ```
 
 ## 本地构建与预览
 
 ```bash
 python3 scripts/draw_sop_diagrams.py
+python3 scripts/draw_tw_trend_diagrams.py
 python3 scripts/build_site.py
 python3 -m http.server 8000
 ```

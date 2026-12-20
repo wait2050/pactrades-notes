@@ -24,13 +24,13 @@ REPO_URL = "https://github.com/wait2050/pactrades-notes"
 SITE_TITLE = "Price Action"
 SITE_SUBTITLE = "个人交易系统 · 市场结构 · 供需区域 · 价格行为"
 SITE_INTRO = (
-    "以个人第一性原理实战交易系统（XAUUSD × Maven 2-Step OMO 三周期执行手册，含 5 幅矢量示意图与 50 笔盲测表）为核心置顶，"
+    "以个人第一性原理实战交易系统（XAUUSD × Maven 2-Step OMO 三周期执行手册 SOP 与 Thomas Wade 纯趋势 2M 入场执行手册，共含 12 幅矢量示意图与 50 笔盲测校准协议）为核心置顶，"
     "向下系统化沉淀完整结构交易专著及 PacTRADES、Stoic Trader、DTFX、HigherLowsTrader、Photon Trading、Strange Labs 与 "
-    "Thomas Wade 共 60 部价格行为与市场结构课程精讲（全站 62 页 + 独立专著），构建从底层原理到机械执行的统一知识库。"
+    "Thomas Wade 共 60 部价格行为与市场结构课程精讲（全站 63 页 + 独立专著），构建从底层原理到机械执行的统一知识库。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {
-    "个人交易系统": "个人交易系统 · 唯一执行手册",
+    "个人交易系统": "个人交易系统 · 核心执行手册（SOP + 2M 入场专册）",
     "体系总览": "体系总览",
     "PacTRADES 核心课": "PacTRADES 核心九讲",
     "完整策略串联": "Stoic Trader 完整策略与 SBS 模型",
@@ -500,21 +500,24 @@ def render_lesson_page(
 
     if note.num == "SOP":
         kicker = "个人交易系统 · SOP"
+    elif note.num == "2M":
+        kicker = "个人交易系统 · 2M 入场专册"
     elif note.num == "00":
         kicker = "总览"
     else:
         kicker = f"第 {note.num} 讲"
 
+    is_system_doc = note.num in {"SOP", "2M"}
     meta_parts: list[str] = []
     if note.en_title:
-        if note.num == "SOP":
+        if is_system_doc:
             meta_parts.append(html.escape(note.en_title))
         else:
             meta_parts.append(f"原片：{html.escape(note.en_title)}")
     if note.channel:
         meta_parts.append(html.escape(note.channel))
     if note.duration:
-        if note.num == "SOP":
+        if is_system_doc:
             meta_parts.append(html.escape(note.duration))
         else:
             meta_parts.append(f"时长 {html.escape(note.duration)}")
@@ -534,6 +537,8 @@ def render_lesson_page(
     def _nav_label(n: Note) -> str:
         if n.num == "SOP":
             return "交易系统 SOP"
+        if n.num == "2M":
+            return "2M 入场专册"
         if n.num == "00":
             return "总览"
         return f"第 {n.num} 讲"
@@ -735,7 +740,7 @@ def render_index_page(notes: list[Note]) -> str:
           type="search"
           id="lesson-search"
           class="search-input"
-          placeholder="搜索交易系统、课程编号、标题或关键词（例如：SOP、黄金、Maven、市场结构、供需区、SBS、两段式回调、21 EMA）…"
+          placeholder="搜索系统、课程或关键词（例如：SOP、2M、黄金、Maven、供需区、21 EMA）…"
           aria-label="搜索课程与交易系统"
           autocomplete="off"
         >
@@ -779,8 +784,10 @@ def render_index_page(notes: list[Note]) -> str:
 
 
 def sort_key(note: Note) -> tuple[int, str]:
-    """Order SOP first, then 00-overview, then 01..60."""
+    """Order SOP first, then 2M entry guide, then 00-overview, then 01..60."""
     if note.num == "SOP":
+        return (-2, note.slug)
+    if note.num == "2M":
         return (-1, note.slug)
     try:
         return (int(note.num), note.slug)

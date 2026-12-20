@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" role="img">
+  <defs>
+    <marker id="tw03a-ar-ink" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-ink, #1c1b18)"/></marker>
+    <marker id="tw03a-ar-accent" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-accent, #8f4622)"/></marker>
+    <marker id="tw03a-ar-bull" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-bull, #1d6f57)"/></marker>
+    <marker id="tw03a-ar-bear" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-bear, #b23b32)"/></marker>
+    <marker id="tw03a-ar-gold" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-gold, #a56c19)"/></marker>
+    <marker id="tw03a-ar-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-blue, #2b5c8a)"/></marker>
+    <marker id="tw03a-ar-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1.5 L9 5 L1 8.5 Z" fill="var(--svg-muted, #767168)"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="484" rx="10" fill="var(--svg-bg, #ffffff)" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <line x1="48" y1="54" x2="48" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="96" y1="54" x2="96" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="144" y1="54" x2="144" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="192" y1="54" x2="192" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="240" y1="54" x2="240" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="288" y1="54" x2="288" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="336" y1="54" x2="336" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="384" y1="54" x2="384" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="432" y1="54" x2="432" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="480" y1="54" x2="480" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="528" y1="54" x2="528" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="576" y1="54" x2="576" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="624" y1="54" x2="624" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="672" y1="54" x2="672" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="720" y1="54" x2="720" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="768" y1="54" x2="768" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="816" y1="54" x2="816" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="864" y1="54" x2="864" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="912" y1="54" x2="912" y2="471" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="78" x2="942" y2="78" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="122" x2="942" y2="122" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="166" x2="942" y2="166" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="210" x2="942" y2="210" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="254" x2="942" y2="254" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="298" x2="942" y2="298" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="342" x2="942" y2="342" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="386" x2="942" y2="386" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <line x1="18" y1="430" x2="942" y2="430" stroke="var(--svg-grid, #ece8df)" stroke-width="1"/>
+  <text x="24" y="34" fill="var(--svg-ink, #1c1b18)" font-size="15.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">图 3A · 两大核心主战纯 K 线结构（顺势标准 2EL｜逆势失败 F2ES）</text>
+  <rect x="759" y="15" width="177" height="24" rx="5" fill="var(--svg-accent-fill, rgba(143, 70, 34, 0.11))" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <text x="847.5" y="31" text-anchor="middle" fill="var(--svg-accent, #8f4622)" font-size="11.5" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">TW 核心主战 · 纯 K 线实证</text>
+  <line x1="20" y1="50" x2="940" y2="50" stroke="var(--svg-border, #d9d3c7)" stroke-width="1"/>
+  <rect x="24" y="60" width="448" height="412" rx="8" fill="var(--svg-bull-fill, rgba(29, 111, 87, 0.13))" fill-opacity="0.46" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.2"/>
+  <text x="36" y="82" fill="var(--svg-bull, #1d6f57)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">核心主战① · 顺势标准 2EL</text>
+  <text x="460" y="81" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">首选主战【V09/L50】</text>
+  <line x1="36.0" y1="392.0" x2="460.0" y2="392.0" stroke="var(--svg-border, #d9d3c7)" stroke-width="1" stroke-linecap="round"/>
+  <text x="38.0" y="412.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="9.9" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 自 HH 跌破前低确立拐点：腿1 → 1EL(跳过) → 腿2 踩双 KEP</text>
+  <text x="38.0" y="432.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="9.9" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 回调短趋势线破线 + 腿2 创回调新低(L2&lt;L1)，Tier 1 阳线收于 EMA 上</text>
+  <text x="38.0" y="452.0" text-anchor="start" fill="var(--svg-bull, #1d6f57)" font-size="9.9" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 次棒上破信号高点 +1t 精准触发 2EL，硬止损放信号低点外 -1t</text>
+  <line x1="40.0" y1="354.0" x2="456.0" y2="239.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.45" stroke-linecap="round" stroke-dasharray="6 3"/>
+  <line x1="311.3" y1="169.0" x2="387.3" y2="253.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <path d="M 40.0 332.9 C 43.0 332.8, 52.1 332.9, 58.1 332.5 C 64.1 332.1, 70.1 331.3, 76.2 330.4 C 82.2 329.4, 88.2 328.1, 94.3 326.6 C 100.3 325.1, 106.3 322.7, 112.3 321.4 C 118.4 320.0, 124.4 319.1, 130.4 318.4 C 136.5 317.8, 142.5 318.1, 148.5 317.6 C 154.6 317.0, 160.6 316.3, 166.6 315.0 C 172.6 313.7, 178.7 311.8, 184.7 309.9 C 190.7 308.0, 196.8 305.2, 202.8 303.4 C 208.8 301.7, 214.8 300.5, 220.9 299.4 C 226.9 298.3, 232.9 297.8, 239.0 296.6 C 245.0 295.5, 251.0 294.1, 257.0 292.3 C 263.1 290.5, 269.1 288.1, 275.1 285.6 C 281.2 283.2, 287.2 280.6, 293.2 277.8 C 299.2 275.0, 305.3 271.2, 311.3 268.8 C 317.3 266.4, 323.4 264.8, 329.4 263.4 C 335.4 261.9, 341.4 261.7, 347.5 260.2 C 353.5 258.8, 359.5 256.0, 365.6 254.7 C 371.6 253.3, 377.6 253.4, 383.7 252.3 C 389.7 251.3, 395.7 249.9, 401.7 248.4 C 407.8 246.8, 413.8 245.2, 419.8 243.0 C 425.9 240.8, 431.9 238.1, 437.9 235.4 C 443.9 232.6, 453.0 228.1, 456.0 226.6" fill="none" stroke="var(--svg-accent, #8f4622)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="40.0" y1="289.0" x2="40.0" y2="329.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="35.0" y="299.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="58.1" y1="309.0" x2="58.1" y2="349.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="53.0" y="319.0" width="10.1" height="10.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="76.2" y1="299.0" x2="76.2" y2="339.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="71.1" y="309.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="94.3" y1="279.0" x2="94.3" y2="319.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="89.2" y="289.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="112.3" y1="259.0" x2="112.3" y2="299.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="107.3" y="269.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="130.4" y1="259.0" x2="130.4" y2="299.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="125.4" y="269.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="148.5" y1="279.0" x2="148.5" y2="319.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="143.5" y="289.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="166.6" y1="279.0" x2="166.6" y2="309.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="161.6" y="289.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="184.7" y1="249.0" x2="184.7" y2="299.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="179.6" y="259.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="202.8" y1="229.0" x2="202.8" y2="269.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="197.7" y="239.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="220.9" y1="229.0" x2="220.9" y2="269.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="215.8" y="239.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="239.0" y1="249.0" x2="239.0" y2="299.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="233.9" y="259.0" width="10.1" height="10.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="257.0" y1="239.0" x2="257.0" y2="279.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="252.0" y="249.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="275.1" y1="209.0" x2="275.1" y2="259.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="270.1" y="219.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="293.2" y1="189.0" x2="293.2" y2="229.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="288.2" y="199.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="311.3" y1="169.0" x2="311.3" y2="209.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="306.3" y="179.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="329.4" y1="189.0" x2="329.4" y2="219.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="324.3" y="189.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="347.5" y1="209.0" x2="347.5" y2="239.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="342.4" y="209.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="365.6" y1="189.0" x2="365.6" y2="229.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="360.5" y="199.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="383.7" y1="199.0" x2="383.7" y2="239.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="378.6" y="199.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="401.7" y1="209.0" x2="401.7" y2="259.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="396.7" y="209.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="419.8" y1="179.0" x2="419.8" y2="219.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="414.8" y="189.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="437.9" y1="149.0" x2="437.9" y2="199.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="432.9" y="159.0" width="10.1" height="30.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="456.0" y1="129.0" x2="456.0" y2="169.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="450.9" y="139.0" width="10.1" height="20.0" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="394.5" y1="204.0" x2="452.4" y2="204.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <line x1="389.1" y1="269.0" x2="452.4" y2="269.0" stroke="var(--svg-bear, #b23b32)" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <text x="58.1" y="366.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">T1</text>
+  <text x="148.5" y="340.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">T2</text>
+  <text x="239.0" y="316.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">T3</text>
+  <text x="311.3" y="161.0" text-anchor="middle" fill="var(--svg-ink, #1c1b18)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">HH</text>
+  <text x="365.6" y="179.0" text-anchor="middle" fill="var(--svg-muted, #767168)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">1EL 跳过</text>
+  <text x="383.7" y="282.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">L2·双KEP</text>
+  <text x="428.9" y="282.0" text-anchor="start" fill="var(--svg-bear, #b23b32)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.6" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">SL -1t</text>
+  <text x="394.5" y="141.0" text-anchor="middle" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">2EL +1t</text>
+  <line x1="398.1" y1="149.0" x2="418.0" y2="203.0" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 2"/>
+  <text x="45.4" y="131.0" text-anchor="start" fill="var(--svg-accent, #8f4622)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.9" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">21 EMA（橙实线）</text>
+  <text x="45.4" y="151.0" text-anchor="start" fill="var(--svg-bull, #1d6f57)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.9" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">上升趋势线 TL（绿虚线）</text>
+  <rect x="488" y="60" width="448" height="412" rx="8" fill="var(--svg-blue-fill, rgba(43, 92, 138, 0.12))" fill-opacity="0.46" stroke="var(--svg-blue, #2b5c8a)" stroke-width="1.2"/>
+  <text x="500" y="82" fill="var(--svg-blue, #2b5c8a)" font-size="12.5" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">核心主战② · 逆势失败 F2ES</text>
+  <text x="924" y="81" text-anchor="end" fill="var(--svg-muted, #767168)" font-size="10.2" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">诱空反杀【V05/V09】</text>
+  <line x1="500.0" y1="392.0" x2="924.0" y2="392.0" stroke="var(--svg-border, #d9d3c7)" stroke-width="1" stroke-linecap="round"/>
+  <text x="502.0" y="412.0" text-anchor="start" fill="var(--svg-ink, #1c1b18)" font-size="9.9" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 回调贴近上升 21 EMA 确立 LL，随后向上推进中空头两次抢空失败</text>
+  <text x="502.0" y="432.0" text-anchor="start" fill="var(--svg-soft, #4a4740)" font-size="9.9" font-weight="500" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 自 LL 起严格数空：1ES 破前低 → 2ES 再破前低均未破 LL（零重置）</text>
+  <text x="502.0" y="452.0" text-anchor="start" fill="var(--svg-blue, #2b5c8a)" font-size="9.9" font-weight="600" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">• 2ES 棒在 EMA 处被强买盘反包收于 EMA 上方，次棒 +1t 多头反杀</text>
+  <path d="M 504.0 347.9 C 507.2 346.9, 516.6 344.1, 522.9 342.2 C 529.2 340.2, 535.5 337.7, 541.8 336.0 C 548.1 334.4, 554.4 333.3, 560.7 332.3 C 567.0 331.3, 573.3 330.9, 579.6 329.9 C 585.9 328.8, 592.2 327.4, 598.5 325.8 C 604.8 324.2, 611.2 322.3, 617.5 320.2 C 623.8 318.1, 630.1 315.7, 636.4 313.2 C 642.7 310.7, 649.0 307.3, 655.3 305.0 C 661.6 302.7, 667.9 301.0, 674.2 299.4 C 680.5 297.8, 686.8 296.3, 693.1 295.3 C 699.4 294.3, 705.7 293.8, 712.0 293.4 C 718.3 292.9, 724.6 293.2, 730.9 292.6 C 737.2 292.1, 743.5 291.0, 749.8 290.0 C 756.1 289.1, 762.4 287.5, 768.7 286.7 C 775.0 286.0, 781.3 286.5, 787.6 285.6 C 793.9 284.8, 800.2 283.2, 806.5 281.8 C 812.8 280.4, 819.2 279.1, 825.5 277.4 C 831.8 275.7, 838.1 273.7, 844.4 271.5 C 850.7 269.3, 857.0 266.9, 863.3 264.3 C 869.6 261.7, 875.9 258.7, 882.2 255.8 C 888.5 253.0, 894.8 250.3, 901.1 247.2 C 907.4 244.2, 916.8 239.1, 920.0 237.5" fill="none" stroke="var(--svg-accent, #8f4622)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="504.0" y1="295.2" x2="504.0" y2="326.1" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="498.7" y="305.5" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="522.9" y1="274.5" x2="522.9" y2="305.5" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="517.6" y="284.8" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="541.8" y1="264.2" x2="541.8" y2="295.2" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="536.5" y="274.5" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="560.7" y1="264.2" x2="560.7" y2="305.5" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="555.4" y="274.5" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="579.6" y1="284.8" x2="579.6" y2="315.8" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="574.3" y="295.2" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="598.5" y1="274.5" x2="598.5" y2="305.5" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="593.2" y="284.8" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="617.5" y1="253.9" x2="617.5" y2="295.2" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="612.2" y="264.2" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="636.4" y1="233.3" x2="636.4" y2="274.5" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="631.1" y="243.6" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="655.3" y1="212.6" x2="655.3" y2="253.9" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="650.0" y="222.9" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="674.2" y1="212.6" x2="674.2" y2="253.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="668.9" y="222.9" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="693.1" y1="233.3" x2="693.1" y2="264.2" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="687.8" y="243.6" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="712.0" y1="243.6" x2="712.0" y2="284.8" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="706.7" y="253.9" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="730.9" y1="264.2" x2="730.9" y2="295.2" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="725.6" y="274.5" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="749.8" y1="253.9" x2="749.8" y2="284.8" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="744.5" y="264.2" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="768.7" y1="243.6" x2="768.7" y2="274.5" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="763.4" y="253.9" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="787.6" y1="253.9" x2="787.6" y2="284.8" stroke="var(--svg-bear, #b23b32)" stroke-width="1.35"/>
+  <rect x="782.3" y="253.9" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bear, #b23b32)" fill-opacity="0.9" stroke="var(--svg-bear, #b23b32)" stroke-width="1"/>
+  <line x1="806.5" y1="233.3" x2="806.5" y2="274.5" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="801.2" y="243.6" width="10.6" height="30.9" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="825.5" y1="233.3" x2="825.5" y2="284.8" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="820.2" y="233.3" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="844.4" y1="202.3" x2="844.4" y2="243.6" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="839.1" y="212.6" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="863.3" y1="181.7" x2="863.3" y2="222.9" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="858.0" y="192.0" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="882.2" y1="161.1" x2="882.2" y2="202.3" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="876.9" y="171.4" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="901.1" y1="150.7" x2="901.1" y2="181.7" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="895.8" y="161.1" width="10.6" height="10.3" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="920.0" y1="130.1" x2="920.0" y2="171.4" stroke="var(--svg-bull, #1d6f57)" stroke-width="1.35"/>
+  <rect x="914.7" y="140.4" width="10.6" height="20.6" rx="1.1" fill="var(--svg-bull, #1d6f57)" fill-opacity="0.86" stroke="var(--svg-bull, #1d6f57)" stroke-width="1"/>
+  <line x1="816.0" y1="228.1" x2="874.6" y2="228.1" stroke="var(--svg-blue, #2b5c8a)" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <line x1="817.9" y1="295.2" x2="889.7" y2="295.2" stroke="var(--svg-bear, #b23b32)" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="3 2"/>
+  <text x="655.3" y="204.6" text-anchor="middle" fill="var(--svg-muted, #767168)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.8" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">前高</text>
+  <text x="730.9" y="310.2" text-anchor="middle" fill="var(--svg-ink, #1c1b18)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">LL</text>
+  <text x="787.6" y="299.8" text-anchor="middle" fill="var(--svg-bear, #b23b32)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.3" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">1ES</text>
+  <text x="823.5" y="308.8" text-anchor="middle" fill="var(--svg-bear, #b23b32)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.9" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">2ES 诱空</text>
+  <text x="893.5" y="297.2" text-anchor="start" fill="var(--svg-bear, #b23b32)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.7" font-weight="700" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">SL -1t</text>
+  <text x="783.9" y="159.0" text-anchor="middle" fill="var(--svg-blue, #2b5c8a)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="9.2" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">F2ES 反杀 +1t</text>
+  <line x1="806.5" y1="167.2" x2="842.5" y2="227.1" stroke="var(--svg-blue, #2b5c8a)" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 2"/>
+  <text x="509.7" y="146.6" text-anchor="start" fill="var(--svg-accent, #8f4622)" stroke="var(--svg-bg, #ffffff)" stroke-width="3" stroke-linejoin="round" paint-order="stroke" font-size="8.9" font-weight="700" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC',-apple-system,BlinkMacSystemFont,sans-serif">21 EMA（上升托底）</text>
+</svg>
