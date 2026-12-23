@@ -24,13 +24,13 @@ REPO_URL = "https://github.com/wait2050/pactrades-notes"
 SITE_TITLE = "Price Action"
 SITE_SUBTITLE = "个人交易系统 · 市场结构 · 供需区域 · 价格行为"
 SITE_INTRO = (
-    "以个人第一性原理实战交易系统（XAUUSD × Maven 2-Step OMO 三周期执行手册 SOP 与 Thomas Wade 纯趋势 2M 入场执行手册，共含 12 幅矢量示意图与 50 笔盲测校准协议）为核心置顶，"
-    "向下系统化沉淀完整结构交易专著及 PacTRADES、Stoic Trader、DTFX、HigherLowsTrader、Photon Trading、Strange Labs 与 "
-    "Thomas Wade 共 60 部价格行为与市场结构课程精讲（全站 63 页 + 独立专著），构建从底层原理到机械执行的统一知识库。"
+    "以最新置顶的个人三周期实战交易系统（4H/15M 结构、Zone 30%/50%/70% 生命周期、15M 波段计数、四大价格预期体系与 2M 双模型入场）为核心，"
+    "配套历史 SOP / 2M 入场专册、独立结构交易专著，以及 PacTRADES、Stoic Trader、DTFX、HigherLowsTrader、Photon Trading、Strange Labs 与 "
+    "Thomas Wade 共 60 部价格行为与市场结构课程精讲，构建从底层原理到机械执行的统一知识库。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {
-    "个人交易系统": "个人交易系统 · 核心执行手册（SOP + 2M 入场专册）",
+    "个人交易系统": "个人交易系统 · 核心总纲（最新置顶）与配套手册",
     "体系总览": "体系总览",
     "PacTRADES 核心课": "PacTRADES 核心九讲",
     "完整策略串联": "Stoic Trader 完整策略与 SBS 模型",
@@ -498,7 +498,9 @@ def render_lesson_page(
     """Render a complete standalone HTML lesson page."""
     body_html, toc_items = render_markdown(note.body_md, note.video_id)
 
-    if note.num == "SOP":
+    if note.num == "SYS":
+        kicker = "个人交易系统 · 最新置顶总纲"
+    elif note.num == "SOP":
         kicker = "个人交易系统 · SOP"
     elif note.num == "2M":
         kicker = "个人交易系统 · 2M 入场专册"
@@ -507,7 +509,7 @@ def render_lesson_page(
     else:
         kicker = f"第 {note.num} 讲"
 
-    is_system_doc = note.num in {"SOP", "2M"}
+    is_system_doc = note.num in {"SYS", "SOP", "2M"}
     meta_parts: list[str] = []
     if note.en_title:
         if is_system_doc:
@@ -535,6 +537,8 @@ def render_lesson_page(
     )
 
     def _nav_label(n: Note) -> str:
+        if n.num == "SYS":
+            return "个人交易系统总纲"
         if n.num == "SOP":
             return "交易系统 SOP"
         if n.num == "2M":
@@ -784,7 +788,9 @@ def render_index_page(notes: list[Note]) -> str:
 
 
 def sort_key(note: Note) -> tuple[int, str]:
-    """Order SOP first, then 2M entry guide, then 00-overview, then 01..60."""
+    """Order SYS first (pinned #1), then SOP, then 2M entry guide, then 00-overview, then 01..60."""
+    if note.num == "SYS":
+        return (-3, note.slug)
     if note.num == "SOP":
         return (-2, note.slug)
     if note.num == "2M":

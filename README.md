@@ -4,6 +4,7 @@
 
 ## 置顶核心：交易系统
 
+- **个人自研三周期交易系统总纲（`SYS` · [pages/my-trading-system.html](pages/my-trading-system.html) ｜ 源码 [notes/my-trading-system.md](notes/my-trading-system.md)）**：最新置顶核心总纲——4H/15M 受保护性高低点与人工内部波段过滤、Zone 30%/50%/70% 生命周期、15M 专属 Dave 三波段计数红线、4H/15M 四大价格预期体系（动能衰竭、SBS 结构辨伪、Pac 内部折线三预期、扫流动性后三大预期，剔除圆弧顶底），以及 2M 顺 15M 结构的双模型入场（EMA 21 过滤 2E/F2E + 不强求 EMA 21 侧的 15M 显著流动性引线两段回调吞没），含 8 幅原片与矢量图解（止盈止损与风控待后续补充）。
 - **个人交易系统 · 执行总手册（`SOP` · [pages/trading-system-sop.html](pages/trading-system-sop.html)）**：基于第一性原理构建的 **XAUUSD × Maven 2-Step OMO** 纯日内三周期闭环手册（v1.1 溯源重构版）——100% 沿用 v1.0 锁定的 0.5% 单笔风控与双向日内熔断、东八区 13:00–17:00 与 19:00–21:00 纯日内作战窗口、4H 叙事硬墙 + 15M 顺势与 Pac 50%/70% 区域生死淘汰、四大动能衰竭预警 + Dave 双顶双底 + 3 浪老化停手、70% 固定 1.7R–1.8R 落袋 + 30% DTFX 21 EMA 实体追踪止损，并按三层溯源标准接入模块 5 Thomas Wade 纯趋势 2M 入场规则，附 **5 幅深浅色自适应 SVG 矢量示意图**、可勾选盘前自检清单与 50 笔盲测验证计分表。
 - **个人交易系统 · 2M 入场专册（`2M` · [pages/tw-trend-entries-guide.html](pages/tw-trend-entries-guide.html)）**：**Thomas Wade 纯趋势 2M 入场执行手册**（模块 5 专属专册）——基于 28 期 Thomas Wade 原始逐字稿（站内 L47–L60 + 14 期纯趋势实战新片 V01–V14）零幻觉提炼，严格执行三层溯源标定（TW 原片实证 / SOP v1.0 既有锁定 / 跨市场适配·待盲测验证），剔除震荡区间逆势战术，涵盖三要素过滤、21 EMA 四态与短趋势线、机械数腿、纯趋势入场结构图谱、信号 K 线与内包线跨课边界、高频陷阱对照、9 组正反面真实案例、8 项 2M 开仓自检与 50 笔盲测校准参数表，并附 **7 幅深浅色自适应 SVG 矢量示意图**。
 - **独立专著 · 完整结构交易体系（`★` · [structure-trading-system/index.html](structure-trading-system/index.html)）**：《市场结构的秩序与判断》10 篇专著 + 28 幅矢量图解，提供全书单页合订本与实盘体检卡。
