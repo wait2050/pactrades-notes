@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第 67 讲 · 4 小时三段论（4H PO3）核心模型：10:00 AM 开盘、影线操纵、SMT 交付转变与三阶进场 — Price Action</title>
+  <meta name="description" content="MonsterLab（Dexter）于 2023 年 10 月 26 日纽约早盘实战直播中完整拆解彻底改变其交易生涯的 4H PO3 搭配高周期机构订单流（HTF IOF）核心模型：围绕纽约时间 10:00 AM 四小时开盘线，拆解吸筹盘整的多种几何形态（矩形/三角形/下行通道）、未成型上影线驱动的 2–2.5 SD 溢价区操纵、道指（YM）与纳指（NQ）11:01 同步 SMT 触发交付状态转变（CISD）、DXY 反向看涨破位块（+Breaker）共振、从 -OB / FVG / 10:00 AM 开盘与 -1/-1.5 SD 银弹区到 -2/-2.5 SD 派发终点的三级进场梯队，以及主区间（Main Range）与重叠区间（Overlapping Range）标准差嵌套映射法则。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script>(function(){try{var d=document.documentElement;var t=localStorage.getItem('pactrades-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);if(localStorage.getItem('pactrades-sidebar-collapsed')==='1'){d.setAttribute('data-sidebar','collapsed');}var w=localStorage.getItem('pactrades-width');if(w){d.style.setProperty('--content-width',w);}}catch(e){}})();</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-slug="67-dexter-4h-po3-model">
+  <header class="mobile-bar">
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开目录" aria-expanded="false">☰ 目录</button>
+    <a class="mobile-bar-title" href="../index.html">Price Action</a>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <a class="sidebar-title" href="../index.html">Price Action</a>
+      <p class="sidebar-subtitle">个人交易系统 · 市场结构 · 供需区域 · 价格行为</p>
+    </div>
+
+    <div class="sidebar-actions">
+      <a class="back-link" href="../index.html">← 返回目录</a>
+      <div class="sidebar-action-btns">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+        <button type="button" class="sidebar-collapse-btn" data-sidebar-toggle aria-label="收起侧边栏" aria-expanded="true" title="收起侧边栏 (快捷键 [)">« 收起</button>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="本讲目录">
+      <p class="toc-heading">本讲目录</p>
+      <ul class="toc-list">
+        <li class="toc-item"><a class="toc-link" href="#sec-1">一、本课导读与核心突破</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-2">二、4H PO3 三阶段动力学拆解：从吸筹形态到三阶派发进场</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-3">三、影线形成原理、手写蓝图解码与 SMT 交付状态转变（CISD）</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-4">四、高阶空间映射：主区间 vs. 重叠区间、溢价均衡位与 DXY 反向确认</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-5">五、4H PO3 实战规则、三阶进场与四市场坐标速查表</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-6">六、与 MonsterLab 系列及站内课程体系的深度衔接</a></li>
+        <li class="toc-item"><a class="toc-link" href="#sec-7">七、原片强调的核心铁律、常见误区与实操回测清单</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <button type="button" class="sidebar-expand-btn" data-sidebar-toggle aria-label="展开侧边栏" aria-expanded="false" title="展开侧边栏 (快捷键 [)">☰ 目录</button>
+
+  <div class="reader-controls">
+    <div class="width-control">
+        <button type="button" class="width-toggle" data-width-toggle aria-label="调整阅读宽度" aria-expanded="false" title="调整阅读宽度">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M3 12h18"/></svg>
+          <span>宽度</span>
+        </button>
+        <div class="width-popover" hidden>
+          <div class="width-popover-head">
+            <span>阅读宽度</span>
+            <span class="width-value">740px</span>
+          </div>
+          <input type="range" class="width-slider" min="560" max="1400" step="20" value="740" aria-label="阅读宽度滑块">
+          <div class="width-presets">
+            <button type="button" class="width-preset-btn" data-width-preset="640px">窄</button>
+            <button type="button" class="width-preset-btn" data-width-preset="740px">默认</button>
+            <button type="button" class="width-preset-btn" data-width-preset="960px">宽</button>
+            <button type="button" class="width-preset-btn" data-width-preset="100%">铺满</button>
+          </div>
+        </div>
+      </div>
+    <button type="button" class="theme-toggle reader-theme-toggle" data-theme-toggle aria-label="切换主题">深色</button>
+  </div>
+
+  <main class="main-content">
+    <article class="article-container">
+      <header class="article-header">
+        <p class="article-kicker">第 67 讲</p>
+        <h1 class="article-title">4 小时三段论（4H PO3）核心模型：10:00 AM 开盘、影线操纵、SMT 交付转变与三阶进场</h1>
+        <p class="article-meta">原片：4H Power of Three Model - The Video That Changed How I Trade Forever · MonsterLab (Dexter) · 时长 08:13 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看</a></p>
+      </header>
+
+      <div class="prose">
+<h2 id="sec-1">一、本课导读与核心突破</h2>
+<p>本集由 <strong>MonsterLab（Dexter）</strong> 主讲，取材自 <strong>2023 年 10 月 26 日（周四）纽约早盘（约 10:00–11:56 UTC-4）</strong> 的实盘直播切片（全长 8 分 13 秒，中英/西英双语问答交织）。尽管时长精炼，Dexter 在标题中直接将其定义为<strong>“彻底改变我交易方式的视频（The Video That Changed How I Trade Forever）”</strong>——原因在于，本片首次将他在手写笔记本中沉淀成型的 <strong>4 小时三段论搭配高周期机构订单流模型（Model 4H PO3 with HTF IOF）</strong>，与 <strong>NQZ2023（纳指期货 1m）</strong>、<strong>ESZ2023（标普期货 1m）</strong>、<strong>YMZ2023（道指期货 1m）</strong> 及 <strong>DXY（美元指数 1m）</strong> 的实时盘面逐帧对齐，完整交付了一套从“时间锚点 → 吸筹识别 → 影线操纵预判 → SMT 交付转变确认 → 三阶进场梯队 → 双层标准差嵌套”的可机械复用闭环。</p>
+<p>如果在 <a href="61-dexter-sd-po3.html">第 61 讲：ICT 标准差 + 三段论全周期同步</a> 中你已经掌握了“用标准差连续测量一根高周期 K 线三个阶段”的通用骨架，那么本讲就是将其压缩进<strong>纽约早盘 10:00 AM 四小时 K 线（4H NYO Candle）</strong>的精密日内狙击战术版：</p>
+<blockquote><p><strong>核心突破（时间锚点 + 影线必然性 + 跨市场 SMT 确认 + 双层 SD 嵌套）</strong>：当高周期机构订单流（HTF IOF）看跌时，纽约时间 <strong>10:00 AM</strong> 开盘的 4 小时 K 线若尚未形成上影线，价格在完成无位移的窄幅吸筹后，<strong>必然先向上突破 10:00 AM 开盘价完成操纵以打印上影线</strong>；待价格推入 <strong>2 至 2.5 倍标准差（-2 至 -2.5 SD）</strong>、<strong>溢价区（Premium，0.5 均衡位上方）</strong> 与 <strong>高周期 PD Array</strong> 共振带，并由关联指数（道指 <strong>YM</strong> 创更高高点而纳指 <strong>NQ</strong> 创更低高点）给出 <strong>SMT 背离</strong> 及 <strong>DXY 反向确认</strong> 后，<strong>交付状态转变（CISD）</strong> 正式确立，随后顺势沿 <strong>-OB（第一进场）→ 位移 FVG（第二进场）→ 10:00 AM 开盘与 -1 至 -1.5 SD 银弹区（第三进场）</strong> 阶梯切入，直取 <strong>-2 至 -2.5 SD</strong> 派发终点。</p></blockquote>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f1.jpg" alt="图 1：4H PO3 实战全景总览（2023 年 10 月 26 日纽约早盘 11:45 UTC-4）——左侧 NQZ2023 下行吸筹通道 A、2–2.5 SD 操纵 M 与派发 D，中央手写 Model 4H PO3 笔记蓝图，右侧 ESZ2023 矩形吸筹框与 -OB 操纵，左下角 DXY 1m 反向扩张同步共振" loading="lazy" data-caption="图 1：4H PO3 实战全景总览（2023 年 10 月 26 日纽约早盘 11:45 UTC-4）——左侧 NQZ2023 下行吸筹通道 A、2–2.5 SD 操纵 M 与派发 D，中央手写 Model 4H PO3 笔记蓝图，右侧 ESZ2023 矩形吸筹框与 -OB 操纵，左下角 DXY 1m 反向扩张同步共振" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=25s" data-mmss="00:25">
+  <figcaption>图 1：4H PO3 实战全景总览（2023 年 10 月 26 日纽约早盘 11:45 UTC-4）——左侧 NQZ2023 下行吸筹通道 A、2–2.5 SD 操纵 M 与派发 D，中央手写 Model 4H PO3 笔记蓝图，右侧 ESZ2023 矩形吸筹框与 -OB 操纵，左下角 DXY 1m 反向扩张同步共振 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=25s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 00:25</a></figcaption>
+</figure>
+<hr>
+<h2 id="sec-2">二、4H PO3 三阶段动力学拆解：从吸筹形态到三阶派发进场</h2>
+<h3 id="sub-1">2.1 阶段一（吸筹 / Accumulation）：破除“方框执念”，认清无位移震荡本质</h3>
+<p>模型从纽约时间 <strong>10:00 AM</strong> 四小时 K 线的开盘水平基准线（<strong>Open 10:00 A.M</strong>）启动（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=21s" target="_blank" rel="noopener noreferrer">00:21</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=31s" target="_blank" rel="noopener noreferrer">00:31</a>）。许多交易者只认“水平方框”盘整，一旦盘面走成斜向通道便误以为趋势已经爆发。Dexter 在西班牙语补充讲解中专门敲黑板纠正了这一致命盲区（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=40s" target="_blank" rel="noopener noreferrer">00:40</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=79s" target="_blank" rel="noopener noreferrer">01:19</a>）：</p>
+<ol>
+<li><strong>吸筹的几何外衣多变</strong>：吸筹区间并非永远呈现为规整的<strong>矩形/正方形（Square / Rectangular）</strong>；在真实市场中，它常常表现为<strong>三角形（Triangle）</strong>，或者呈<strong>向下倾斜的通道（Descending manner）</strong>。</li>
+<li><strong>判定吸筹的唯一底层动力学</strong>：无论外框是横盘还是斜盘，其内部价格行为完全相同——<strong>反复上上下下（Up and down / Arriba, abajo）的来回拉锯，既没有单边扩张（No expansions），也没有强势位移（No displacements）</strong>。</li>
+<li><strong>双指数现场对照（图 2）</strong>：在 <strong>10:00–10:30 AM</strong> 同一时段内，右侧 <strong>ESZ2023</strong> 在 <strong>4176.25–4185.50</strong> 走出了教科书式的水平矩形吸筹框（标记 <strong>A</strong>），而左侧 <strong>NQZ2023</strong> 则在 <strong>10:00 AM</strong> 开盘价（约 <strong>14330</strong>）下方一路以缓慢下行通道（标记 <strong>A</strong>）磨至约 <strong>14265</strong>，最终在后文提及的一处 <strong>15 分钟订单块（M15 Order Block）</strong> 处结束吸筹（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=455s" target="_blank" rel="noopener noreferrer">07:35</a>）。两者外貌迥异，但“无位移拉锯”的吸筹本质分毫不差。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f2.jpg" alt="图 2：吸筹阶段几何形态双指数对照（10:00–10:30 AM）——左侧 NQZ2023 走出下行通道式吸筹（约 14330 缓跌至 14265），右侧 ESZ2023 走出标准水平矩形吸筹（4176.25–4185.50），共同特征是反复拉锯、零位移与零扩张" loading="lazy" data-caption="图 2：吸筹阶段几何形态双指数对照（10:00–10:30 AM）——左侧 NQZ2023 走出下行通道式吸筹（约 14330 缓跌至 14265），右侧 ESZ2023 走出标准水平矩形吸筹（4176.25–4185.50），共同特征是反复拉锯、零位移与零扩张" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=68s" data-mmss="01:08">
+  <figcaption>图 2：吸筹阶段几何形态双指数对照（10:00–10:30 AM）——左侧 NQZ2023 走出下行通道式吸筹（约 14330 缓跌至 14265），右侧 ESZ2023 走出标准水平矩形吸筹（4176.25–4185.50），共同特征是反复拉锯、零位移与零扩张 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=68s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 01:08</a></figcaption>
+</figure>
+<h3 id="sub-2">2.2 阶段二（操纵 / Manipulation）：开盘价之上的 2–2.5 SD 猎杀陷阱</h3>
+<p>吸筹结束后，市场进入极具欺骗性的<strong>操纵阶段（Manipulation，标记 M）</strong>。Dexter 给出了明确的空间量化标准与共振清单（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=86s" target="_blank" rel="noopener noreferrer">01:26</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=109s" target="_blank" rel="noopener noreferrer">01:49</a>）：</p>
+<ol>
+<li><strong>方向铁律（看跌 PO3 操纵永远在开盘价上方）</strong>：Dexter 在片中斩钉截铁地强调——<strong>“在看跌 4H PO3 中，操纵永远、永远、永远发生在 10:00 AM 开盘价之上（The manipulation ever, ever, ever is above the opening）”</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=203s" target="_blank" rel="noopener noreferrer">03:23</a>）。</li>
+<li><strong>标准差投射定位</strong>：选取吸筹区间内<strong>最清晰可辨的一段波段（Most discernible range）</strong>向上投射标准差，锁定 <strong>-2 至 -2.5 倍标准差（2 and 2.5 deviations）</strong> 作为操纵终点窗口。</li>
+<li><strong>操纵区三重高概率共振要素</strong>：当价格向上冲入 <strong>-2 至 -2.5 SD</strong> 时，并非盲目挂单摸顶，而是在该窗口内同时检查三项机构足迹（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=96s" target="_blank" rel="noopener noreferrer">01:36</a>）：<ul>
+<li><strong>高周期 PD Array（HTF PD Array）</strong>：例如高周期看跌订单块（<strong>-OB</strong>）或失衡区；</li>
+<li><strong>买方止损流动性（Buy Stops）</strong>：扫除前期老高点上方的空头止损与追多买单；</li>
+<li><strong>跨市场 SMT 背离（SMT for confirmations）</strong>：作为操纵动能耗尽的首要确认信号。</li>
+</ul></li>
+<li><strong>实盘落点验证（图 3）</strong>：在 <strong>NQZ2023</strong> 上，价格自下行吸筹低点强势拉升突破 <strong>10:00 AM</strong> 开盘价（约 <strong>14330</strong>），精准刺入上方浅橙色阴影带 <strong>M</strong>（<strong>-2 至 -2.5 SD</strong>，对应 <strong>14377–14392.50</strong>，实盘高点触及约 <strong>14385.5</strong>）；与此同时，<strong>ESZ2023</strong> 突破 <strong>10:00</strong> 开盘价（<strong>4185.5</strong>）后精准抵达 <strong>-2.5 SD</strong> 处的看跌订单块 <strong>-OB（4200.5）</strong>，两市场同步完成假突破诱多。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f3.jpg" alt="图 3：操纵阶段（M）2–2.5 SD 与高周期 PD Array 共振——NQ 突破 10:00 AM 开盘（14330）精准刺入 14377–14392.50 阴影操纵带，右侧 ES 同步冲入 -2.5 SD 与 4200.5 看跌订单块（-OB），右侧显示 NQ 4H NYO K 线全波幅 157.5 点" loading="lazy" data-caption="图 3：操纵阶段（M）2–2.5 SD 与高周期 PD Array 共振——NQ 突破 10:00 AM 开盘（14330）精准刺入 14377–14392.50 阴影操纵带，右侧 ES 同步冲入 -2.5 SD 与 4200.5 看跌订单块（-OB），右侧显示 NQ 4H NYO K 线全波幅 157.5 点" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=95s" data-mmss="01:35">
+  <figcaption>图 3：操纵阶段（M）2–2.5 SD 与高周期 PD Array 共振——NQ 突破 10:00 AM 开盘（14330）精准刺入 14377–14392.50 阴影操纵带，右侧 ES 同步冲入 -2.5 SD 与 4200.5 看跌订单块（-OB），右侧显示 NQ 4H NYO K 线全波幅 157.5 点 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=95s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 01:35</a></figcaption>
+</figure>
+<h3 id="sub-3">2.3 阶段三（派发 / Distribution）：三级阶梯进场与银弹区接力</h3>
+<p>操纵一旦在共振区完成反转，市场正式切换至顺应高周期机构订单流的<strong>派发/扩张阶段（Distribution，标记 D）</strong>。Dexter 将从操纵顶部到底部 <strong>-2 至 -2.5 SD</strong> 派发终点的整段主跌浪，拆解为<strong>三个由激进到稳健的标准进场位</strong>以及一段<strong>收尾延伸扩张</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=109s" target="_blank" rel="noopener noreferrer">01:49</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=198s" target="_blank" rel="noopener noreferrer">03:18</a>）：</p>
+<ol>
+<li><strong>第一进场（Entry 1 — 操纵顶部看跌订单块 -OB / Turtle Soup）</strong>：操纵末段转折瞬间形成的<strong>看跌订单块（-OB，NQ 约 14372）</strong>，这是“真正意义上的第一个潜在进场点（The first entry as such）”（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=115s" target="_blank" rel="noopener noreferrer">01:55</a>）。它的盈亏比最高，但对反转确认（下文 SMT）的时效要求也最严格。</li>
+<li><strong>第二进场（Entry 2 — 首次下破位移公允价值缺口 FVG）</strong>：紧随订单块下跌产生的<strong>下一段强劲位移（Next displacement）</strong>所留下的<strong>看跌公允价值缺口（Fair Value Gap，NQ 约 14353–14364）</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=132s" target="_blank" rel="noopener noreferrer">02:12</a>）。价格回补此 FVG 时，空头结构位移已然明牌，可信度显著抬升。</li>
+<li><strong>第三进场（Entry 3 — 10:00 AM 开盘价回踩 + 银弹区 FVG / SBZ）</strong>：当价格重新跌破 <strong>10:00 AM</strong> 开盘基准线（约 <strong>14330</strong>）并在开盘线附近再次打出位移与回踩（Return）时，寻找该区域内的<strong>内部流动性（Internal liquidity）</strong>——在本案中精准体现为位于 <strong>-1 至 -1.5 倍标准差</strong>的 <strong>FVG / SBZ（Silver Bullet Zone，银弹区，NQ 约 14316–14323）</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=143s" target="_blank" rel="noopener noreferrer">02:23</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=175s" target="_blank" rel="noopener noreferrer">02:55</a>）。本例中价格精准回踩至 <strong>-1 SD</strong> 附近（<strong>14316–14323</strong> 粉红区）后立刻顺势续跌，重演了 <a href="61-dexter-sd-po3.html">第 61 讲</a> 中银弹再派发区的经典爆发力。</li>
+<li><strong>最终扩张与派发终点（Volume Imbalance → -2 至 -2.5 SD）</strong>：离开银弹区后，价格在约 <strong>14275</strong> 附近形成最后一处<strong>成交量失衡（Volume Imbalance）</strong>小平台整理，随即发动<strong>最后一段扩张推进（Last expansion move）</strong>，精准砸抵向下投射的 <strong>-2 至 -2.5 倍标准差（NQ 最低约 14232.75；右侧 ES 同步扫清 4171.00 / 4170.25 卖方流动性 SSL）</strong>，完成整根 4 小时大阴线的全部派发使命（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=179s" target="_blank" rel="noopener noreferrer">02:59</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=198s" target="_blank" rel="noopener noreferrer">03:18</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f4.jpg" alt="图 4：派发阶段三级进场梯队与银弹区实盘标注——NQ 1m 依次呈现第一进场 -OB（约 14372）、第二进场位移 FVG（14353–14364）、第三进场 10:00 AM 开盘（14330）与 -1 至 -1.5 SD 银弹区 FVG/SBZ（14316–14323），红箭头标示再派发后直奔 -2 至 -2.5 SD（约 14232.75）终点" loading="lazy" data-caption="图 4：派发阶段三级进场梯队与银弹区实盘标注——NQ 1m 依次呈现第一进场 -OB（约 14372）、第二进场位移 FVG（14353–14364）、第三进场 10:00 AM 开盘（14330）与 -1 至 -1.5 SD 银弹区 FVG/SBZ（14316–14323），红箭头标示再派发后直奔 -2 至 -2.5 SD（约 14232.75）终点" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=172s" data-mmss="02:52">
+  <figcaption>图 4：派发阶段三级进场梯队与银弹区实盘标注——NQ 1m 依次呈现第一进场 -OB（约 14372）、第二进场位移 FVG（14353–14364）、第三进场 10:00 AM 开盘（14330）与 -1 至 -1.5 SD 银弹区 FVG/SBZ（14316–14323），红箭头标示再派发后直奔 -2 至 -2.5 SD（约 14232.75）终点 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=172s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 02:52</a></figcaption>
+</figure>
+<hr>
+<h2 id="sec-3">三、影线形成原理、手写蓝图解码与 SMT 交付状态转变（CISD）</h2>
+<h3 id="sub-4">3.1 为什么看跌 4H K 线开盘必须先涨？——影线打印法则与手写蓝图</h3>
+<p>在 <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=208s" target="_blank" rel="noopener noreferrer">03:28</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=274s" target="_blank" rel="noopener noreferrer">04:34</a> 段落，Dexter 揭示了整套 4H PO3 模型能够“提前预判下一阶段走势”的第一性原理——<strong>K 线影线形成规律（Wick Formation）</strong>：</p>
+<ul>
+<li><strong>高周期 K 线必须打印影线</strong>：一根标准的 4 小时阴线几乎不会光头光脚直线暴跌，<strong>价格需要在高点或低点打印出影线（Price needs to print the wicks in the high and the low）</strong>。</li>
+<li><strong>实时读盘线索</strong>：Dexter 回顾当天及前一日直播开场时的观察——当 <strong>10:00 AM</strong> 四小时新 K 线刚刚开启、先向下进入缓跌吸筹时，<strong>发育中的 4H K 线在顶部完全没有上影线</strong>。正是这一视觉缺口，成为提前预判<strong>操纵阶段即将向上拉起以打印上影线</strong>的核心钥匙（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=211s" target="_blank" rel="noopener noreferrer">03:31</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=241s" target="_blank" rel="noopener noreferrer">04:01</a>）。</li>
+</ul>
+<p>随后 Dexter 将镜头直接拉近至他的手写笔记本原型图（图 5 左侧，<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=263s" target="_blank" rel="noopener noreferrer">04:23</a>），逐字逐项还原该蓝图上的全部标注，每一笔皆是交易规则：</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">手写蓝图原文标注</th><th style="text-align:left">中文含义与实战执行细则</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left"><strong>Model 4H PO3 with HTF IOF</strong></td><td style="text-align:left">模型全称：融合<strong>高周期机构订单流（HTF IOF）</strong>的 <strong>4 小时三段论模型</strong>（顺大势不逆势）</td></tr><tr><td style="text-align:left"><strong>Tuesday, Thursday, Friday</strong></td><td style="text-align:left">高概率出击交易日：重点聚焦<strong>周二、周四、周五</strong>（本场实盘直播即周四 10 月 26 日）</td></tr><tr><td style="text-align:left"><strong>Open 10:00 a.m.</strong></td><td style="text-align:left">4 小时纽约早盘 K 线（4H NYO）开盘水平线，作为区分溢价操纵与折价派发的分水岭</td></tr><tr><td style="text-align:left"><strong>HTF PD</strong> + <strong>SMT (old H/PD)</strong></td><td style="text-align:left">操纵冲高至开盘线之上，触及<strong>高周期 PD Array</strong> 或旧高点（old H/PD），并画出斜向 <strong>SMT</strong> 背离线</td></tr><tr><td style="text-align:left"><strong>Stops above SMT.</strong></td><td style="text-align:left"><strong>风控止损锚点</strong>：所有空单保护止损统一置于 <strong>SMT 结构高点上方</strong></td></tr><tr><td style="text-align:left"><strong>3 处阶梯 entry 标注</strong></td><td style="text-align:left">依次对应顶部反转 <strong>-OB（第一进场）</strong>、次级位移 <strong>FVG（第二进场）</strong> 与 <strong>Open 10:00 a.m. 回踩（第三进场）</strong></td></tr><tr><td style="text-align:left"><strong>2.0 STDV / SSL / FVG / 2.5 STDV</strong></td><td style="text-align:left">派发止盈目标带：锁定 <strong>2.0 STDV</strong> 至 <strong>2.5 STDV</strong>，并优先对准区间的<strong>卖方流动性（SSL）与失衡缺口（FVG）</strong></td></tr><tr><td style="text-align:left">右侧阴影 <strong>4H PO3</strong> 阴线草图</td><td style="text-align:left">将全部微观路径抽象为右侧那根带长上影线的<strong>单一 4 小时看跌 K 线</strong>（上影线 = 操纵，黑色实体 = 派发）</td></tr>
+  </tbody>
+</table>
+</div>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f5.jpg" alt="图 5：Dexter 手写笔记本《Model 4H PO3 with HTF IOF》原型特写与道指（YMZ2023）SMT 对照——左侧完整写明周二/四/五交易日、HTF PD、SMT、Stops above SMT、Open 10:00 a.m.、三级 entry 与 2.0–2.5 STDV 目标；右侧道指 1m 清晰创出约 33170 更高高点 SMT（4H 波幅 204 点）" loading="lazy" data-caption="图 5：Dexter 手写笔记本《Model 4H PO3 with HTF IOF》原型特写与道指（YMZ2023）SMT 对照——左侧完整写明周二/四/五交易日、HTF PD、SMT、Stops above SMT、Open 10:00 a.m.、三级 entry 与 2.0–2.5 STDV 目标；右侧道指 1m 清晰创出约 33170 更高高点 SMT（4H 波幅 204 点）" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=271s" data-mmss="04:31">
+  <figcaption>图 5：Dexter 手写笔记本《Model 4H PO3 with HTF IOF》原型特写与道指（YMZ2023）SMT 对照——左侧完整写明周二/四/五交易日、HTF PD、SMT、Stops above SMT、Open 10:00 a.m.、三级 entry 与 2.0–2.5 STDV 目标；右侧道指 1m 清晰创出约 33170 更高高点 SMT（4H 波幅 204 点） · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=271s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 04:31</a></figcaption>
+</figure>
+<h3 id="sub-5">3.2 SMT 背离：如何信任第一进场（Turtle Soup）并确认交付状态转变（CISD）</h3>
+<p>直播间观众 Joan 提出了所有实战者最关心的痛点：<strong>操纵拉升那么猛，凭什么敢信任第一脚进场（Turtle Soup / 订单块空单）而不被继续拉爆？</strong> Dexter 给出了极其精确的分钟级答案（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=245s" target="_blank" rel="noopener noreferrer">04:05</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=335s" target="_blank" rel="noopener noreferrer">05:35</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=415s" target="_blank" rel="noopener noreferrer">06:55</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=435s" target="_blank" rel="noopener noreferrer">07:15</a>）：</p>
+<ol>
+<li><strong>三指数联查寻找 SMT 裂纹</strong>：同时盯盘 <strong>纳指（NQ）</strong>、<strong>标普（ES）</strong> 与 <strong>道指（YM）</strong> 这三大高度正相关的美股指数，操纵顶部几乎总会在其中某一个品种上露出 <strong>SMT 背离</strong> 马脚（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=274s" target="_blank" rel="noopener noreferrer">04:34</a>）。</li>
+<li><strong>11:01–11:02 分钟级精确同步（图 6）</strong>：将左侧 <strong>NQZ2023 1m</strong> 与右侧 <strong>YMZ2023 1m</strong> 的十字光标同时锁在 <strong>Thu 26 Oct '23 11:01–11:02</strong>：<ul>
+<li>右侧<strong>道指（YM）</strong>于 <strong>11:01–11:02</strong> 强势冲破前高，拉出<strong>更高高点（Higher High，约 33170）</strong>，顶部形成向上倾斜的 <strong>SMT</strong> 连线；</li>
+<li>同一分钟，左侧<strong>纳指（NQ）</strong>却无力刷新 10:55 创出的操纵高点，反而走出明显的<strong>更低高点（Lower High）</strong>，顶部形成向下倾斜的 <strong>SMT</strong> 连线。</li>
+</ul></li>
+<li><strong>从“猜顶”升级为“已确认的 CISD”</strong>：Dexter 明确指出，<strong>高位 SMT 是确认价格从操纵阶段向派发阶段发生交付状态转变（Change in the State of Delivery，简称 CISD）的第一确认工具（First confirmation tool）</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=315s" target="_blank" rel="noopener noreferrer">05:15</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=415s" target="_blank" rel="noopener noreferrer">06:55</a>）。观察时间轴对齐关系你会惊叹于它的可执行性：<ul>
+<li><strong>11:01</strong> 道指打印 SMT 高点的<strong>同一瞬间</strong>，纳指恰好处于第一进场 <strong>-OB（约 14372）</strong> 触发窗口；</li>
+<li>紧接着 <strong>11:02</strong>，纳指下挫后回踩至第二进场 <strong>FVG（14353–14364，光标精确读数 14356.00）</strong>，此时道指的 SMT 背离已经白纸黑字打印完成，你可以毫无心理负担地信任此 <strong>FVG</strong>（以及随后的第三进场 <strong>FVG / SBZ 14316–14323</strong>），并把止损稳妥放在 <strong>SMT</strong> 上方（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=286s" target="_blank" rel="noopener noreferrer">04:46</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=335s" target="_blank" rel="noopener noreferrer">05:35</a>）。</li>
+</ul></li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f6.jpg" alt="图 6：11:01–11:02 分钟级 SMT 交付转变同步放大——右侧道指（YM）在 11:01–11:02 创出更高高点（上倾 SMT 线），左侧纳指（NQ）同步走出更低高点（下倾 SMT 线）；三枚红圈清晰框定 SMT 确认后的第一进场 -OB（约 14372）、第二进场 FVG（14353–14364，光标定格 14356.00）与第三进场 FVG/SBZ（14316–14323）" loading="lazy" data-caption="图 6：11:01–11:02 分钟级 SMT 交付转变同步放大——右侧道指（YM）在 11:01–11:02 创出更高高点（上倾 SMT 线），左侧纳指（NQ）同步走出更低高点（下倾 SMT 线）；三枚红圈清晰框定 SMT 确认后的第一进场 -OB（约 14372）、第二进场 FVG（14353–14364，光标定格 14356.00）与第三进场 FVG/SBZ（14316–14323）" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=305s" data-mmss="05:05">
+  <figcaption>图 6：11:01–11:02 分钟级 SMT 交付转变同步放大——右侧道指（YM）在 11:01–11:02 创出更高高点（上倾 SMT 线），左侧纳指（NQ）同步走出更低高点（下倾 SMT 线）；三枚红圈清晰框定 SMT 确认后的第一进场 -OB（约 14372）、第二进场 FVG（14353–14364，光标定格 14356.00）与第三进场 FVG/SBZ（14316–14323） · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=305s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 05:05</a></figcaption>
+</figure>
+<hr>
+<h2 id="sec-4">四、高阶空间映射：主区间 vs. 重叠区间、溢价均衡位与 DXY 反向确认</h2>
+<p>在影片最后三分钟（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=336s" target="_blank" rel="noopener noreferrer">05:36</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=493s" target="_blank" rel="noopener noreferrer">08:13</a>），Dexter 抛出了四组极具含金量的多维空间校验工具，回答了“如何知道 10:00 AM 开盘本身处在更大级别标准差的哪里”以及“为什么这个操纵高点如此精准”两大深层问题。</p>
+<h3 id="sub-6">4.1 主区间（Main Range）与重叠区间（Overlapping Range）的严格定义</h3>
+<p>在回应直播间观众 EuroTrader 关于“高/低点定义”的提问时，Dexter 给出了全片最干脆的一条区间划分铁律（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=345s" target="_blank" rel="noopener noreferrer">05:45</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=367s" target="_blank" rel="noopener noreferrer">06:07</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=471s" target="_blank" rel="noopener noreferrer">07:51</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=493s" target="_blank" rel="noopener noreferrer">08:13</a>）：</p>
+<blockquote><p><strong>主区间 vs. 重叠区间定义铁律</strong>： - <strong>主区间（Main Range）</strong>：永远、永远、永远锚定在周期极值之上——即<strong>当日最高/最低点（HOD / LOD）</strong>、<strong>当周最高/最低点（HOW / LOW）</strong> 或 <strong>当月最高/最低点（HOM / LOM）</strong>。 - <strong>重叠区间（Overlapping Range）</strong>：指嵌套在主区间<strong>内部的所有次级标准差投射区间</strong>（All standard deviations inside the main range）。</p></blockquote>
+<p>在图 7 中，Dexter 先展示了纳指的<strong>主区间/派发映射全景</strong>：四个红色椭圆自上而下完整串起了 <strong>-OB</strong>、<strong>FVG</strong>、<strong>FVG / SBZ（-1 至 -1.5 SD）</strong> 与末尾约 <strong>14275</strong> 处的 <strong>Volume Imbalance</strong> 整理平台，最终精准交付至向下投射的 <strong>-2 SD（约 14255）</strong> 与 <strong>-2.5 SD（约 14233）</strong>。</p>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f7.jpg" alt="图 7：主区间标准差与四段派发路径全景——NQ 1m 完整串联顶部 -OB、位移 FVG、银弹区 FVG/SBZ 与末段约 14275 成交量失衡整理区，精准投射至 -2 SD（约 14255）与 -2.5 SD（约 14233）派发终点" loading="lazy" data-caption="图 7：主区间标准差与四段派发路径全景——NQ 1m 完整串联顶部 -OB、位移 FVG、银弹区 FVG/SBZ 与末段约 14275 成交量失衡整理区，精准投射至 -2 SD（约 14255）与 -2.5 SD（约 14233）派发终点" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=350s" data-mmss="05:50">
+  <figcaption>图 7：主区间标准差与四段派发路径全景——NQ 1m 完整串联顶部 -OB、位移 FVG、银弹区 FVG/SBZ 与末段约 14275 成交量失衡整理区，精准投射至 -2 SD（约 14255）与 -2.5 SD（约 14233）派发终点 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=350s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 05:50</a></figcaption>
+</figure>
+<h3 id="sub-7">4.2 重叠区间（Overlapping Range）实战：-2.5 SD 开盘到 -4 SD 吸筹终结</h3>
+<p>紧接着，Dexter 暂时隐藏主区间标尺，单独亮出嵌套在其内部的<strong>重叠区间标准差</strong>（图 8，<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=360s" target="_blank" rel="noopener noreferrer">06:00</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=393s" target="_blank" rel="noopener noreferrer">06:33</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=455s" target="_blank" rel="noopener noreferrer">07:35</a>），揭示了 10:00 AM 开盘与吸筹底部的隐秘数学坐标：</p>
+<ol>
+<li><strong>锚点取法</strong>：保留相同的早盘高点（<strong>09:30</strong> 摆动高点，锚点 <strong>1</strong> 约 <strong>14458</strong>），向下连接内部次级摆动低点（<strong>09:40</strong> 摆动低点，锚点 <strong>0</strong> 约 <strong>14415</strong>）。</li>
+<li><strong>开盘精准压线 -2.5 SD</strong>：这一重叠区间向下投射的 <strong>-2.5 倍标准差（约 14323.50）</strong>，几乎分毫不差地压在 <strong>10:00 AM</strong> 四小时 K 线的开盘水平之上！</li>
+<li><strong>吸筹无位移滑行至 -4 SD 撞上 M15 OB</strong>：开盘之后，价格正是沿着这一重叠标尺从 <strong>-2.5 SD</strong> 一路无位移、慢节奏拉锯吸筹至 <strong>-4 倍标准差（-4 SD，约 14262）</strong>，并恰好落入前述 <strong>M15 订单块（M15 Order Block）</strong> 内彻底结束吸筹，随即引爆向上的操纵拉升（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=376s" target="_blank" rel="noopener noreferrer">06:16</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=455s" target="_blank" rel="noopener noreferrer">07:35</a>）。</li>
+</ol>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f8.jpg" alt="图 8：重叠区间（Overlapping Range）嵌套标准差透视——自 09:30 高点（1，约 14458）至 09:40 低点（0，约 14415）向下投射，10:00 AM 4H 开盘精准落在 -2.5 SD（约 14323.50），随后吸筹通道 A 无位移磨至 -4 SD（约 14262）并抵达 M15 订单块后反转进入操纵" loading="lazy" data-caption="图 8：重叠区间（Overlapping Range）嵌套标准差透视——自 09:30 高点（1，约 14458）至 09:40 低点（0，约 14415）向下投射，10:00 AM 4H 开盘精准落在 -2.5 SD（约 14323.50），随后吸筹通道 A 无位移磨至 -4 SD（约 14262）并抵达 M15 订单块后反转进入操纵" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=386s" data-mmss="06:26">
+  <figcaption>图 8：重叠区间（Overlapping Range）嵌套标准差透视——自 09:30 高点（1，约 14458）至 09:40 低点（0，约 14415）向下投射，10:00 AM 4H 开盘精准落在 -2.5 SD（约 14323.50），随后吸筹通道 A 无位移磨至 -4 SD（约 14262）并抵达 M15 订单块后反转进入操纵 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=386s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 06:26</a></figcaption>
+</figure>
+<h3 id="sub-8">4.3 溢价/折价均衡位（0.5 EQ）与 2.5 SD + SMT 的终极叠印</h3>
+<p>为什么当价格在 <strong>-4 SD / M15 OB</strong> 结束吸筹后，Dexter 就能笃定向上操纵不仅会突破 <strong>10:00 AM</strong> 开盘价，还会精准止步于 <strong>14377–14385</strong> 一带？图 9 给出了答案（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=393s" target="_blank" rel="noopener noreferrer">06:33</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=428s" target="_blank" rel="noopener noreferrer">07:08</a>）：</p>
+<ul>
+<li>在 <strong>09:30</strong> 早盘高点（约 <strong>14460</strong>，标尺 <strong>1</strong>）至 <strong>10:35–10:40</strong> 吸筹最低点（约 <strong>14264</strong>，标尺 <strong>0</strong>）之间拉出当前交易区间的 <strong>溢价/折价标尺（Premium / Discount）</strong>；</li>
+<li>区间中轴 <strong>0.5 均衡位（Equilibrium）</strong> 落在约 <strong>14362</strong>——上方浅蓝区（<strong>14362–14460</strong>）为<strong>溢价区（Premium）</strong>，下方灰色区（<strong>14264–14362</strong>）为<strong>折价区（Discount）</strong>；</li>
+<li>操纵拉升不仅要冲破 <strong>10:00 AM</strong> 开盘（<strong>14330</strong>），还必须深入 <strong>0.5 均衡位之上的溢价区（光标读数 14384.75）</strong>，并精准重叠在吸筹向上投射的 <strong>-2 至 -2.5 SD</strong> 带内。当 <strong>溢价区（Premium）+ 高周期 PD Array + 2 至 2.5 SD + 道指 SMT</strong> 四重条件同时亮灯，从操纵向派发的 <strong>CISD（交付状态转变）</strong> 便具备了最高级别的确定性。</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f9.jpg" alt="图 9：溢价/折价均衡位（0.5 EQ）与 2.5 SD、SMT CISD 四重共振——NQ 交易区间（14264–14460）中轴 0.5 位于约 14362，上方浅蓝为溢价区，操纵高点（约 14384.75）深入溢价区且精准重叠 -2 至 -2.5 SD 与 SMT，触发从操纵到派发的 CISD" loading="lazy" data-caption="图 9：溢价/折价均衡位（0.5 EQ）与 2.5 SD、SMT CISD 四重共振——NQ 交易区间（14264–14460）中轴 0.5 位于约 14362，上方浅蓝为溢价区，操纵高点（约 14384.75）深入溢价区且精准重叠 -2 至 -2.5 SD 与 SMT，触发从操纵到派发的 CISD" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=420s" data-mmss="07:00">
+  <figcaption>图 9：溢价/折价均衡位（0.5 EQ）与 2.5 SD、SMT CISD 四重共振——NQ 交易区间（14264–14460）中轴 0.5 位于约 14362，上方浅蓝为溢价区，操纵高点（约 14384.75）深入溢价区且精准重叠 -2 至 -2.5 SD 与 SMT，触发从操纵到派发的 CISD · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=420s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 07:00</a></figcaption>
+</figure>
+<h3 id="sub-9">4.4 DXY（美元指数）1m 反向多市场共振：+Breaker + 0.5 均衡位 + 2–2.5 SD</h3>
+<p>最后一块拼图是美股指数的天然镜像对手盘——<strong>美元指数（DXY，1 分钟图，TVC 数据源）</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=409s" target="_blank" rel="noopener noreferrer">06:49</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=428s" target="_blank" rel="noopener noreferrer">07:08</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=454s" target="_blank" rel="noopener noreferrer">07:34</a>）。切至 DXY 全屏图（图 10）可见完全镜像的看涨结构共振：</p>
+<ul>
+<li><strong>高周期日线看涨背景</strong>：右侧 <strong>1D CANDLE PO3</strong> 指示器呈现一根强势绿色看涨日 K 线（全波幅 <strong>Range: 0.354 USD</strong>，底部 <strong>106.582</strong>，上方目标线 <strong>106.883</strong>）。</li>
+<li><strong>与纳指操纵顶同刻精准踩底</strong>：就在纳指冲进溢价区 <strong>-2 至 -2.5 SD</strong> 打印操纵高点的同一时间段，<strong>DXY</strong> 同步向下回调，精准落入其自身交易区间（<strong>106.582–106.847</strong>）的 <strong>0.5 均衡位 / 折价边界（约 106.715）</strong>、内部向下投射的 <strong>-2 至 -2.5 SD（约 106.705–106.735）</strong> 以及浅蓝色<strong>看涨破位块（+Breaker，约 106.72–106.74）</strong> 三重共振支撑带！</li>
+<li><strong>多维合流即开火许可</strong>：正如 Dexter 总结的终极清单——<strong>“当你拿到了高位 SMT、价格身处溢价区、触及 PD Array、落在 2 至 2.5 倍标准差，同时 DXY 正在反向确认你——你就拥有了一切去信任第一、第二、第三阶进场的底气，并无比清楚此刻价格正处于哪一个交付阶段。”</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=428s" target="_blank" rel="noopener noreferrer">07:08</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=454s" target="_blank" rel="noopener noreferrer">07:34</a>）</li>
+</ul>
+<figure class="article-figure">
+  <img src="../assets/frames/67-dexter-4h-po3-model/f10.jpg" alt="图 10：DXY（美元指数）1m 反向确认全景——绿色 1D CANDLE PO3（波幅 0.354）多头背景下，DXY 同步回踩 0.5 均衡位（约 106.715）、看涨破位块（+Breaker，约 106.72–106.74）与内部 -2 至 -2.5 SD（106.705–106.735）后拉升指向 106.883，反向锁死美股指数空头派发" loading="lazy" data-caption="图 10：DXY（美元指数）1m 反向确认全景——绿色 1D CANDLE PO3（波幅 0.354）多头背景下，DXY 同步回踩 0.5 均衡位（约 106.715）、看涨破位块（+Breaker，约 106.72–106.74）与内部 -2 至 -2.5 SD（106.705–106.735）后拉升指向 106.883，反向锁死美股指数空头派发" data-video-url="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=442s" data-mmss="07:22">
+  <figcaption>图 10：DXY（美元指数）1m 反向确认全景——绿色 1D CANDLE PO3（波幅 0.354）多头背景下，DXY 同步回踩 0.5 均衡位（约 106.715）、看涨破位块（+Breaker，约 106.72–106.74）与内部 -2 至 -2.5 SD（106.705–106.735）后拉升指向 106.883，反向锁死美股指数空头派发 · <a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=442s" target="_blank" rel="noopener noreferrer">▶ 跳转原片 07:22</a></figcaption>
+</figure>
+<hr>
+<h2 id="sec-5">五、4H PO3 实战规则、三阶进场与四市场坐标速查表</h2>
+<h3 id="sub-10">5.1 4H PO3 三阶段动力学与镜像执行总表</h3>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">阶段</th><th style="text-align:left">时间/结构特征（看跌 4H PO3）</th><th style="text-align:left">看涨 4H PO3 镜像特征</th><th style="text-align:left">核心量化标尺与共振校验</th><th style="text-align:left">交易动作定位</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left"><strong>吸筹（A）</strong></td><td style="text-align:left">纽约 <strong>10:00 AM</strong> 开盘附近（本例 10:00–10:30），呈<strong>矩形、三角形或下行通道</strong>反复拉锯，<strong>零扩张、零位移</strong>；可沿重叠区间自 <strong>-2.5 SD</strong> 缓磨至 <strong>-4 SD（M15 OB）</strong></td><td style="text-align:left"><strong>10:00 AM</strong> 开盘附近呈矩形、三角形或上行通道无位移窄幅震荡</td><td style="text-align:left">观察发育中 4H K 线是否<strong>缺少上影线</strong>（看涨则缺少下影线），严禁把无位移斜向通道误判成真破位</td><td style="text-align:left"><strong>纯观察不追单</strong>；锚定最清晰区间预投射操纵位</td></tr><tr><td style="text-align:left"><strong>操纵（M）</strong></td><td style="text-align:left"><strong>永远发生在 10:00 AM 开盘价之上</strong>，拉升打印 4H 上影线，制造诱多假象</td><td style="text-align:left"><strong>永远发生在 10:00 AM 开盘价之下</strong>，下砸打印 4H 下影线，制造诱空假象</td><td style="text-align:left"><strong>-2 至 -2.5 SD</strong> + <strong>溢价区（&gt;0.5 EQ）</strong> + <strong>高周期 PD Array / Buy Stops</strong> + <strong>跨市场 SMT</strong> + <strong>DXY 反向确认</strong></td><td style="text-align:left">等待 <strong>SMT 触发 CISD</strong>，绝不在无 SMT/无溢价共振前盲目逆势摸顶</td></tr><tr><td style="text-align:left"><strong>派发（D）</strong></td><td style="text-align:left">确认 <strong>CISD</strong> 后沿 <strong>HTF IOF</strong> 放量下挫，重返 <strong>10:00 AM</strong> 开盘价下方铸就 4H 大阴线实体</td><td style="text-align:left">确认 <strong>CISD</strong> 后放量上攻，重返 <strong>10:00 AM</strong> 开盘价上方铸就 4H 大阳线实体</td><td style="text-align:left">沿 <strong>-1 至 -1.5 SD 银弹区（SBZ）</strong> 再派发/再吸筹接力，直奔 <strong>-2 至 -2.5 SD</strong> 及 <strong>SSL / FVG</strong> 目标</td><td style="text-align:left">按 <strong>Entry 1 → Entry 2 → Entry 3</strong> 梯队执行，止损置于 <strong>SMT</strong> 极值外侧</td></tr>
+  </tbody>
+</table>
+</div>
+<h3 id="sub-11">5.2 三级派发进场梯队（Entry 1 / 2 / 3）对比速查</h3>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">进场梯队</th><th style="text-align:left">结构形态与位置</th><th style="text-align:left">确认门槛与风险特征</th><th style="text-align:left">2023-10-26 NQ 1m 实盘坐标</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left"><strong>第一进场（Entry 1）</strong></td><td style="text-align:left">操纵转折顶部的<strong>看跌订单块（-OB）</strong>（亦称 <strong>Turtle Soup</strong> 反转单）</td><td style="text-align:left">赔率最高、止损最紧；<strong>必须依赖同步 SMT（11:01 道指新高）</strong> 建立信任</td><td style="text-align:left"><strong>-OB</strong> 约 <strong>14372</strong>（<strong>11:01</strong> 与道指 SMT 同步）</td></tr><tr><td style="text-align:left"><strong>第二进场（Entry 2）</strong></td><td style="text-align:left">首个向下位移留下的<strong>公允价值缺口（FVG）</strong></td><td style="text-align:left">此时 <strong>SMT 已打印完成</strong>且空头位移成立，兼顾胜率与赔率</td><td style="text-align:left"><strong>FVG 14353–14364</strong>（<strong>11:02</strong> 精准触及 <strong>14356.00</strong>）</td></tr><tr><td style="text-align:left"><strong>第三进场（Entry 3）</strong></td><td style="text-align:left">跌破 <strong>10:00 AM</strong> 开盘后的回踩 + <strong>-1 至 -1.5 SD 银弹区（FVG / SBZ）</strong></td><td style="text-align:left">交付方向彻底明牌，借内部流动性接力吃最顺畅的主跌扩张段</td><td style="text-align:left"><strong>10:00 AM</strong> 开盘 <strong>14330</strong> 下方 <strong>FVG / SBZ 14316–14323</strong>（<strong>-1 SD</strong>）</td></tr><tr><td style="text-align:left"><strong>收尾延伸（Final Expansion）</strong></td><td style="text-align:left">银弹区下破后的末段<strong>成交量失衡（Volume Imbalance）</strong>小平台</td><td style="text-align:left">仅作短程顺势加仓或持仓观察，紧盯 <strong>-2 至 -2.5 SD</strong> 分批兑现</td><td style="text-align:left">约 <strong>14275</strong> 整理后直砸 <strong>-2 SD（~14255）</strong> 与 <strong>-2.5 SD（~14232.75）</strong></td></tr>
+  </tbody>
+</table>
+</div>
+<h3 id="sub-12">5.3 2023 年 10 月 26 日纽约早盘四市场实盘坐标汇总</h3>
+<div class="table-wrap">
+<table>
+  <thead><tr><th style="text-align:left">市场标的（合约/周期）</th><th style="text-align:left">周期 PO3 波幅</th><th style="text-align:left">吸筹（A）与关键开盘</th><th style="text-align:left">操纵（M）与共振关键位</th><th style="text-align:left">派发（D）与目标交付</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left"><strong>NQZ2023（纳指 1m）</strong></td><td style="text-align:left">4H NYO 波幅 <strong>157.5 点</strong></td><td style="text-align:left"><strong>10:00 AM</strong> 开盘约 <strong>14330</strong>（压重叠区间 <strong>-2.5 SD 14323.50</strong>）；下行吸筹通道至 <strong>-4 SD（~14262 / M15 OB）</strong></td><td style="text-align:left">冲入溢价区（<strong>&gt;0.5 EQ 14362</strong>）与 <strong>-2 至 -2.5 SD（14377–14392.50）</strong>，高点约 <strong>14385.5</strong>；<strong>11:01</strong> 走出 <strong>SMT 更低高点</strong></td><td style="text-align:left">依次经 <strong>-OB（~14372）</strong>、<strong>FVG（14353–14364）</strong>、<strong>FVG/SBZ（14316–14323）</strong> 派发至 <strong>-2.5 SD（~14232.75）</strong></td></tr><tr><td style="text-align:left"><strong>ESZ2023（标普 1m）</strong></td><td style="text-align:left">4H NYO 波幅 <strong>30.25 点</strong></td><td style="text-align:left"><strong>10:00</strong> 开盘 <strong>4185.5</strong>；水平矩形吸筹框 <strong>4176.25–4185.50</strong></td><td style="text-align:left">精准拉升至 <strong>-2.5 SD</strong> 看跌订单块 <strong>-OB（4200.5）</strong></td><td style="text-align:left">一路向下扫清 <strong>SSL 4171.00 / 4170.25</strong></td></tr><tr><td style="text-align:left"><strong>YMZ2023（道指 1m）</strong></td><td style="text-align:left">4H 波幅 <strong>204 点</strong></td><td style="text-align:left">10:00–10:30 宽幅拉锯震荡</td><td style="text-align:left"><strong>11:01–11:02</strong> 强势创出 <strong>SMT 更高高点（约 33170）</strong>，暴露三指数分歧</td><td style="text-align:left">同步暴跌至约 <strong>32975</strong></td></tr><tr><td style="text-align:left"><strong>DXY（美元 1m）</strong></td><td style="text-align:left">1D 日线绿色 PO3 波幅 <strong>0.354</strong></td><td style="text-align:left">日内结构低点 <strong>106.582</strong>，高位震荡回调</td><td style="text-align:left">同步回踩 <strong>0.5 EQ（~106.715）+ 看涨破位块 +Breaker（106.72–106.74）+ -2 至 -2.5 SD（106.705–106.735）</strong></td><td style="text-align:left">强势反抽扩张直指 <strong>106.883</strong>，反向锁死美股空头</td></tr>
+  </tbody>
+</table>
+</div>
+<hr>
+<h2 id="sec-6">六、与 MonsterLab 系列及站内课程体系的深度衔接</h2>
+<p>本讲是整个 <strong>MonsterLab（Dexter）拓展模型</strong> 中最偏重“日内实盘执行与跨市场扳机确认”的标杆战例，与系列前后课程及本站核心体系高度咬合：</p>
+<ol>
+<li><strong>承接 <a href="61-dexter-sd-po3.html">第 61 讲：ICT 标准差 + 三段论全周期同步</a></strong>：第 61 讲在 EUR/USD 1H 上示范了“月线 PO3”的大级别三阶段标准差投射；本讲则将其无缝下沉到 <strong>美股期货 1 分钟图映射 4H NYO PO3</strong>，证明了 Dexter 模型的全周期分形普适性，同时首次系统补齐了<strong>吸筹形态多样性</strong>、<strong>主区间 vs. 重叠区间嵌套</strong>以及 <strong>11:01 分钟级 SMT + DXY 共振确认</strong>。</li>
+<li><strong>与 <a href="64-dexter-po3-mmxm-smt-stdv.html">第 64 讲：PO3 + MMXM + SMT + STDV 综合运用</a> 及 <a href="65-dexter-sd-2026-guide.html">第 65 讲：2026 标准差完整指南</a> 互为表里</strong>：本讲中“操纵顶 SMT 触发 CISD → 三阶进场 → -1/-1.5 银弹区 → -2/-2.5 交付”的执行链条，正是 MMXM（做市商模型）右半侧派发曲线在 4H PO3 中的实时显影；而<strong>主区间（HOD/LOD）与重叠区间（内部 SD）</strong>的分层概念，也为系统化研读标准差全指南打下坚实基础。</li>
+<li><strong>配合 <a href="66-dexter-daily-po3-bias.html">第 66 讲：日线 PO3 与每日偏向</a> 与 <a href="69-dexter-po3-stdv-candle-by-candle.html">第 69 讲：PO3 + STDV 逐根 K 线实时读盘</a></strong>：本模型手写标题第一行就写明 <strong>with HTF IOF（搭配高周期机构订单流）</strong>——实战中先用日线 PO3 定出当日看跌/看涨大偏向，再在周二、周四、周五纽约 <strong>10:00 AM</strong> 启动本讲的 <strong>4H PO3</strong> 狙击流程，并结合逐根 K 线影线发育观察，形成“日线定调 → 4H 寻操纵 → 1m 吃派发”的完整时序链条。</li>
+<li><strong>打通站内 <a href="10-full-strategy-tutorial.html">第 10 讲：Stoic Trader 完整策略</a>、<a href="11-stoic-sbs-model.html">第 11 讲：SBS 模型</a>、<a href="35-hl-three-price-expectations.html">第 35 讲：三大价格预期</a> 与 <a href="46-strange-labs-po3-continuation.html">第 46 讲：Strange Labs 加强版 PO3</a></strong>：<ul>
+<li>本讲的 <strong>Entry 1（Turtle Soup / -OB + SMT）</strong> 在结构上高度神似 Stoic 的 <strong>SBS 清算反打</strong>，只是多了 <strong>2–2.5 SD + 溢价区 + 10:00 AM 开盘上影线</strong> 四重前置过滤；</li>
+<li>本讲“禁止把下行吸筹通道当趋势追空、耐心等待向上终极操纵”的纪律，与 HigherLowsTrader <a href="35-hl-three-price-expectations.html">第 35 讲</a> 的<strong>价格预期二（AMD 终极操纵）</strong>完美呼应；</li>
+<li>本讲 <strong>Entry 3（10:00 AM 开盘下方 -1 至 -1.5 SD 银弹区 FVG / SBZ）</strong>，则与 Strange Labs <a href="46-strange-labs-po3-continuation.html">第 46 讲</a> 收割趋势中途延续波段的窗口如出一辙。</li>
+</ul></li>
+</ol>
+<hr>
+<h2 id="sec-7">七、原片强调的核心铁律、常见误区与实操回测清单</h2>
+<h3 id="sub-13">7.1 核心红线与常见误区</h3>
+<ul>
+<li><strong>误区一：只把水平横盘方框当吸筹，看到倾斜下行通道就急于追空</strong>：吸筹可以是<strong>矩形、三角形或下行通道</strong>，只要内部仍是反复上上下下、缺乏扩张与位移，就依然处在吸筹期（如 10:00–10:30 的 NQ），此时盲目顺跌追空会直接撞上接下来的向上操纵拉爆（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=40s" target="_blank" rel="noopener noreferrer">00:40</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=79s" target="_blank" rel="noopener noreferrer">01:19</a>）。</li>
+<li><strong>误区二：忽视发育中 4H K 线“缺影线”的预警信号</strong>：如果高周期看跌、但 10:00 AM 新开的 4H K 线光头向下没有任何上影线，必须高度警惕价格随后会反向冲破开盘价去打印上影线——看跌 PO3 的操纵永远在开盘价上方（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=203s" target="_blank" rel="noopener noreferrer">03:23</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=241s" target="_blank" rel="noopener noreferrer">04:01</a>）。</li>
+<li><strong>误区三：不等跨市场 SMT 确认就在操纵高点盲猜 Turtle Soup</strong>：没有 <strong>SMT</strong>（三大指数之一创更高高点而另两者走弱）作为第一确认工具，单凭感觉在上升动能正盛时摸顶极易被连续扫损；宁可等待 <strong>SMT</strong> 打印完毕后再切入 <strong>Entry 2（FVG）</strong> 或 <strong>Entry 3（10:00 AM 开盘 / SBZ）</strong>（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=245s" target="_blank" rel="noopener noreferrer">04:05</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=335s" target="_blank" rel="noopener noreferrer">05:35</a>）。</li>
+<li><strong>误区四：混淆主区间（Main Range）与重叠区间（Overlapping Range）</strong>：主区间永远以 <strong>HOD/LOD、HOW/LOW 或 HOM/LOM</strong> 为锚，重叠区间则是主区间内部的次级标准差投射；分清两层标尺，才能看懂“为何 10:00 AM 开盘恰好压在重叠 -2.5 SD、吸筹恰好止步于 -4 SD”（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=345s" target="_blank" rel="noopener noreferrer">05:45</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=393s" target="_blank" rel="noopener noreferrer">06:33</a>、<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=471s" target="_blank" rel="noopener noreferrer">07:51</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=493s" target="_blank" rel="noopener noreferrer">08:13</a>）。</li>
+<li><strong>误区五：孤立看单一指数，忽略溢价/折价均衡位与 DXY 反向校验</strong>：单看一个品种的标准差容易产生幻觉；务必叠加 <strong>0.5 均衡位</strong>确认操纵已进入溢价区（看跌时）/折价区（看涨时），并用 <strong>DXY</strong> 的同刻反向关键位（如 <strong>+Breaker + 0.5 EQ + -2/-2.5 SD</strong>）做交叉印证（<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=393s" target="_blank" rel="noopener noreferrer">06:33</a>–<a href="https://www.youtube.com/watch?v=-1edLQq1iAE&amp;t=454s" target="_blank" rel="noopener noreferrer">07:34</a>）。</li>
+</ul>
+<h3 id="sub-14">7.2 实操复盘与多市场回测清单</h3>
+<ul class="checklist">
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>在 TradingView 中配置 <strong>四联屏工作区</strong>：同屏展示 <strong>NQ / ES / YM（1m）</strong> 与 <strong>DXY（1m）</strong>，并加载 4H NYO K 线开盘线指示器（标定纽约时间 <strong>10:00 AM</strong> 水平基准线）。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>筛选过去 3 个月内处于明确<strong>高周期机构订单流（HTF IOF）</strong>方向的 <strong>周二、周四、周五</strong> 样本，至少回测 <strong>20 个</strong>纽约 <strong>10:00 AM</strong> 四小时 K 线案例。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>对每个样本分类记录其 10:00–10:30 <strong>吸筹（A）</strong> 的几何形态（矩形 / 三角形 / 倾斜通道），验证其是否具备“无位移拉锯”以及是否落入<strong>重叠区间 -4 SD</strong> 或 M15 关键位。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>专项检验<strong>操纵（M）四重共振打卡率</strong>：统计操纵极值同时满足“突破 10:00 AM 开盘打印 4H 影线”、“触及 <strong>-2 至 -2.5 SD</strong>”、“进入 <strong>0.5 均衡位</strong>外侧溢价/折价区”以及“<strong>NQ / ES / YM 三指数出现 SMT</strong>（叠加 DXY 反向共振）”的比例。</span></label></li>
+<li><label class="check-label"><input type="checkbox" class="check-input"><span>分别统计 <strong>Entry 1（-OB，止损置 SMT 外侧）</strong>、<strong>Entry 2（SMT 确认后的位移 FVG）</strong> 与 <strong>Entry 3（10:00 AM 开盘回踩 + -1 至 -1.5 SD 银弹区 FVG/SBZ）</strong> 拿到 <strong>-2 至 -2.5 SD</strong> 派发目标的胜率与盈亏比，找出最契合个人节奏的主力进场梯队。</span></label></li>
+</ul>
+      </div>
+
+      <nav class="page-nav" aria-label="章节导航">
+      <div class="page-nav-item page-nav-item--prev">
+        <a href="66-dexter-daily-po3-bias.html">
+          <span class="page-nav-label">← 上一篇 · 第 66 讲</span>
+          <span class="page-nav-title">ICT 日线三段论（Daily PO3）与日内偏向实战：缺下影线、低概率过滤与 4H/1M 实时投射</span>
+        </a>
+      </div>
+      <div class="page-nav-item page-nav-item--next">
+        <a href="68-dexter-reversal-profile.html">
+          <span class="page-nav-label">下一篇 · 第 68 讲 →</span>
+          <span class="page-nav-title">ICT 反转轮廓实战（Reversal Profile）：周线 -3.5/-4 SD × 周四时间共振、30 分钟 PO3 银弹执行与月/季开盘时空转换</span>
+        </a>
+      </div>
+      </nav>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="查看大图">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">×</button>
+    <img class="lightbox-img" src="" alt="">
+    <div class="lightbox-svg" hidden></div>
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

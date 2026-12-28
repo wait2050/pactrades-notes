@@ -26,7 +26,7 @@ SITE_SUBTITLE = "个人交易系统 · 市场结构 · 供需区域 · 价格行
 SITE_INTRO = (
     "以最新置顶的个人三周期实战交易系统（4H/15M 结构、Zone 30%/50%/70% 生命周期、15M 波段计数、四大价格预期体系与 2M 双模型入场）为核心，"
     "配套历史 SOP / 2M 入场专册、独立结构交易专著，以及 PacTRADES、Stoic Trader、DTFX、HigherLowsTrader、Photon Trading、Strange Labs、"
-    "Thomas Wade 与 MonsterLab（Dexter）共 61 部价格行为与市场结构课程精讲，构建从底层原理到机械执行的统一知识库。"
+    "Thomas Wade 与 MonsterLab（Dexter）共 69 部价格行为与市场结构课程精讲，构建从底层原理到机械执行的统一知识库。"
 )
 
 GROUP_DISPLAY_MAP: dict[str, str] = {
@@ -44,7 +44,7 @@ GROUP_DISPLAY_MAP: dict[str, str] = {
     "Thomas Wade 第三阶段：市场结构专项": "Thomas Wade 第三阶段 · 市场结构专项：趋势线、震荡与反转（4 讲）",
     "Thomas Wade 第四阶段：陷阱、资金管理与全套串联": "Thomas Wade 第四阶段 · 陷阱识别、资金管理与全套规则串联（3 讲）",
     "Thomas Wade 补充：图表与周期选择": "Thomas Wade 补充 · 图表与周期选择（1 讲）",
-    "MonsterLab（Dexter）拓展模型": "MonsterLab（Dexter）· ICT 标准差与三段论拓展",
+    "MonsterLab（Dexter）拓展模型": "MonsterLab（Dexter）· ICT 标准差与三段论系列（9 集）",
 }
 
 THEME_INIT_SCRIPT = (
@@ -789,7 +789,7 @@ def render_index_page(notes: list[Note]) -> str:
 
 
 def sort_key(note: Note) -> tuple[int, str]:
-    """Order SYS first (pinned #1), then SOP, then 2M entry guide, then 00-overview, then 01..61."""
+    """Order SYS first (pinned #1), then SOP, then 2M entry guide, then 00-overview, then 01..69."""
     if note.num == "SYS":
         return (-3, note.slug)
     if note.num == "SOP":
