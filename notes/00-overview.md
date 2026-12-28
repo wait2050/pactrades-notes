@@ -102,9 +102,9 @@ Thomas Wade 传承并精炼了经典的 **PATs（Price Action Trading System / A
 - **第四阶段：陷阱识别、资金管理与全套串联（[第 57 讲](57-tw-spot-traps.html)、[第 58 讲](58-tw-scalping-money-management.html)、[第 59 讲](59-tw-market-rules-full-review.html)）**：拆解震荡市规则优先级与 **A+ 级 F2EL 陷阱猎杀**；量化单日熔断、**1:1 剥头皮盈亏比跃迁**、ATR 动态目标、Runner 留仓推保本与限价单进阶执行；最后在 36 分钟总纲与**两个完整真实交易日全盘复盘**中将全部规则与三大刚性订单铁律融会贯通。
 - **补充：图表与周期选择（[第 60 讲](60-tw-best-chart-for-trading.html)）**：深度剖析 Tick 图相对时间图的降噪优势，给出适用于 ES、MES、NQ、MNQ、原油 CL、黄金 GC 及股汇加密全品种的 **五步 Tick 周期校准法**。
 
-## 九、MonsterLab（Dexter）ICT 标准差与三段论完整九讲（第 61–69 讲）
+## 九、MonsterLab（Dexter）ICT 标准差与三段论完整九讲（通读总纲 + 第 61–69 讲）
 
-本专题收录第 10 讲专门引荐的 **MonsterLab（Dexter / @TraderDext3r）** 频道全部 **9 部核心系统与实战教程**（共约 **2 小时 40 分**、配 **101 张 1080p 原片图表与蓝图截图**），将 ICT 价格行为中的 **PO3（三段论）× MMXM（做市商模型）× SMT（跨市场背离）× STDV（标准差投射）** 统一为一套零模糊、可分形复用的时空量化框架：
+本专题收录第 10 讲专门引荐的 **MonsterLab（Dexter / @TraderDext3r）** 频道全部 **9 部核心系统与实战教程**（共约 **2 小时 40 分**、配 **101 张 1080p 原片图表与蓝图截图**），并额外配套撰写了 **[MonsterLab 九讲体系通读解析总纲（ML）](monsterlab-master-guide.html)**（含 **5 幅自适应矢量架构图** 与 **21 张精选原片实证**，致力于让读者只读这一篇即可完整串联理解全部 9 讲），将 ICT 价格行为中的 **PO3（三段论）× MMXM（做市商模型）× SMT（跨市场背离）× STDV（标准差投射）** 统一为一套零模糊、可分形复用的时空量化框架：
 
 - **底层公理与大一统理论（[第 61 讲](61-dexter-sd-po3.html)、[第 62 讲](62-dexter-htf-ltf-daily-bias.html)、[第 63 讲](63-dexter-sd-mmxm.html)、[第 64 讲](64-dexter-po3-mmxm-smt-stdv.html)、[第 65 讲](65-dexter-sd-2026-guide.html)）**：先以单根 PO3 K 线三阶段标准差同步打破“只量操纵段”误区（61）；确立高周期只定订单流与流动性牵引、低周期才量结构与重叠标准差及 **Support Natural** 的铁血分工（62）；将标准差理论 #1 与 MMXM 同级高周期 PD Array 闭环及新 K 线开盘 SD 定位法则深度合流（63）；在 32 分钟旗舰总纲中打通 **PO3 + MMXM + SMT + STDV** 四位一体映射、水平时间位（Time Levels）与 **魔鬼印记（Devil's Mark）** 无影线陷阱（64）；最后以 2026 版三大支柱锚定框架、三大核心标准差区间类型、五级黄金周期对齐表与 **1D = 6×4H = 17×1H** 市场时钟完成范式封顶（65）。
 - **分周期实战模型与实时逐根读盘（[第 66 讲](66-dexter-daily-po3-bias.html)、[第 67 讲](67-dexter-4h-po3-model.html)、[第 68 讲](68-dexter-reversal-profile.html)、[第 69 讲](69-dexter-po3-stdv-candle-by-candle.html)）**：落地到日线级 **Daily PO3 缺下影线回调预判 + 10 条低概率交易日过滤清单**（66）、纽约早盘 **10:00 AM 4H PO3 影线操纵 + SMT 交付状态转变 + 三阶进场**（67）、周线 **-3.5/-4 SD × 周四反转轮廓 + 30 分钟 PO3 150.5 点交付**（68），以及 2026 年 6 月实盘 **11:00 整点 1H/30m/15m 嵌套 PO3 与逐根 K 线实时读盘**（69）。
@@ -173,6 +173,7 @@ Thomas Wade 传承并精炼了经典的 **PATs（Price Action Trading System / A
 | 58 | Thomas Wade 四 | [剥头皮资金管理铁律](58-tw-scalping-money-management.html) | 量化仓位、止损熔断与 1:1 / Runner 盈亏比 | 微型合约起步、日亏熔断、**1:1** 跃迁、Runner 推保本与限价单进阶 |
 | 59 | Thomas Wade 四 | [市场运行铁律总纲与双交易日全盘串联复盘](59-tw-market-rules-full-review.html) | 将全套规则与订单铁律落地到真实全天盘面 | 三大刚性订单铁律 + 两个完整交易日逐 K 线全盘复盘与心理升华 |
 | 60 | Thomas Wade 补 | [如何为任何品种找到最佳交易图表](60-tw-best-chart-for-trading.html) | 为期货、股汇、加密货币校准最佳 Tick 周期 | Tick vs 时间图对比、五步校准法与 ES/MES/NQ/CL/GC 标杆参数 |
+| ML | MonsterLab | [MonsterLab（Dexter）完整九讲通读解析总纲](monsterlab-master-guide.html) | 一篇贯通全 9 讲底层公理、四位一体引擎与四大战法 | 三支柱对齐表、1D/6×4H/17×1H 时钟、Type 1/2/3、魔鬼印记、10 条低概率清单与 7 步 SOP |
 | 61 | MonsterLab | [ICT 标准差 + 三段论（PO3 / AMD）全周期同步投射](61-dexter-sd-po3.html) | 用统一标准差标尺量化 PO3 全部三阶段交付终点与中途上车区 | 吸筹→操纵 / 操纵→扩张 / 扩张顶→回调三段同步，**-1/-1.5** 银弹区、**-2/-2.5** 终结区与 **-4/-5** 延伸区 |
 | 62 | MonsterLab | [HTF vs. LTF 秩序分工与日内偏向全追踪](62-dexter-htf-ltf-daily-bias.html) | 解决大小周期主次颠倒与逆订单流做结构难题 | HTF 先定订单流与 DOL 再切 LTF；重叠标准差（**-2.5/-3.0/-2.5**）与银弹区 **Support Natural** |
 | 63 | MonsterLab | [标准差理论 #1 + 做市商模型（MMXM）](63-dexter-sd-mmxm.html) | 打通标准差数值与 MMXM 买卖模型及新 K 线开盘定位 | 对立 HTF PD Array（A→B→C）闭环、**3 根 K 线**数据窗口、开盘落 **2–2.5 SD** vs **1–1.5 SD** 铁律 |
@@ -201,8 +202,8 @@ Thomas Wade 传承并精炼了经典的 **PATs（Price Action Trading System / A
   结合 **HigherLowsTrader（第 30–37 讲）** 强化订单簿供需、如果—那么条件叙事、扫点三类预期与 **500 笔 + 恶魔探测器** 心智日志；系统修完 **Photon Trading（第 38–45 讲）** 的三层 iBOS 结构、四象限 Phase A–D 分级、50% 均衡点溢折价定价、八大机构 POI 标准与固定 R 日内工作流；再辅以 **Strange Labs（第 46 讲）** 的加强版 PO3 趋势延续模型，用 A/B/C 三周期与三大过滤条件高效捕捉大周期背景下的顺势波段，打通跨频道通用框架。
 - **第七阶段（单图裸 K 专题精修）：Thomas Wade PATs 价格行为全套体系（第 47 至 60 讲）**
   作为可独立执行的单图剥头皮/波段框架，先按 **第 60 讲** 校准好单一主攻品种的 Tick 图并叠加 **21 EMA**，依次攻克五大铁律与 Tier I–IV 信号 K 线（第 47–49 讲）、零歧义机械“数入场”与两段式回调（第 50–52 讲）、趋势线通道过冲与三大反转铁律（第 53–56 讲），最终结合机构陷阱猎杀、**1:1 + Runner** 资金管理与双交易日全盘复盘（第 57–59 讲）完成 **100 笔** 模拟盘实证闭环。
-- **第八阶段（时空量化专题精修）：MonsterLab（Dexter）标准差与 PO3 完整九讲（第 61 至 69 讲）**
-  先按 **第 61–65 讲** 吃透三阶段标准差同步、HTF/LTF 订单流分工、标准差理论 #1 × MMXM 闭环、PO3+MMXM+SMT+STDV 四位一体映射与 2026 版三大支柱/五级周期对齐表，再依次精研 **Daily PO3（第 66 讲）**、**4H PO3（第 67 讲）**、**周线反转轮廓（第 68 讲）** 与 **2026 实时逐根 K 线嵌套 PO3 读盘（第 69 讲）**，用统一的时间、价格、流动性与标准差量化标尺打通全周期执行闭环。
+- **第八阶段（时空量化专题精修）：MonsterLab（Dexter）标准差与 PO3 完整九讲（[通读总纲 ML](monsterlab-master-guide.html) + 第 61 至 69 讲）**
+  建议先精读 **[MonsterLab 九讲通读解析总纲（ML）](monsterlab-master-guide.html)** 一次性建立全貌，再按 **第 61–65 讲** 逐帧深化三阶段标准差同步、HTF/LTF 订单流分工、标准差理论 #1 × MMXM 闭环、PO3+MMXM+SMT+STDV 四位一体映射与 2026 版三大支柱/五级周期对齐表，最后精研 **Daily PO3（第 66 讲）**、**4H PO3（第 67 讲）**、**周线反转轮廓（第 68 讲）** 与 **2026 实时逐根 K 线嵌套 PO3 读盘（第 69 讲）**，用统一的时间、价格、流动性与标准差量化标尺打通全周期执行闭环。
 
 ### 全流程盘前与盘中执行检查清单
 

@@ -44,7 +44,7 @@ GROUP_DISPLAY_MAP: dict[str, str] = {
     "Thomas Wade 第三阶段：市场结构专项": "Thomas Wade 第三阶段 · 市场结构专项：趋势线、震荡与反转（4 讲）",
     "Thomas Wade 第四阶段：陷阱、资金管理与全套串联": "Thomas Wade 第四阶段 · 陷阱识别、资金管理与全套规则串联（3 讲）",
     "Thomas Wade 补充：图表与周期选择": "Thomas Wade 补充 · 图表与周期选择（1 讲）",
-    "MonsterLab（Dexter）拓展模型": "MonsterLab（Dexter）· ICT 标准差与三段论系列（9 集）",
+    "MonsterLab（Dexter）拓展模型": "MonsterLab（Dexter）· ICT 标准差与三段论系列（通读总纲 + 9 集精讲）",
 }
 
 THEME_INIT_SCRIPT = (
@@ -505,12 +505,14 @@ def render_lesson_page(
         kicker = "个人交易系统 · SOP"
     elif note.num == "2M":
         kicker = "个人交易系统 · 2M 入场专册"
+    elif note.num == "ML":
+        kicker = "MonsterLab（Dexter）· 九讲通读总纲"
     elif note.num == "00":
         kicker = "总览"
     else:
         kicker = f"第 {note.num} 讲"
 
-    is_system_doc = note.num in {"SYS", "SOP", "2M"}
+    is_system_doc = note.num in {"SYS", "SOP", "2M", "ML"}
     meta_parts: list[str] = []
     if note.en_title:
         if is_system_doc:
@@ -544,6 +546,8 @@ def render_lesson_page(
             return "交易系统 SOP"
         if n.num == "2M":
             return "2M 入场专册"
+        if n.num == "ML":
+            return "MonsterLab 通读总纲"
         if n.num == "00":
             return "总览"
         return f"第 {n.num} 讲"
@@ -788,18 +792,20 @@ def render_index_page(notes: list[Note]) -> str:
 """
 
 
-def sort_key(note: Note) -> tuple[int, str]:
-    """Order SYS first (pinned #1), then SOP, then 2M entry guide, then 00-overview, then 01..69."""
+def sort_key(note: Note) -> tuple[int, int, str]:
+    """Order SYS first (pinned #1), then SOP, then 2M entry guide, then 00-overview, then 01..60, ML master guide, 61..69."""
     if note.num == "SYS":
-        return (-3, note.slug)
+        return (-3, 0, note.slug)
     if note.num == "SOP":
-        return (-2, note.slug)
+        return (-2, 0, note.slug)
     if note.num == "2M":
-        return (-1, note.slug)
+        return (-1, 0, note.slug)
+    if note.num == "ML":
+        return (60, 1, note.slug)
     try:
-        return (int(note.num), note.slug)
+        return (int(note.num), 0, note.slug)
     except ValueError:
-        return (999, note.slug)
+        return (999, 0, note.slug)
 
 
 def load_notes() -> list[Note]:
